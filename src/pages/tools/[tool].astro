@@ -1,0 +1,18 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import LegacyTool from '../../components/LegacyTool.astro';
+export function getStaticPaths() {
+  return [
+    {params:{tool:'workout-cycle'},props:{title:'周期动作计算器',note:'/notes/workout/training-program/cycle-calc/'}},
+    {params:{tool:'food-calories'},props:{title:'辣豆腐汤营养计算器',note:'/notes/dishes/soup/辣豆腐汤/'}},
+  ];
+}
+const {title,note}=Astro.props;
+---
+<Shell title={title} wide>
+  <main id="main" style="padding:2rem 0;overflow-x:auto">
+    <h1>{title}</h1>
+    <p><a href={note}>阅读使用说明</a></p>
+    <LegacyTool tool={Astro.params.tool}/>
+  </main>
+</Shell>

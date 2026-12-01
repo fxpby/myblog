@@ -1,0 +1,1935 @@
+{
+  "origin": {
+    "commit": "664eca2f43d19e560c9017f2e2873b18188e83d7",
+    "branch_before": "feature/dev",
+    "source": "/Users/fxpby/code/my-code/web/myblog"
+  },
+  "notes": [
+    {
+      "source": "src/content/docs/ai/api-toolchain.md",
+      "target": "Atlas/Notes/ai/api-toolchain.md",
+      "slug": "ai/api-toolchain",
+      "sha256": "72336ef884447a6fdbbf02b110ce61dbf1f5b099907e632d499176100ae37564"
+    },
+    {
+      "source": "src/content/docs/ai/bilibili-subtitles-process.md",
+      "target": "Atlas/Notes/ai/bilibili-subtitles-process.md",
+      "slug": "ai/bilibili-subtitles-process",
+      "sha256": "869cdfd362f12a391d8c701c558dfe012ab6caf34524b77674bc204990617bcb"
+    },
+    {
+      "source": "src/content/docs/ai/n8n/n8n-cloud-deploy.md",
+      "target": "Atlas/Notes/ai/n8n/n8n-cloud-deploy.md",
+      "slug": "ai/n8n/n8n-cloud-deploy",
+      "sha256": "59811654cefa9ec785b11c976f680eee4ef9a683f24c1e4cc36d213915ec9c35"
+    },
+    {
+      "source": "src/content/docs/ai/n8n/n8n-supabase-rag-qa-flow.md",
+      "target": "Atlas/Notes/ai/n8n/n8n-supabase-rag-qa-flow.md",
+      "slug": "ai/n8n/n8n-supabase-rag-qa-flow",
+      "sha256": "911696c099d50875a13e6a1e41fac1cd2eebcd12834cd381490251e62fb27ed6"
+    },
+    {
+      "source": "src/content/docs/ai/sse-mcp-server.md",
+      "target": "Atlas/Notes/ai/sse-mcp-server.md",
+      "slug": "ai/sse-mcp-server",
+      "sha256": "de0e62f39959971cb7ec4420880b4334d330a5bfe0066e5954127cf9a5a3d29b"
+    },
+    {
+      "source": "src/content/docs/coding/algorithm/bitwise-operation/bitwise-operation-add.md",
+      "target": "Atlas/Notes/coding/algorithm/bitwise-operation/bitwise-operation-add.md",
+      "slug": "coding/algorithm/bitwise-operation/bitwise-operation-add",
+      "sha256": "81882f6692e1307c60af96473e377d9e2a060a5480308ce54cdef91c659f95b6"
+    },
+    {
+      "source": "src/content/docs/coding/algorithm/bitwise-operation/bitwise-operation.md",
+      "target": "Atlas/Notes/coding/algorithm/bitwise-operation/bitwise-operation.md",
+      "slug": "coding/algorithm/bitwise-operation/bitwise-operation",
+      "sha256": "86dc6313955366f4d6e8dc055cbb06acbfbe48e82a1593befbd8db903ef6ac74"
+    },
+    {
+      "source": "src/content/docs/coding/algorithm/search-algorithm/binary-search.md",
+      "target": "Atlas/Notes/coding/algorithm/search-algorithm/binary-search.md",
+      "slug": "coding/algorithm/search-algorithm/binary-search",
+      "sha256": "b2ae15a6732fcd186083975e3b66dfbeb72976cf9884dc8a993aa4d3d735341b"
+    },
+    {
+      "source": "src/content/docs/coding/algorithm/sorting-algorithm/bubble-sort.md",
+      "target": "Atlas/Notes/coding/algorithm/sorting-algorithm/bubble-sort.md",
+      "slug": "coding/algorithm/sorting-algorithm/bubble-sort",
+      "sha256": "cf16f0cb9c61ed2e39190865f7852b5cdc6e8f8552281d5d4ccd42c877ea2cb8"
+    },
+    {
+      "source": "src/content/docs/coding/algorithm/sorting-algorithm/insertion-sort.md",
+      "target": "Atlas/Notes/coding/algorithm/sorting-algorithm/insertion-sort.md",
+      "slug": "coding/algorithm/sorting-algorithm/insertion-sort",
+      "sha256": "65dd588d290f2a844652cc478e152b036864141d2d453cf779d333fc0bb2573f"
+    },
+    {
+      "source": "src/content/docs/coding/algorithm/sorting-algorithm/merge-sort.md",
+      "target": "Atlas/Notes/coding/algorithm/sorting-algorithm/merge-sort.md",
+      "slug": "coding/algorithm/sorting-algorithm/merge-sort",
+      "sha256": "080cbb03b0ce009fc7a3e607f7daecefec917d8a6ebd20a92bf7163b561cc833"
+    },
+    {
+      "source": "src/content/docs/coding/algorithm/sorting-algorithm/quick-sort.md",
+      "target": "Atlas/Notes/coding/algorithm/sorting-algorithm/quick-sort.md",
+      "slug": "coding/algorithm/sorting-algorithm/quick-sort",
+      "sha256": "d037d831d424606c632091cd91ac091f3e5b9a45c80da38d8a4ef730a0b6fcb6"
+    },
+    {
+      "source": "src/content/docs/coding/algorithm/sorting-algorithm/selection-sort.md",
+      "target": "Atlas/Notes/coding/algorithm/sorting-algorithm/selection-sort.md",
+      "slug": "coding/algorithm/sorting-algorithm/selection-sort",
+      "sha256": "defea4f4777e911ab8952ea7e5976a4f2fae34c1754643386ae445db89abe8ac"
+    },
+    {
+      "source": "src/content/docs/coding/browser/browser-event-loop.md",
+      "target": "Atlas/Notes/coding/browser/browser-event-loop.md",
+      "slug": "coding/browser/browser-event-loop",
+      "sha256": "510b8acd74cf2132651b9b315df1b83be0ddb69b3140144655b6e5fc3caf4d9b"
+    },
+    {
+      "source": "src/content/docs/coding/browser/browser-render-mechanism.md",
+      "target": "Atlas/Notes/coding/browser/browser-render-mechanism.md",
+      "slug": "coding/browser/browser-render-mechanism",
+      "sha256": "d22a0226b909248f866b65fdf98da8d18a61d23a44047439c27462a109c9456d"
+    },
+    {
+      "source": "src/content/docs/coding/browser/browser-router.md",
+      "target": "Atlas/Notes/coding/browser/browser-router.md",
+      "slug": "coding/browser/browser-router",
+      "sha256": "01cc2b2d3bb090736496da7e50a1d326b91b9a849a19af05ae37c2d4ef351323"
+    },
+    {
+      "source": "src/content/docs/coding/browser/browser-storage-caching-scheme.md",
+      "target": "Atlas/Notes/coding/browser/browser-storage-caching-scheme.md",
+      "slug": "coding/browser/browser-storage-caching-scheme",
+      "sha256": "e0dab0010d863ba3c047bedcbd3d813410fd0317dfc930983bf84ccc28e28148"
+    },
+    {
+      "source": "src/content/docs/coding/browser/layout-paint.md",
+      "target": "Atlas/Notes/coding/browser/layout-paint.md",
+      "slug": "coding/browser/layout-paint",
+      "sha256": "6080653280907ce1ec25a3136759b900a9d51f7f3b36719934c0d3e8598113a6"
+    },
+    {
+      "source": "src/content/docs/coding/css/BFC.md",
+      "target": "Atlas/Notes/coding/css/BFC.md",
+      "slug": "coding/css/BFC",
+      "sha256": "01afcea13b292c1a9c3069e52ec767e2649e9463b500be916bdf6cb6e8f6a6c5"
+    },
+    {
+      "source": "src/content/docs/coding/css/Flex.md",
+      "target": "Atlas/Notes/coding/css/Flex.md",
+      "slug": "coding/css/Flex",
+      "sha256": "59c21153625f1264352cfb5b465ec09b674e654e628d0ec6aafa2fba95e9bef8"
+    },
+    {
+      "source": "src/content/docs/coding/css/HCenter.md",
+      "target": "Atlas/Notes/coding/css/HCenter.md",
+      "slug": "coding/css/HCenter",
+      "sha256": "d8a695500c561a468efe3bad92fa493a25a11418e35205deebf4d874716b6cca"
+    },
+    {
+      "source": "src/content/docs/coding/css/HVCenter.md",
+      "target": "Atlas/Notes/coding/css/HVCenter.md",
+      "slug": "coding/css/HVCenter",
+      "sha256": "f31bc0a02bb99831327396cae7df1f415ad95a7ac9e80539e19193a55a7d8008"
+    },
+    {
+      "source": "src/content/docs/coding/css/VCenter.md",
+      "target": "Atlas/Notes/coding/css/VCenter.md",
+      "slug": "coding/css/VCenter",
+      "sha256": "950c343cf6dc1146bc7892d955562fcb4b3344e1c8c894507a7cf198dc01fc40"
+    },
+    {
+      "source": "src/content/docs/coding/css/box-model.md",
+      "target": "Atlas/Notes/coding/css/box-model.md",
+      "slug": "coding/css/box-model",
+      "sha256": "a12cbadf13e0daae8167d0b5ec1af30f8b76651c8f74ed8eaf5c6195f57ae048"
+    },
+    {
+      "source": "src/content/docs/coding/css/weight.md",
+      "target": "Atlas/Notes/coding/css/weight.md",
+      "slug": "coding/css/weight",
+      "sha256": "9441748aea6daeb762ea1638e64cea3251b7144a8dfb79e920f3210bf5747216"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/array/array.md",
+      "target": "Atlas/Notes/coding/data-structures/array/array.md",
+      "slug": "coding/data-structures/array/array",
+      "sha256": "4558b4fcd170a2e52c83aef220c34c6bcdce5f74b5fa14e1a26dc4f4f2428ea8"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/dictionary/dictionary.md",
+      "target": "Atlas/Notes/coding/data-structures/dictionary/dictionary.md",
+      "slug": "coding/data-structures/dictionary/dictionary",
+      "sha256": "95dcbd4e3c2118fd3ad6ca01ae1dbc33a1afe3a60d9a8d2c4f380413afb9370e"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/graph/graph.md",
+      "target": "Atlas/Notes/coding/data-structures/graph/graph.md",
+      "slug": "coding/data-structures/graph/graph",
+      "sha256": "9128a66daf3eb4182ceffe54d3e840ca5e8149dd555341534811187d645c9135"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/hashtable/hashtable-separate-chaining.md",
+      "target": "Atlas/Notes/coding/data-structures/hashtable/hashtable-separate-chaining.md",
+      "slug": "coding/data-structures/hashtable/hashtable-separate-chaining",
+      "sha256": "981122967d4911dba13cdb44547a06e9f89ce60c74b059c0d383b977003f8302"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/hashtable/hashtable.md",
+      "target": "Atlas/Notes/coding/data-structures/hashtable/hashtable.md",
+      "slug": "coding/data-structures/hashtable/hashtable",
+      "sha256": "e9b7fcfeded54ab3cf2ddb99401c01f404e80970026225888579ccac68aecbd9"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/heap/heap.md",
+      "target": "Atlas/Notes/coding/data-structures/heap/heap.md",
+      "slug": "coding/data-structures/heap/heap",
+      "sha256": "df46ce6f49e811afa2589c0648329603b3332c1db7a9cdc9680e4f2dca84ef57"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/linkedList/circular-linked-list.md",
+      "target": "Atlas/Notes/coding/data-structures/linkedList/circular-linked-list.md",
+      "slug": "coding/data-structures/linkedList/circular-linked-list",
+      "sha256": "176699c139565df6ff3b20d89c4e4a2a18432ee3d75bd55ff37054156c23cc95"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/linkedList/doubly-linked-list.md",
+      "target": "Atlas/Notes/coding/data-structures/linkedList/doubly-linked-list.md",
+      "slug": "coding/data-structures/linkedList/doubly-linked-list",
+      "sha256": "6282c569f441cacfd79547da5c8953db4b8a64d67d7621341fa32b547b6d4442"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/linkedList/linked-list.md",
+      "target": "Atlas/Notes/coding/data-structures/linkedList/linked-list.md",
+      "slug": "coding/data-structures/linkedList/linked-list",
+      "sha256": "ad0c4a9e2e453e2796f885f72d797cc8efbd187e44fc6dd7976442d7e9959364"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/linkedList/sorted-linked-list.md",
+      "target": "Atlas/Notes/coding/data-structures/linkedList/sorted-linked-list.md",
+      "slug": "coding/data-structures/linkedList/sorted-linked-list",
+      "sha256": "2eec341f2138b18a028c440920bf56c4444766b4bd4ca66fa1e4ec5d3dde79e1"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/queue/deque.md",
+      "target": "Atlas/Notes/coding/data-structures/queue/deque.md",
+      "slug": "coding/data-structures/queue/deque",
+      "sha256": "b368ecfe74f087c15c59742280f6df27ee059eee4c8b68ae55bea994a37af75d"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/queue/hotpotato.md",
+      "target": "Atlas/Notes/coding/data-structures/queue/hotpotato.md",
+      "slug": "coding/data-structures/queue/hotpotato",
+      "sha256": "9fd087c500b85790c83fbeba6495811063b044d9368892d54c7aeefd1e3b3bd2"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/queue/palindrome-checker.md",
+      "target": "Atlas/Notes/coding/data-structures/queue/palindrome-checker.md",
+      "slug": "coding/data-structures/queue/palindrome-checker",
+      "sha256": "7f743cdbc0b7eee13079966e44c0d3cb7b642ad2c6d17395db046c34cbd1ccd1"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/queue/queue.md",
+      "target": "Atlas/Notes/coding/data-structures/queue/queue.md",
+      "slug": "coding/data-structures/queue/queue",
+      "sha256": "df345b555c4b603bf8b786db6bf56de24f146491ccc3cb7e98c03f01423b7baa"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/set/set.md",
+      "target": "Atlas/Notes/coding/data-structures/set/set.md",
+      "slug": "coding/data-structures/set/set",
+      "sha256": "0a26d6bc16bfed21faccc2e390a4ad5042563759d4c133602f8568fab2819505"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/space-complexity/space-complexity.md",
+      "target": "Atlas/Notes/coding/data-structures/space-complexity/space-complexity.md",
+      "slug": "coding/data-structures/space-complexity/space-complexity",
+      "sha256": "69f42d13d5c1e255572fa21fd4fe8693e2a77cc7f26eb9aee64aed658bb87dcf"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/stack/stack-array.md",
+      "target": "Atlas/Notes/coding/data-structures/stack/stack-array.md",
+      "slug": "coding/data-structures/stack/stack-array",
+      "sha256": "cc559c3c0d0ce54e2a7bee9dc773e0187cbb0a0e14f8abec596a05cbeef54e54"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/stack/stack-intro.md",
+      "target": "Atlas/Notes/coding/data-structures/stack/stack-intro.md",
+      "slug": "coding/data-structures/stack/stack-intro",
+      "sha256": "df5a77291157cd82d262beeba0a5eeb3c6f658aaa715bc46c7b29ef5347fa763"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/time-complexity/time-complexity.md",
+      "target": "Atlas/Notes/coding/data-structures/time-complexity/time-complexity.md",
+      "slug": "coding/data-structures/time-complexity/time-complexity",
+      "sha256": "8f53be056abc80f2249ac3b9baad2ee76a5bd3e188b09a62ce7a37bc422d89bc"
+    },
+    {
+      "source": "src/content/docs/coding/data-structures/tree/binary-search-tree.md",
+      "target": "Atlas/Notes/coding/data-structures/tree/binary-search-tree.md",
+      "slug": "coding/data-structures/tree/binary-search-tree",
+      "sha256": "b2c84a8247308028b33d1899da183bdf2bd909fddf2f4d4ca50498064cebe0aa"
+    },
+    {
+      "source": "src/content/docs/coding/database/sql.md",
+      "target": "Atlas/Notes/coding/database/sql.md",
+      "slug": "coding/database/sql",
+      "sha256": "261de269b1579dd0508116ae9f9b02cf6fc40e202f51b544bf6eb8eefe42c00f"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/adapter-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/adapter-pattern-basics.md",
+      "slug": "coding/design-pattern/adapter-pattern-basics",
+      "sha256": "c9bb7616abcd17817e009358aeed1e843181d8d0508b8745d730b773c4d57986"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/bridge-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/bridge-pattern-basics.md",
+      "slug": "coding/design-pattern/bridge-pattern-basics",
+      "sha256": "77c1f8dbb36c29d50bc1c624eca03251c30c9db4aac8d9c7957463741c12a8a8"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/chain-of-responsibility-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/chain-of-responsibility-pattern-basics.md",
+      "slug": "coding/design-pattern/chain-of-responsibility-pattern-basics",
+      "sha256": "c0aa3b4ebda7d01bef16512a9d7dde6c74e9417c1c3c0fc6205d640082de308c"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/command-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/command-pattern-basics.md",
+      "slug": "coding/design-pattern/command-pattern-basics",
+      "sha256": "1c60e31fab874363ce49abfaad0c83e97c75927876a4695b45c185f37f0d04bc"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/composite-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/composite-pattern-basics.md",
+      "slug": "coding/design-pattern/composite-pattern-basics",
+      "sha256": "af0659bccb6e200ea40acecb1f6d6aa387a78b3ccedbe4bf262936aebe51ffbf"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/comprehensive-application-case.md",
+      "target": "Atlas/Notes/coding/design-pattern/comprehensive-application-case.md",
+      "slug": "coding/design-pattern/comprehensive-application-case",
+      "sha256": "eade9f49ba646270079d99e29cc2f2fbedc38cab6f2f6803b01de49a75da057e"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/decorator-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/decorator-pattern-basics.md",
+      "slug": "coding/design-pattern/decorator-pattern-basics",
+      "sha256": "3e6ccf29d67c87e8f08b21635e747ccba1e39a04c2707b8a92d48517a0aa5d51"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/design-principle-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/design-principle-basics.md",
+      "slug": "coding/design-pattern/design-principle-basics",
+      "sha256": "f43c8b613cc1bd7544a706d19cb0f377c319dfc328caacb2be1915104c90b476"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/facade-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/facade-pattern-basics.md",
+      "slug": "coding/design-pattern/facade-pattern-basics",
+      "sha256": "3afda35ec3b92c19417e6588319bba70fd9f8c81c82fa7ebf20e1acf85071a9e"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/factory-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/factory-pattern-basics.md",
+      "slug": "coding/design-pattern/factory-pattern-basics",
+      "sha256": "bb841a54550cb29f6d24a7462ef7a95a6ff7357fabc66efcba2d1c1ff7c97c6c"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/flyweight-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/flyweight-pattern-basics.md",
+      "slug": "coding/design-pattern/flyweight-pattern-basics",
+      "sha256": "8a4c12f830ac4e56faaf3e7b157d8f8d765052f114e4590af429c9985992bfff"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/iterator-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/iterator-pattern-basics.md",
+      "slug": "coding/design-pattern/iterator-pattern-basics",
+      "sha256": "87c490112b11c65c1ae3e5244fa0068e92cacacae31600c685ae7d368b7563fd"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/mediator-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/mediator-pattern-basics.md",
+      "slug": "coding/design-pattern/mediator-pattern-basics",
+      "sha256": "846ad0f6262e75be8465f842e64b450cabd7531f40f600c54f7aac30d2428887"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/memento-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/memento-pattern-basics.md",
+      "slug": "coding/design-pattern/memento-pattern-basics",
+      "sha256": "927ee0df8a7a2e9c4af4f2dd7aeebf61af815b35894e1dd73957084453e8f067"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/object-oriented-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/object-oriented-basics.md",
+      "slug": "coding/design-pattern/object-oriented-basics",
+      "sha256": "75e20e8d1dcd2e12cc78b33f44ad04791a1dbe512aa800f29b8fb1b50c3f323f"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/observer-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/observer-pattern-basics.md",
+      "slug": "coding/design-pattern/observer-pattern-basics",
+      "sha256": "9342003c3a38f00730f3afde0d6cdcfd36fec257690cb2c215eae5fba07e8bf3"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/prototype-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/prototype-pattern-basics.md",
+      "slug": "coding/design-pattern/prototype-pattern-basics",
+      "sha256": "b274271539520cead54a052dce7058937eed6c79096750f613b946d27aee6c48"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/proxy-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/proxy-pattern-basics.md",
+      "slug": "coding/design-pattern/proxy-pattern-basics",
+      "sha256": "95ca665e8226a50096df5bc2ad2a7be6122f92f587015289fa817d670278e3ea"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/singleton-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/singleton-pattern-basics.md",
+      "slug": "coding/design-pattern/singleton-pattern-basics",
+      "sha256": "fb68c1b24b015d7e4b7ba52c3a3e1c95608c2e74f902746e068bb1c71641a8d7"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/state-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/state-pattern-basics.md",
+      "slug": "coding/design-pattern/state-pattern-basics",
+      "sha256": "e727ab3df688a29484bc9d3d2a2bcc322b2d3d611a04692dcbf27f83a17fd44f"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/strategy-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/strategy-pattern-basics.md",
+      "slug": "coding/design-pattern/strategy-pattern-basics",
+      "sha256": "0a758d15f596f58d777100eff138649e77b1ae6d170c12d2d62e1964f8b78125"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/template-method-pattern-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/template-method-pattern-basics.md",
+      "slug": "coding/design-pattern/template-method-pattern-basics",
+      "sha256": "9a9e4be0d3f12c8ea8f6405658902c038d9e56ea82800963489be8c9176cd3f0"
+    },
+    {
+      "source": "src/content/docs/coding/design-pattern/uml-basics.md",
+      "target": "Atlas/Notes/coding/design-pattern/uml-basics.md",
+      "slug": "coding/design-pattern/uml-basics",
+      "sha256": "8bde343f49c121a5c3ac44712e5314e6cca38c3812aed704ea28f1cdcf7a6f2a"
+    },
+    {
+      "source": "src/content/docs/coding/framework/react/react-elements-children-parents.md",
+      "target": "Atlas/Notes/coding/framework/react/react-elements-children-parents.md",
+      "slug": "coding/framework/react/react-elements-children-parents",
+      "sha256": "80dded24cd6b00676cf4f2814426d4b4efe2b992d90dcd992e6e693c10e12117"
+    },
+    {
+      "source": "src/content/docs/coding/framework/react/react-re-renders.md",
+      "target": "Atlas/Notes/coding/framework/react/react-re-renders.md",
+      "slug": "coding/framework/react/react-re-renders",
+      "sha256": "5355731746a93f5d6d28db08e385affb03ca6bac9651b14de8fcb9bde9cbc6cc"
+    },
+    {
+      "source": "src/content/docs/coding/framework/runtime-compiletime.md",
+      "target": "Atlas/Notes/coding/framework/runtime-compiletime.md",
+      "slug": "coding/framework/runtime-compiletime",
+      "sha256": "aee9d722a74a6016c73201892f0a29bbdfbb46b18737e3e8b144f07af60035d1"
+    },
+    {
+      "source": "src/content/docs/coding/framework/supabase/supabase-auth.md",
+      "target": "Atlas/Notes/coding/framework/supabase/supabase-auth.md",
+      "slug": "coding/framework/supabase/supabase-auth",
+      "sha256": "8931f6ae9305c96eb195dcfc6ecd0e4f3f2f7d661faf3f1ac2ae91b87c3e070c"
+    },
+    {
+      "source": "src/content/docs/coding/framework/supabase/supabase-data-cd.md",
+      "target": "Atlas/Notes/coding/framework/supabase/supabase-data-cd.md",
+      "slug": "coding/framework/supabase/supabase-data-cd",
+      "sha256": "9d27ae6c3ac1bd3df4091e3de7bf8586a3550e6eedb61bb867d0f7e085b47f42"
+    },
+    {
+      "source": "src/content/docs/coding/framework/supabase/supabase-data-cr.md",
+      "target": "Atlas/Notes/coding/framework/supabase/supabase-data-cr.md",
+      "slug": "coding/framework/supabase/supabase-data-cr",
+      "sha256": "3f43d09a7b48173406772886356b1fd65c3751ec204c07a2f3ee0c4c058a3631"
+    },
+    {
+      "source": "src/content/docs/coding/framework/supabase/supabase-database-data-u.md",
+      "target": "Atlas/Notes/coding/framework/supabase/supabase-database-data-u.md",
+      "slug": "coding/framework/supabase/supabase-database-data-u",
+      "sha256": "e9b4966645dbc4b11164f50c3e1c4716c2f457acf6debb80b88591714de6e990"
+    },
+    {
+      "source": "src/content/docs/coding/framework/supabase/supabase-self-hosting.md",
+      "target": "Atlas/Notes/coding/framework/supabase/supabase-self-hosting.md",
+      "slug": "coding/framework/supabase/supabase-self-hosting",
+      "sha256": "557b9338e2fc6cb0a70ce5917f6c3cb7bf5cf86756918b39fa919b9ef57e0f6b"
+    },
+    {
+      "source": "src/content/docs/coding/framework/supabase/supabase-table-design.md",
+      "target": "Atlas/Notes/coding/framework/supabase/supabase-table-design.md",
+      "slug": "coding/framework/supabase/supabase-table-design",
+      "sha256": "cccee8576c883f112c25e5da4ca4296d345fc76c802a12b86c2b06cc37b0724d"
+    },
+    {
+      "source": "src/content/docs/coding/framework/vue/vue2-build.md",
+      "target": "Atlas/Notes/coding/framework/vue/vue2-build.md",
+      "slug": "coding/framework/vue/vue2-build",
+      "sha256": "8eebcf8e9168de320fa2cc5a130a099ae3adc94d8253e7dd294d082ffe94fb90"
+    },
+    {
+      "source": "src/content/docs/coding/framework/vue/vue2-init-process.md",
+      "target": "Atlas/Notes/coding/framework/vue/vue2-init-process.md",
+      "slug": "coding/framework/vue/vue2-init-process",
+      "sha256": "ddf03b930bb3e6f3cab9a71ca1234bf687c0d6902ab395b714967b348a6798a3"
+    },
+    {
+      "source": "src/content/docs/coding/framework/vue/vue2-learn-prepare.md",
+      "target": "Atlas/Notes/coding/framework/vue/vue2-learn-prepare.md",
+      "slug": "coding/framework/vue/vue2-learn-prepare",
+      "sha256": "338c78d5b01ea723225ced17e2f2dc380c7389c27627289621c14361a69a794b"
+    },
+    {
+      "source": "src/content/docs/coding/framework/vue/vue2-reactivity.md",
+      "target": "Atlas/Notes/coding/framework/vue/vue2-reactivity.md",
+      "slug": "coding/framework/vue/vue2-reactivity",
+      "sha256": "fa658d2774b225dd6e10198378c0c3b32da9d8e7e3b376a269801ffb8408df3b"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/babel.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/babel.md",
+      "slug": "coding/front-end-engineering/babel",
+      "sha256": "a3b25b0e4413300d9b43eb9a74cfd63def1d2f8c7187a8e0c6f3bb51029b939d"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/build-frontend-project-standardization.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/build-frontend-project-standardization.md",
+      "slug": "coding/front-end-engineering/build-frontend-project-standardization",
+      "sha256": "a297e17862e864c62ecfff44c392779f8d37800d89431d9cf08b5359c9940201"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/cicd/cicd-intro.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/cicd/cicd-intro.md",
+      "slug": "coding/front-end-engineering/cicd/cicd-intro",
+      "sha256": "a38d38b25b7c95f435b05e5a870cdd197965961150dbc4d5835a7ed53fc2b933"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/cicd/jenkins-intro.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/cicd/jenkins-intro.md",
+      "slug": "coding/front-end-engineering/cicd/jenkins-intro",
+      "sha256": "121a083db32e3079b8510eba23b513adc4cafcff57e7d991e73ec960cac5d865"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/deploy/environment-release.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/deploy/environment-release.md",
+      "slug": "coding/front-end-engineering/deploy/environment-release",
+      "sha256": "103c23792696c9e4f9205815f4d97d9330d33d7f67d82c116c3fa407949b7580"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/docker/docker-intro.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/docker/docker-intro.md",
+      "slug": "coding/front-end-engineering/docker/docker-intro",
+      "sha256": "112cd3c5632aa879d23db730e3db7a89be35935f0d00b8f5863e7867b75ac04e"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/github-action-for-vuepress.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/github-action-for-vuepress.md",
+      "slug": "coding/front-end-engineering/github-action-for-vuepress",
+      "sha256": "416cd4d5076ff1f2429244619e155562e5bf08627c39d416db2e92e88e107038"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/jsdoc.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/jsdoc.md",
+      "slug": "coding/front-end-engineering/jsdoc",
+      "sha256": "13d4618aaef41e46a2388f1ca96ca197d814818f953abda072238d00b84f1625"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/npm/npm-scoped-packages.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/npm/npm-scoped-packages.md",
+      "slug": "coding/front-end-engineering/npm/npm-scoped-packages",
+      "sha256": "35af8a5863ba17ab4ff2083c8e3b6366da8e710fee5b3aa8599cd238bd371c80"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/release-strategy/backend-release-strategy.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/release-strategy/backend-release-strategy.md",
+      "slug": "coding/front-end-engineering/release-strategy/backend-release-strategy",
+      "sha256": "940cea1039b6f219f76b3fdd58a8414c09516fdd33ca50b9c220b53b42eb8e21"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/release-strategy/frontend-release-strategy.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/release-strategy/frontend-release-strategy.md",
+      "slug": "coding/front-end-engineering/release-strategy/frontend-release-strategy",
+      "sha256": "89c437ff478bbd3ff7cee46e803a840a5a726b69bc4eed1e0d2b1eb73a709016"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/travis-ci-for-vuepress.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/travis-ci-for-vuepress.md",
+      "slug": "coding/front-end-engineering/travis-ci-for-vuepress",
+      "sha256": "dc0730b9e26805fb7ea71df38131cbd2127757f90af7fe6909d66df2a2c439b7"
+    },
+    {
+      "source": "src/content/docs/coding/front-end-engineering/webpack/webpack-loader.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/webpack/webpack-loader.md",
+      "slug": "coding/front-end-engineering/webpack/webpack-loader",
+      "sha256": "d9aa8320387091b9d501c57a4d21417ce34b8a1656605e9e237ffe92b4242356"
+    },
+    {
+      "source": "src/content/docs/coding/html/attrs.md",
+      "target": "Atlas/Notes/coding/html/attrs.md",
+      "slug": "coding/html/attrs",
+      "sha256": "70604b1900ceb8cd32f5bbab492a7db70a81cb09cbcf6b20ff149378d42145de"
+    },
+    {
+      "source": "src/content/docs/coding/html/favicon.md",
+      "target": "Atlas/Notes/coding/html/favicon.md",
+      "slug": "coding/html/favicon",
+      "sha256": "e01eaddad3500af308da341b321b799a2c9b5495fd83bf506b0a4ffea04ef0e1"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/apply-call-bind.md",
+      "target": "Atlas/Notes/coding/javascript/apply-call-bind.md",
+      "slug": "coding/javascript/apply-call-bind",
+      "sha256": "b3b9219ea3e97b4793855b14af4fa555f55487f215873b9bc17c8ee07b09046f"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/compare-value.md",
+      "target": "Atlas/Notes/coding/javascript/compare-value.md",
+      "slug": "coding/javascript/compare-value",
+      "sha256": "2cae29a78735512cf8a5d02d701b4e777a06efef0d950b28a81bac4ef1831889"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/compose-pipe.md",
+      "target": "Atlas/Notes/coding/javascript/compose-pipe.md",
+      "slug": "coding/javascript/compose-pipe",
+      "sha256": "9bb3c2f91dcda6ed7c8741bd4e3ad3871bb17a3e6bc904258cb9f586b98e5ce2"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/currying.md",
+      "target": "Atlas/Notes/coding/javascript/currying.md",
+      "slug": "coding/javascript/currying",
+      "sha256": "9b5445c42427f8765ade2f29de29904d43509be896f44effbb466805b562d6b3"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/data-element.md",
+      "target": "Atlas/Notes/coding/javascript/data-element.md",
+      "slug": "coding/javascript/data-element",
+      "sha256": "9624f08596b8664152fd74b4e7e46e165d7fc13da552573732eb2faa25f9d408"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/deep-copy.md",
+      "target": "Atlas/Notes/coding/javascript/deep-copy.md",
+      "slug": "coding/javascript/deep-copy",
+      "sha256": "1d1fdb3dbfc897a7aec3fcdf42ac1ca88e8235162fd7e2efce6c735ae29a2f6b"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/eventloop.md",
+      "target": "Atlas/Notes/coding/javascript/eventloop.md",
+      "slug": "coding/javascript/eventloop",
+      "sha256": "be435b4f398d978638971e768fee7e2aeae888f8884137fa64ee76a1c3f67fa7"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/functional-programing.md",
+      "target": "Atlas/Notes/coding/javascript/functional-programing.md",
+      "slug": "coding/javascript/functional-programing",
+      "sha256": "0723993d6a888a206ad2f8b48e408cd393db7e56ba996ee81fd527bf76f415e0"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/handle-object-func-error.md",
+      "target": "Atlas/Notes/coding/javascript/handle-object-func-error.md",
+      "slug": "coding/javascript/handle-object-func-error",
+      "sha256": "2e347e6051ff3869c584468027415695a7bf1c8ee150cfdbe3a41a8d4fd548e1"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/higher-order-function.md",
+      "target": "Atlas/Notes/coding/javascript/higher-order-function.md",
+      "slug": "coding/javascript/higher-order-function",
+      "sha256": "e5041e6fcc8b1922a4ece6f52e84d51f18e700f777c742fdd761a43899993454"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/js-closures.md",
+      "target": "Atlas/Notes/coding/javascript/js-closures.md",
+      "slug": "coding/javascript/js-closures",
+      "sha256": "8d2fff681efbd65fbfb44ae1e2efd58e7f5a481d2e4119fbf09792b324091598"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/memory.md",
+      "target": "Atlas/Notes/coding/javascript/memory.md",
+      "slug": "coding/javascript/memory",
+      "sha256": "d09f6ffd37edf2b095abcf3dfc98f373269e4f0f9c32469359b99e38d33f1809"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/out-script.md",
+      "target": "Atlas/Notes/coding/javascript/out-script.md",
+      "slug": "coding/javascript/out-script",
+      "sha256": "42574be7a2a27555f844541856cbf0308efbd9a215788a36de76f3d9ec123b23"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/promise/async-concurrency-control/1-async-queues.md",
+      "target": "Atlas/Notes/coding/javascript/promise/async-concurrency-control/1-async-queues.md",
+      "slug": "coding/javascript/promise/async-concurrency-control/1-async-queues",
+      "sha256": "4f840bc73b99dea65be8e0f679e29f86a9b415055467096ce30e11f006849ee3"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/promise/serial/1-exercise-serial-request.md",
+      "target": "Atlas/Notes/coding/javascript/promise/serial/1-exercise-serial-request.md",
+      "slug": "coding/javascript/promise/serial/1-exercise-serial-request",
+      "sha256": "8349a60778fa54c2e834783634804e54caf741aca273a82d72da312c8f4e9a32"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/promise/traffic-light/1-exercise-traffic-light.md",
+      "target": "Atlas/Notes/coding/javascript/promise/traffic-light/1-exercise-traffic-light.md",
+      "slug": "coding/javascript/promise/traffic-light/1-exercise-traffic-light",
+      "sha256": "29f8063b089977fdcdf8e5bd1b12657383e923e276fc2a1952e42120aff278a1"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/this.md",
+      "target": "Atlas/Notes/coding/javascript/this.md",
+      "slug": "coding/javascript/this",
+      "sha256": "f8477c29d57cfdab5b5c5ce02d4cef897c37472602bb8b903a6a7124864b9d1c"
+    },
+    {
+      "source": "src/content/docs/coding/javascript/throttle-debounce.md",
+      "target": "Atlas/Notes/coding/javascript/throttle-debounce.md",
+      "slug": "coding/javascript/throttle-debounce",
+      "sha256": "1196273d920a5cb76af2e612f3b76a1fa3303a449d0fc7562c14ce765b8e8d63"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/contains-duplicate.md",
+      "target": "Atlas/Notes/coding/leetcode/array/contains-duplicate.md",
+      "slug": "coding/leetcode/array/contains-duplicate",
+      "sha256": "cb691a25cdd7d526fd59dca84d47d4354226f39af9d92af7cc49a65eda325df4"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/fruit-into-baskets.md",
+      "target": "Atlas/Notes/coding/leetcode/array/fruit-into-baskets.md",
+      "slug": "coding/leetcode/array/fruit-into-baskets",
+      "sha256": "3c11fe333d98d4976674d81980b44ca9d40782963d3f9377afe3b07e90926a77"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/intersection-of-two-arrays-ii.md",
+      "target": "Atlas/Notes/coding/leetcode/array/intersection-of-two-arrays-ii.md",
+      "slug": "coding/leetcode/array/intersection-of-two-arrays-ii",
+      "sha256": "a6994b2d850c9b05d55cfe66fd45b125e98a11bf58a6ba198f7370d2e7570e6f"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/merge-sorted-array.md",
+      "target": "Atlas/Notes/coding/leetcode/array/merge-sorted-array.md",
+      "slug": "coding/leetcode/array/merge-sorted-array",
+      "sha256": "df73267539b1695e35d5cd8589da71fdcb86eba9182e58791d3301ed38d1b080"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/minimum-size-subarray-sum.md",
+      "target": "Atlas/Notes/coding/leetcode/array/minimum-size-subarray-sum.md",
+      "slug": "coding/leetcode/array/minimum-size-subarray-sum",
+      "sha256": "03b329f8fcd53e62cdcf12dbc0139543c1b682567c4bbaad131178c3112bc338"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/move-zeroes.md",
+      "target": "Atlas/Notes/coding/leetcode/array/move-zeroes.md",
+      "slug": "coding/leetcode/array/move-zeroes",
+      "sha256": "dc1b1b402e10eb94ad7ec2d453f2c8077329a398101f98816bdb8f3725a52898"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/product-of-array-except-self.md",
+      "target": "Atlas/Notes/coding/leetcode/array/product-of-array-except-self.md",
+      "slug": "coding/leetcode/array/product-of-array-except-self",
+      "sha256": "5beda648fadfcf9007c76a35b3f3120604598cc544d41beaa40ad53fb21401da"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/remove-duplicates-from-sorted-array.md",
+      "target": "Atlas/Notes/coding/leetcode/array/remove-duplicates-from-sorted-array.md",
+      "slug": "coding/leetcode/array/remove-duplicates-from-sorted-array",
+      "sha256": "f4f4ad99cdc64bdb555ca4bf9784a984ba8a40b44b10038222dc9695e24f953e"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/remove-element.md",
+      "target": "Atlas/Notes/coding/leetcode/array/remove-element.md",
+      "slug": "coding/leetcode/array/remove-element",
+      "sha256": "acd4e34f95e15534efec41f8ac42dee79c67afa1b52975e13192e505acf4954f"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/search-insert-position.md",
+      "target": "Atlas/Notes/coding/leetcode/array/search-insert-position.md",
+      "slug": "coding/leetcode/array/search-insert-position",
+      "sha256": "91808a78af23043adef1aee6fb5e00b1340ff0461711a1922914c23e40ae3d54"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/sort-array-by-parity-ii.md",
+      "target": "Atlas/Notes/coding/leetcode/array/sort-array-by-parity-ii.md",
+      "slug": "coding/leetcode/array/sort-array-by-parity-ii",
+      "sha256": "2fdc446570bd40d72d9f5e6d0e4f6b7b31ff526bd6117be61e4206da2e8e7507"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/sort-array-by-parity.md",
+      "target": "Atlas/Notes/coding/leetcode/array/sort-array-by-parity.md",
+      "slug": "coding/leetcode/array/sort-array-by-parity",
+      "sha256": "41201f51bb0947782f8cd53d6541117233d2f808297f4e99734879cc7c0b5d56"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/sort-colors.md",
+      "target": "Atlas/Notes/coding/leetcode/array/sort-colors.md",
+      "slug": "coding/leetcode/array/sort-colors",
+      "sha256": "cd447c6cbab3a7d9972391fce136ca9287f49b6d1fff1d6ba26b55af11803d45"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/array/twosum.md",
+      "target": "Atlas/Notes/coding/leetcode/array/twosum.md",
+      "slug": "coding/leetcode/array/twosum",
+      "sha256": "9bae8415c7cbe717842e50af7b6e8ef3d12cecc52f8a25ffeb5692e446967145"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/binary-search/guess-number-higher-or-lower.md",
+      "target": "Atlas/Notes/coding/leetcode/binary-search/guess-number-higher-or-lower.md",
+      "slug": "coding/leetcode/binary-search/guess-number-higher-or-lower",
+      "sha256": "24e01d6d71344a9f6e502367a3f9d6d2e44551b80435d35705857e6efad7e455"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dictionary/longest-substring-without-repeating-characters.md",
+      "target": "Atlas/Notes/coding/leetcode/dictionary/longest-substring-without-repeating-characters.md",
+      "slug": "coding/leetcode/dictionary/longest-substring-without-repeating-characters",
+      "sha256": "1172b6326fa435e33c96a91b2d5f59d472aea95e37c0c880c3273c42fd4865e5"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dictionary/minimum-window-substring.md",
+      "target": "Atlas/Notes/coding/leetcode/dictionary/minimum-window-substring.md",
+      "slug": "coding/leetcode/dictionary/minimum-window-substring",
+      "sha256": "312432c7772c327ce85c8dfe4d09124bbf107a91d6fbe35c6e6bfeeba166aae1"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dynamic-programming/climbing-stairs.md",
+      "target": "Atlas/Notes/coding/leetcode/dynamic-programming/climbing-stairs.md",
+      "slug": "coding/leetcode/dynamic-programming/climbing-stairs",
+      "sha256": "67381a78ad8965ffb18550712472f646cd882c9d40ec6f3b137d9dec6b1d737c"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dynamic-programming/fibonacci-number.md",
+      "target": "Atlas/Notes/coding/leetcode/dynamic-programming/fibonacci-number.md",
+      "slug": "coding/leetcode/dynamic-programming/fibonacci-number",
+      "sha256": "960ff13fda7d402e063ba1a32104983e9d4d167f724b303dd1599d145a612d82"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dynamic-programming/house-robber-ii.md",
+      "target": "Atlas/Notes/coding/leetcode/dynamic-programming/house-robber-ii.md",
+      "slug": "coding/leetcode/dynamic-programming/house-robber-ii",
+      "sha256": "f4feeb534c494e75aa263ffafe547d635ad15faa0fa042ca16243eb57690a913"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dynamic-programming/house-robber.md",
+      "target": "Atlas/Notes/coding/leetcode/dynamic-programming/house-robber.md",
+      "slug": "coding/leetcode/dynamic-programming/house-robber",
+      "sha256": "5a17cdf7c2017e9dee2dddd083e1acb68eb2e5dd7d5a240fb5544403f32a9b42"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dynamic-programming/longest-increasing-subsequence.md",
+      "target": "Atlas/Notes/coding/leetcode/dynamic-programming/longest-increasing-subsequence.md",
+      "slug": "coding/leetcode/dynamic-programming/longest-increasing-subsequence",
+      "sha256": "728120703119176d9b17d96f2ac2673e14a3dc48e61b564fe8dcd57559e66561"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dynamic-programming/maximum-subarray.md",
+      "target": "Atlas/Notes/coding/leetcode/dynamic-programming/maximum-subarray.md",
+      "slug": "coding/leetcode/dynamic-programming/maximum-subarray",
+      "sha256": "378ecf83b586b62f89d4437a72bd18d992e1af5439ba6b22d6e27f96e992ba4a"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dynamic-programming/min-triangle-path-sum.md",
+      "target": "Atlas/Notes/coding/leetcode/dynamic-programming/min-triangle-path-sum.md",
+      "slug": "coding/leetcode/dynamic-programming/min-triangle-path-sum",
+      "sha256": "b0099c8afe9af877798f850d23ac56b4c3de81de5ae27334e2cc4ef975e545e4"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/dynamic-programming/minimum-path-sum.md",
+      "target": "Atlas/Notes/coding/leetcode/dynamic-programming/minimum-path-sum.md",
+      "slug": "coding/leetcode/dynamic-programming/minimum-path-sum",
+      "sha256": "582e6f3027af41f6c0979845045f32a92e93c70c0a92afab2c00d8cbe4f73193"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/graph/clone-graph.md",
+      "target": "Atlas/Notes/coding/leetcode/graph/clone-graph.md",
+      "slug": "coding/leetcode/graph/clone-graph",
+      "sha256": "f013e9ce5c04a00c0468a84e843bf9288117e6f78a767e842b663dbd67dd4c2c"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/graph/pacific-atlantic-water-flow.md",
+      "target": "Atlas/Notes/coding/leetcode/graph/pacific-atlantic-water-flow.md",
+      "slug": "coding/leetcode/graph/pacific-atlantic-water-flow",
+      "sha256": "13a5b8da70cc8535f80a35a5c6a67b7ac39cb56b771c0f447be3596af8353870"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/greedy-algorithm/assign-cookies.md",
+      "target": "Atlas/Notes/coding/leetcode/greedy-algorithm/assign-cookies.md",
+      "slug": "coding/leetcode/greedy-algorithm/assign-cookies",
+      "sha256": "a7ea9a65f718d2fc3f98e937649e4b1b9cd1cc8a8970fb7ab3faf7aba75f07ca"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/heap/kth-largest-element-in-an-array.md",
+      "target": "Atlas/Notes/coding/leetcode/heap/kth-largest-element-in-an-array.md",
+      "slug": "coding/leetcode/heap/kth-largest-element-in-an-array",
+      "sha256": "32a3a964239fc01e08d323dac81fae6e8ff131ab33b86691f00ef0081cfbe6fc"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/heap/merge-k-sorted-lists.md",
+      "target": "Atlas/Notes/coding/leetcode/heap/merge-k-sorted-lists.md",
+      "slug": "coding/leetcode/heap/merge-k-sorted-lists",
+      "sha256": "cb4a1143906522494f795f575918a6289273beb77ae5b8a008c41e97f0d40fee"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/heap/top-k-frequent-elements.md",
+      "target": "Atlas/Notes/coding/leetcode/heap/top-k-frequent-elements.md",
+      "slug": "coding/leetcode/heap/top-k-frequent-elements",
+      "sha256": "2b2913b9d86d4e6ff586617a1c7456fa3f5cea13f1bf745fd19562175d767f2a"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/linkedList/add-two-numbers.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/add-two-numbers.md",
+      "slug": "coding/leetcode/linkedList/add-two-numbers",
+      "sha256": "ee00d43d133b47c77faef1a5a4faa61207a0c1543974e6dbeef42455ad9c06e8"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/linkedList/delete-node-in-a-linked-list.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/delete-node-in-a-linked-list.md",
+      "slug": "coding/leetcode/linkedList/delete-node-in-a-linked-list",
+      "sha256": "6374c9cc13950e15769ff7a439efbe74cbe9cacc13d14a9172b94cf8da14a231"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/linkedList/linked-list-cycle.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/linked-list-cycle.md",
+      "slug": "coding/leetcode/linkedList/linked-list-cycle",
+      "sha256": "9204a76c9b463a01097f722570da5cd9a824bcff3dff062d3ff689a0b497f1ae"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/linkedList/merge-two-sorted-lists.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/merge-two-sorted-lists.md",
+      "slug": "coding/leetcode/linkedList/merge-two-sorted-lists",
+      "sha256": "b10bd18e57938ed5d0bfce5546cce33d8190f0cc0651707b7ddab5e70d8f21ca"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/linkedList/remove-duplicates-from-sorted-list.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/remove-duplicates-from-sorted-list.md",
+      "slug": "coding/leetcode/linkedList/remove-duplicates-from-sorted-list",
+      "sha256": "076b2525c773fadfe9cba52e6e2c04be98eb17c13ee99c388a8fc4af6a98abb1"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/linkedList/remove-linked-list-elements.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/remove-linked-list-elements.md",
+      "slug": "coding/leetcode/linkedList/remove-linked-list-elements",
+      "sha256": "126f9e76a18945019c4140d9f52536ed0b56c0be6bdc4820278db9c3d118df53"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/linkedList/reverse-linked-list-ii.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/reverse-linked-list-ii.md",
+      "slug": "coding/leetcode/linkedList/reverse-linked-list-ii",
+      "sha256": "538bd43b223ab582b124e380315418466dd342bd6780d5e4e6a88e16075248f5"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/linkedList/reverse-linked-list.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/reverse-linked-list.md",
+      "slug": "coding/leetcode/linkedList/reverse-linked-list",
+      "sha256": "7005cef6fbad82ab326033622909459fcccf17a03b4d6db5c3c872eb08fc1532"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/methods/binary-search.md",
+      "target": "Atlas/Notes/coding/leetcode/methods/binary-search.md",
+      "slug": "coding/leetcode/methods/binary-search",
+      "sha256": "b637c42b515d5a7034732c455743590f910e6c354888025ad127eb705782f8f4"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/queue/number-of-recent-calls.md",
+      "target": "Atlas/Notes/coding/leetcode/queue/number-of-recent-calls.md",
+      "slug": "coding/leetcode/queue/number-of-recent-calls",
+      "sha256": "3a7c5bf3c5fe387bdb09f5cd192dfc5dc4662ba96a558da8aa6935b40ab4f6b6"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/stack/valid-parentheses.md",
+      "target": "Atlas/Notes/coding/leetcode/stack/valid-parentheses.md",
+      "slug": "coding/leetcode/stack/valid-parentheses",
+      "sha256": "99254b96e9097358b5f93cd7c33bcafb8d8118348b968f00c3c90f02f0b2897f"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/binary-tree-inorder-traversal.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/binary-tree-inorder-traversal.md",
+      "slug": "coding/leetcode/tree/binary-tree-inorder-traversal",
+      "sha256": "3d35b96573ace3a3c5f90b8af2c059f264899ccd45c3373a1ebc306b8b6bebe6"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/binary-tree-level-order-traversal.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/binary-tree-level-order-traversal.md",
+      "slug": "coding/leetcode/tree/binary-tree-level-order-traversal",
+      "sha256": "45d39546af4c2c42813dfacf20b2a19bc19119e3acdaf357ae4eb049ce4692d4"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/binary-tree-right-side-view.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/binary-tree-right-side-view.md",
+      "slug": "coding/leetcode/tree/binary-tree-right-side-view",
+      "sha256": "1e842ef57c46e5a56f08bf5204d16408a403387bf351282a2a3117170f18de43"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/invert-binary-tree.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/invert-binary-tree.md",
+      "slug": "coding/leetcode/tree/invert-binary-tree",
+      "sha256": "f1da214ac4f6d6129669c6fd6ece03c2a760035287d5dde39c383dcadc180a27"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/lowest-common-ancestor-of-a-binary-search-tree.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/lowest-common-ancestor-of-a-binary-search-tree.md",
+      "slug": "coding/leetcode/tree/lowest-common-ancestor-of-a-binary-search-tree",
+      "sha256": "e19762201bf5b5957a3213a2f05b84bfb04c7af59e918c5ca9882f9dc5fec063"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/maximum-depth-of-binary-tree.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/maximum-depth-of-binary-tree.md",
+      "slug": "coding/leetcode/tree/maximum-depth-of-binary-tree",
+      "sha256": "3568691e29dc82c95b596849d7298bbdbe1b8b7b2d4d756a16e32d74d591883c"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/minimum-depth-of-binary-tree.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/minimum-depth-of-binary-tree.md",
+      "slug": "coding/leetcode/tree/minimum-depth-of-binary-tree",
+      "sha256": "01a1a97bb02f1891239887b7f585db7bb1c07e8f248449c7639055e5c59f341b"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/same-tree.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/same-tree.md",
+      "slug": "coding/leetcode/tree/same-tree",
+      "sha256": "359a2168c86791099d34a01eebf553d3abd54164532b65190e71a777d091e3e9"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/symmetric-tree.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/symmetric-tree.md",
+      "slug": "coding/leetcode/tree/symmetric-tree",
+      "sha256": "16407fa3abf8fe2c230ed8bd7dde2def2202f21ea67f008a71b39415537e85d3"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/tree/validate-binary-search-tree.md",
+      "target": "Atlas/Notes/coding/leetcode/tree/validate-binary-search-tree.md",
+      "slug": "coding/leetcode/tree/validate-binary-search-tree",
+      "sha256": "7f1c0788296b3727007bd9de51293e2e99c9426f3f84afadee1b47794c89ded7"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/two-pointers/is-subsequence.md",
+      "target": "Atlas/Notes/coding/leetcode/two-pointers/is-subsequence.md",
+      "slug": "coding/leetcode/two-pointers/is-subsequence",
+      "sha256": "2f96596967ccf3d215e54b03a3f28fa605dc6c1100b55e999a5c78ad2071c758"
+    },
+    {
+      "source": "src/content/docs/coding/leetcode/two-pointers/valid-palindrome.md",
+      "target": "Atlas/Notes/coding/leetcode/two-pointers/valid-palindrome.md",
+      "slug": "coding/leetcode/two-pointers/valid-palindrome",
+      "sha256": "990adea54a0f19da217ac9fee4294ec628271e9aadd128c1630b6da4054609d2"
+    },
+    {
+      "source": "src/content/docs/coding/network/cache/bfcache.md",
+      "target": "Atlas/Notes/coding/network/cache/bfcache.md",
+      "slug": "coding/network/cache/bfcache",
+      "sha256": "40651d704c248d99eb0cb32c0f6aa476e91a4658dac8f7c07fce90501e2d1735"
+    },
+    {
+      "source": "src/content/docs/coding/network/cache/browser-load-mode-http-cache.md",
+      "target": "Atlas/Notes/coding/network/cache/browser-load-mode-http-cache.md",
+      "slug": "coding/network/cache/browser-load-mode-http-cache",
+      "sha256": "2d9a044c216111fc56e986f8fd984a4c9a4adb6c6bdcd88882fe0bb5bb1a082e"
+    },
+    {
+      "source": "src/content/docs/coding/network/cache/cache-algorithm.md",
+      "target": "Atlas/Notes/coding/network/cache/cache-algorithm.md",
+      "slug": "coding/network/cache/cache-algorithm",
+      "sha256": "2df2d9feddfa0e35eec0d5507ba2b6d081c868bf40f25f2e5ae5e4dd72aedc48"
+    },
+    {
+      "source": "src/content/docs/coding/network/cache/frontend-http-cache-solution.md",
+      "target": "Atlas/Notes/coding/network/cache/frontend-http-cache-solution.md",
+      "slug": "coding/network/cache/frontend-http-cache-solution",
+      "sha256": "43eeaf647849225262d73fd07a2e668fd620fc8a2ed789a75983ceec05d4e0a4"
+    },
+    {
+      "source": "src/content/docs/coding/network/cache/memory-cache-disk-cache.md",
+      "target": "Atlas/Notes/coding/network/cache/memory-cache-disk-cache.md",
+      "slug": "coding/network/cache/memory-cache-disk-cache",
+      "sha256": "4084b1ff7424b24117524f8b2b4b0cc14f25b412a00451138cf79c361104b1ca"
+    },
+    {
+      "source": "src/content/docs/coding/network/cache/network-http-cache.md",
+      "target": "Atlas/Notes/coding/network/cache/network-http-cache.md",
+      "slug": "coding/network/cache/network-http-cache",
+      "sha256": "5ea4ddf496bf436d9a0394959f4db271c0082bd5c745a04ab44f08d84e4ce588"
+    },
+    {
+      "source": "src/content/docs/coding/network/cache/service-worker-cache.md",
+      "target": "Atlas/Notes/coding/network/cache/service-worker-cache.md",
+      "slug": "coding/network/cache/service-worker-cache",
+      "sha256": "90adbb3bf8e127b62ffa61b4a717f2a26befb54e2b76342d3bbc5b21c49253e4"
+    },
+    {
+      "source": "src/content/docs/coding/network/http/OSI.md",
+      "target": "Atlas/Notes/coding/network/http/OSI.md",
+      "slug": "coding/network/http/OSI",
+      "sha256": "0ad35e1a242408fe67c4a17398ebb49a4eb22e238b681c684d457cfc9a04289c"
+    },
+    {
+      "source": "src/content/docs/coding/network/http/URI-URL-URN.md",
+      "target": "Atlas/Notes/coding/network/http/URI-URL-URN.md",
+      "slug": "coding/network/http/URI-URL-URN",
+      "sha256": "f090282f3830d164764e481e11e717207c91c1d13241ec827edcc88b8aca6f97"
+    },
+    {
+      "source": "src/content/docs/coding/network/http/fe-safeness.md",
+      "target": "Atlas/Notes/coding/network/http/fe-safeness.md",
+      "slug": "coding/network/http/fe-safeness",
+      "sha256": "37c3ed0787210193872ad0c1bbca56fb4cd4deb767aee90e4ec6815e1603e791"
+    },
+    {
+      "source": "src/content/docs/coding/network/http/http-history.md",
+      "target": "Atlas/Notes/coding/network/http/http-history.md",
+      "slug": "coding/network/http/http-history",
+      "sha256": "062506236c16a71f5bb0ae88b4de2d3970df01bfa656e2e5afd4ed9f8e4a837e"
+    },
+    {
+      "source": "src/content/docs/coding/network/http/http-message.md",
+      "target": "Atlas/Notes/coding/network/http/http-message.md",
+      "slug": "coding/network/http/http-message",
+      "sha256": "508d58eddc6374ffe3dd326e15bd4dc421a34c0ca2c368b794ba99d81a39368d"
+    },
+    {
+      "source": "src/content/docs/coding/network/http/shake-hands.md",
+      "target": "Atlas/Notes/coding/network/http/shake-hands.md",
+      "slug": "coding/network/http/shake-hands",
+      "sha256": "1fa16feb0c17c2c8b095c60f39f178e96c57cc7a43795f5c723d86e24186cef2"
+    },
+    {
+      "source": "src/content/docs/coding/network/http/tcp-ip.md",
+      "target": "Atlas/Notes/coding/network/http/tcp-ip.md",
+      "slug": "coding/network/http/tcp-ip",
+      "sha256": "95837caceba13a8f97056f9cf98daae45dc6dd67dceb7e0e89d437d900205e33"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/ts-class.md",
+      "target": "Atlas/Notes/coding/typescript/advance/ts-class.md",
+      "slug": "coding/typescript/advance/ts-class",
+      "sha256": "253ba867563273369b6c3b3fce8ddc1f026ddf6be4eb9b42cfa75ad95401a043"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/ts-decorator.md",
+      "target": "Atlas/Notes/coding/typescript/advance/ts-decorator.md",
+      "slug": "coding/typescript/advance/ts-decorator",
+      "sha256": "8454bfe46a2409b934eb163ac9a80dd263a192f0e6397eef06e4c0671237e999"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/ts-enum.md",
+      "target": "Atlas/Notes/coding/typescript/advance/ts-enum.md",
+      "slug": "coding/typescript/advance/ts-enum",
+      "sha256": "d7b96470d9e29de8c81e482f563e08bdd8ade49101a0ed0f069555ffd118acc1"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/ts-generics.md",
+      "target": "Atlas/Notes/coding/typescript/advance/ts-generics.md",
+      "slug": "coding/typescript/advance/ts-generics",
+      "sha256": "a87cdf6769c7ad7cc09885ab9ff446db73c9c90d69393a11e88ecd08af727bcf"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/ts-mixins.md",
+      "target": "Atlas/Notes/coding/typescript/advance/ts-mixins.md",
+      "slug": "coding/typescript/advance/ts-mixins",
+      "sha256": "f5348a168a7c8ed48c4f64871bc989d643ab9bed545742b2d0c8a94e9275f398"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/ts-three-diagonal.md",
+      "target": "Atlas/Notes/coding/typescript/advance/ts-three-diagonal.md",
+      "slug": "coding/typescript/advance/ts-three-diagonal",
+      "sha256": "4cf2bdf6cc9502baf487a5a589fde0b26cbee6217aa5116b10c2257fd39a6997"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/ts-tuple.md",
+      "target": "Atlas/Notes/coding/typescript/advance/ts-tuple.md",
+      "slug": "coding/typescript/advance/ts-tuple",
+      "sha256": "fcf5f05569a572d7ea4e7cdaecbdbc815a1f4e97745fef940606160a2c2f4d46"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/ts-utility.md",
+      "target": "Atlas/Notes/coding/typescript/advance/ts-utility.md",
+      "slug": "coding/typescript/advance/ts-utility",
+      "sha256": "d09f9d326c7a57bd963bf86aea3fabd199f762ac36543f91b87b09fb0a7ea505"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/advance/type-aliases.md",
+      "target": "Atlas/Notes/coding/typescript/advance/type-aliases.md",
+      "slug": "coding/typescript/advance/type-aliases",
+      "sha256": "024a31d7b4670f02684afa6af4a7acc93e05c4d3731d7224c957f9d6ff117e79"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-any.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-any.md",
+      "slug": "coding/typescript/basic/ts-any",
+      "sha256": "f1ae0b2a6a4dff466364fc1bd9a7ed0191296526b9635eb92ba5c89ec70cadd7"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-array.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-array.md",
+      "slug": "coding/typescript/basic/ts-array",
+      "sha256": "1a0d38e0b09e00993d5fbbacf38335755f3595800b2283b4d08ec6b4ccc5f842"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-built-in-objects.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-built-in-objects.md",
+      "slug": "coding/typescript/basic/ts-built-in-objects",
+      "sha256": "16bf14c6d0273c7db7679dab85b422bf8cc340249062cb6413f6201c4d62c982"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-cross-types.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-cross-types.md",
+      "slug": "coding/typescript/basic/ts-cross-types",
+      "sha256": "1202adad948afe0c0fc816cec7a1a3949736d81de9baef400d99d3f3b06d44e0"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-declare.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-declare.md",
+      "slug": "coding/typescript/basic/ts-declare",
+      "sha256": "27adb4d5af30760258f8e6e8866642b6f1949de6adfa0634fd2376abc7003a2d"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-discriminated-union.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-discriminated-union.md",
+      "slug": "coding/typescript/basic/ts-discriminated-union",
+      "sha256": "f672e0ee0c77cd9bc114e039548c9cb39e136e46dbc59749f8932019c6e2ab10"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-function.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-function.md",
+      "slug": "coding/typescript/basic/ts-function",
+      "sha256": "dab2d5080136e66239382dfb8989514ec12c9021144abcc22dd85d3800517dc7"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-interfaces.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-interfaces.md",
+      "slug": "coding/typescript/basic/ts-interfaces",
+      "sha256": "9a91000b372724e1edf2328a550ff8dc135c40497d33d48916602795592da06e"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-namespace.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-namespace.md",
+      "slug": "coding/typescript/basic/ts-namespace",
+      "sha256": "fb4282905db089f9e4ad1d6f92beaf0039637e7fb6ac4e67dc145f9c6a1ff9b2"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-never.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-never.md",
+      "slug": "coding/typescript/basic/ts-never",
+      "sha256": "0d707ec67afeebe4aaa6c12b980cf0f84694180f458f7f75eb46ef672ff2cb35"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-object.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-object.md",
+      "slug": "coding/typescript/basic/ts-object",
+      "sha256": "80dbc6b2b65c9125f449f6ff01fcd183a0238933662333b01b3e320979420220"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-operator.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-operator.md",
+      "slug": "coding/typescript/basic/ts-operator",
+      "sha256": "adbae59bbf637352a6ea227a042db28b4d55300a328cf1aa5790725c13d2f8e4"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-primitive-data-types.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-primitive-data-types.md",
+      "slug": "coding/typescript/basic/ts-primitive-data-types",
+      "sha256": "44ab94c38c1f02b598c2bab0ac1db5ffe092c901b5b87339940304f30e1ee618"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-symbol.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-symbol.md",
+      "slug": "coding/typescript/basic/ts-symbol",
+      "sha256": "1bc88f9d7d49ad7894d223f2a95d5ee61710859a21e219c147cf3e627fff3eeb"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-type-annotation.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-type-annotation.md",
+      "slug": "coding/typescript/basic/ts-type-annotation",
+      "sha256": "b7e50ff8fd062af2e25c0ce1b63e23be4908100429ba95dd6ce4b7d3be70a3b7"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-type-assertions.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-type-assertions.md",
+      "slug": "coding/typescript/basic/ts-type-assertions",
+      "sha256": "67d9ef70d4169dabcd4f1e1f976c87712a97addf19db7d714e79f791ff9a8f6c"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-type-inference.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-type-inference.md",
+      "slug": "coding/typescript/basic/ts-type-inference",
+      "sha256": "22f891ca144426a63b5d7a7ecc5cb264228a6df71ee0dacf10a02105751f2c81"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/basic/ts-union-types.md",
+      "target": "Atlas/Notes/coding/typescript/basic/ts-union-types.md",
+      "slug": "coding/typescript/basic/ts-union-types",
+      "sha256": "31d438abbedd354a370fd4c5a3058a105b669690cfb96d6958424898a1df5adc"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/tsconfig.md",
+      "target": "Atlas/Notes/coding/typescript/tsconfig.md",
+      "slug": "coding/typescript/tsconfig",
+      "sha256": "e15f60691b1b248dc0a1a9b5bfabe56280fb555dfab03fa2e92a153fd919c816"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/type-challenge/4-pick.md",
+      "target": "Atlas/Notes/coding/typescript/type-challenge/4-pick.md",
+      "slug": "coding/typescript/type-challenge/4-pick",
+      "sha256": "673de4032d255536bd9803508bf3e1ee314e75af07defc9db4e2c0265efea17c"
+    },
+    {
+      "source": "src/content/docs/coding/typescript/typeof-guard.md",
+      "target": "Atlas/Notes/coding/typescript/typeof-guard.md",
+      "slug": "coding/typescript/typeof-guard",
+      "sha256": "8547afe1bfe1cd2b68871816156a541ca434eade3f1d0762f9ce96a333e79e75"
+    },
+    {
+      "source": "src/content/docs/dishes/dishes-design-principle.md",
+      "target": "Atlas/Notes/dishes/dishes-design-principle.md",
+      "slug": "dishes/dishes-design-principle",
+      "sha256": "47e115912df032061065df7f1248c2c87a93d58335507c23b9582df1f059c942"
+    },
+    {
+      "source": "src/content/docs/dishes/soup/辣豆腐汤.mdx",
+      "target": "Atlas/Notes/dishes/soup/辣豆腐汤.md",
+      "slug": "dishes/soup/辣豆腐汤",
+      "sha256": "dacece03c6af49bcd6d4bf1ac92f3226f4332a92b3174dff33af0aa9645a7ea3"
+    },
+    {
+      "source": "src/content/docs/functional-medicine/endocrine-system-and-hormones/下丘脑-垂体-肾上腺 HPA 轴与皮质醇的应激反应.md",
+      "target": "Atlas/Notes/functional-medicine/endocrine-system-and-hormones/下丘脑-垂体-肾上腺 HPA 轴与皮质醇的应激反应.md",
+      "slug": "functional-medicine/endocrine-system-and-hormones/下丘脑-垂体-肾上腺 HPA 轴与皮质醇的应激反应",
+      "sha256": "89b273f5c52b18bc6ef09e8c03fdd20ea8e045d061d66fec770c1618b4e0a199"
+    },
+    {
+      "source": "src/content/docs/music-theory/七和弦.md",
+      "target": "Atlas/Notes/music-theory/七和弦.md",
+      "slug": "music-theory/七和弦",
+      "sha256": "70475138a32476d79bc9c3ffc9eb029711557a1aff79cf2a64a582fd64219c94"
+    },
+    {
+      "source": "src/content/docs/music-theory/和弦.md",
+      "target": "Atlas/Notes/music-theory/和弦.md",
+      "slug": "music-theory/和弦",
+      "sha256": "db4f7433b3b22b3fc3ad9c996be60d42fbd9ce1c84fef0ff9fc295a68c58ecfb"
+    },
+    {
+      "source": "src/content/docs/music-theory/音程&度数.md",
+      "target": "Atlas/Notes/music-theory/音程&度数.md",
+      "slug": "music-theory/音程&度数",
+      "sha256": "802db7bf20144be82fce1191e9e7ceee08f3166f1afd3f93687918d6f6f4a180"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/anti-aging/nad.md",
+      "target": "Atlas/Notes/nutrition-science/anti-aging/nad.md",
+      "slug": "nutrition-science/anti-aging/nad",
+      "sha256": "c7092e7157a093ce4225777559c954bf916c519c360777ab4e799bf25f4f2f56"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/fat-loss/carb-cycling.md",
+      "target": "Atlas/Notes/nutrition-science/fat-loss/carb-cycling.md",
+      "slug": "nutrition-science/fat-loss/carb-cycling",
+      "sha256": "f2d1712d49df97699a0f720a76ad893071ecc77c16d172f0304147d78ff79185"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/fat-loss/intermittent-fasting.md",
+      "target": "Atlas/Notes/nutrition-science/fat-loss/intermittent-fasting.md",
+      "slug": "nutrition-science/fat-loss/intermittent-fasting",
+      "sha256": "34b1feb6e729890d877ea4abdd58eaa91f275e9d5c006069706a448138cdddba"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/functional-nutrients/omega-3.md",
+      "target": "Atlas/Notes/nutrition-science/functional-nutrients/omega-3.md",
+      "slug": "nutrition-science/functional-nutrients/omega-3",
+      "sha256": "458b55527bff1ea903bae8db30083e27fc0fb76654b26bc2c775be2617d87855"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/medical-basic/home-medication.md",
+      "target": "Atlas/Notes/nutrition-science/medical-basic/home-medication.md",
+      "slug": "nutrition-science/medical-basic/home-medication",
+      "sha256": "3b5034938fac33adc91d97d1408b171a0b9188837bfe30e8e7ff17e7fe4e01c9"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/medical-basic/thyroid/thyroid.md",
+      "target": "Atlas/Notes/nutrition-science/medical-basic/thyroid/thyroid.md",
+      "slug": "nutrition-science/medical-basic/thyroid/thyroid",
+      "sha256": "b91e7e17eee1b398eaec0d00c23df7b768035c4b4db10b0cf1defb7300039b11"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-a.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-a.md",
+      "slug": "nutrition-science/vitamin/vitamin-a",
+      "sha256": "ed674488e67dae25ae126831313288c4c2f15dc6e31e85c5ac4c929ced5df496"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b-intro.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b-intro.md",
+      "slug": "nutrition-science/vitamin/vitamin-b-intro",
+      "sha256": "f6f1e95711d1568928553c7bfde7e7401ded9fff7a9da03d8f66459f8ab0c707"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b1.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b1.md",
+      "slug": "nutrition-science/vitamin/vitamin-b1",
+      "sha256": "1c64985b5364e76914e387b48a90f1ea19b8ea90cfed9add1b1345de379af183"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b12.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b12.md",
+      "slug": "nutrition-science/vitamin/vitamin-b12",
+      "sha256": "b30398888273ba6d373796d46688ead20c51fa89ab8c4f96bbd5a79397df4243"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b2.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b2.md",
+      "slug": "nutrition-science/vitamin/vitamin-b2",
+      "sha256": "cd61790bec3281067bf7e61d0dc27f247b23bfde478339d140c1ac0872ab0863"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b3.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b3.md",
+      "slug": "nutrition-science/vitamin/vitamin-b3",
+      "sha256": "6f4143183af4c927cc28420e53439c9d33878eb02e21af25ff5071d44b8d2cd7"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b5.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b5.md",
+      "slug": "nutrition-science/vitamin/vitamin-b5",
+      "sha256": "21f4e90116767b49a299503b5e63a030e1c55469084e79b939b72147c73b4c32"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b6.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b6.md",
+      "slug": "nutrition-science/vitamin/vitamin-b6",
+      "sha256": "087bdb8588a26b54a89ef14812ad4c727ca2b0d59af03110ce72d8db61039a3e"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b7.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b7.md",
+      "slug": "nutrition-science/vitamin/vitamin-b7",
+      "sha256": "9c17903a5a12b5d245038f69f6ba184a0921d105500e5400be75ded0a6abae1e"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-b9.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-b9.md",
+      "slug": "nutrition-science/vitamin/vitamin-b9",
+      "sha256": "8aeea5ab4688e622140ae973737b0b9ced74ef78da5f7b084655a6e7cd5bd95b"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-c.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-c.md",
+      "slug": "nutrition-science/vitamin/vitamin-c",
+      "sha256": "5e626db4fd1420b462a81e64becd513308c5782a8121c33d896e7209dfb0c107"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-d.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-d.md",
+      "slug": "nutrition-science/vitamin/vitamin-d",
+      "sha256": "27f55b79ff85fb1721c681cb59e4e95dca23e464cc3b3feca36dbdcef3dd2662"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-e.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-e.md",
+      "slug": "nutrition-science/vitamin/vitamin-e",
+      "sha256": "9fa8544613318d074782a4dc3c0753262b7f0f825c4c436e7c193d473a287f01"
+    },
+    {
+      "source": "src/content/docs/nutrition-science/vitamin/vitamin-k.md",
+      "target": "Atlas/Notes/nutrition-science/vitamin/vitamin-k.md",
+      "slug": "nutrition-science/vitamin/vitamin-k",
+      "sha256": "1d060a01c49335e8212c7997723250aae211e402566b98b3ede9fb55e0197004"
+    },
+    {
+      "source": "src/content/docs/photography/iPhone-photography-guide/02-iPhone相机基本操作和设置.md",
+      "target": "Atlas/Notes/photography/iPhone-photography-guide/02-iPhone相机基本操作和设置.md",
+      "slug": "photography/iPhone-photography-guide/02-iPhone相机基本操作和设置",
+      "sha256": "f1e5931cf973a82b1f3947b5ac4ed542013ce4ce3471f9769a7b32368b7590d8"
+    },
+    {
+      "source": "src/content/docs/photography/iPhone-photography-guide/03-镜头下的摄影眼.md",
+      "target": "Atlas/Notes/photography/iPhone-photography-guide/03-镜头下的摄影眼.md",
+      "slug": "photography/iPhone-photography-guide/03-镜头下的摄影眼",
+      "sha256": "73254acd84ffcc9010390aa4cc612a7783a20e1f2e3a78b2d15aa78c1fb9e005"
+    },
+    {
+      "source": "src/content/docs/photography/iPhone-photography-guide/04-明暗的交错.md",
+      "target": "Atlas/Notes/photography/iPhone-photography-guide/04-明暗的交错.md",
+      "slug": "photography/iPhone-photography-guide/04-明暗的交错",
+      "sha256": "7c7a34b864c08190396cfd917afc6f109e347423e047b4f5c039b2ef45a6ea3d"
+    },
+    {
+      "source": "src/content/docs/photography/iPhone-photography-guide/05-虚实之间.md",
+      "target": "Atlas/Notes/photography/iPhone-photography-guide/05-虚实之间.md",
+      "slug": "photography/iPhone-photography-guide/05-虚实之间",
+      "sha256": "b8184aac7cfd92208a8fa7f35f85d7982ad2b50c18890fb1f58c4c5fb1adf78e"
+    },
+    {
+      "source": "src/content/docs/photography/iPhone-photography-guide/06-解构构图.md",
+      "target": "Atlas/Notes/photography/iPhone-photography-guide/06-解构构图.md",
+      "slug": "photography/iPhone-photography-guide/06-解构构图",
+      "sha256": "ea80ba23233a21034908c65defbf0f6a9916949d99bec1c50cd8fbcc87ec4c0d"
+    },
+    {
+      "source": "src/content/docs/photography/iPhone-photography-guide/07-后期演奏.md",
+      "target": "Atlas/Notes/photography/iPhone-photography-guide/07-后期演奏.md",
+      "slug": "photography/iPhone-photography-guide/07-后期演奏",
+      "sha256": "4af5729be3d241f9f1011d99cc4ceddb73158722c5907f3caa5cd395fca55516"
+    },
+    {
+      "source": "src/content/docs/reading/00-emotional-regulation-and-coping-mechanisms/06-the-gift-12-lessons-to-save-your-life-by-edith-eger.md",
+      "target": "Atlas/Notes/reading/00-emotional-regulation-and-coping-mechanisms/06-the-gift-12-lessons-to-save-your-life-by-edith-eger.md",
+      "slug": "reading/00-emotional-regulation-and-coping-mechanisms/06-the-gift-12-lessons-to-save-your-life-by-edith-eger",
+      "sha256": "51a2b54dccee59d77219e4fc28c9c41d38ec97441d119e5c86000cee81ebfc42"
+    },
+    {
+      "source": "src/content/docs/reading/00-index.md",
+      "target": "Atlas/Notes/reading/00-index.md",
+      "slug": "reading/00-index",
+      "sha256": "63e123944298b94b7374b84af842c25ea4bea974a589c0481a5807a6b058e9a3"
+    },
+    {
+      "source": "src/content/docs/reading/01-emotion-recognition-and-self-compassion/04-atlas-of-the-heart.md",
+      "target": "Atlas/Notes/reading/01-emotion-recognition-and-self-compassion/04-atlas-of-the-heart.md",
+      "slug": "reading/01-emotion-recognition-and-self-compassion/04-atlas-of-the-heart",
+      "sha256": "6947abe8d8eea3a4ca55e54c53afe33ce0968b6956bfb01d2f8fb6740d09316f"
+    },
+    {
+      "source": "src/content/docs/reading/02-trauma-and-recovery/05-the-choice.md",
+      "target": "Atlas/Notes/reading/02-trauma-and-recovery/05-the-choice.md",
+      "slug": "reading/02-trauma-and-recovery/05-the-choice",
+      "sha256": "df26709564aca85b90330f760200e52e672e4ba7834c361451459c8bbf449c40"
+    },
+    {
+      "source": "src/content/docs/reading/03-intimate-relationships-and-attachment-styles/03-from-surviving-to-thriving.md",
+      "target": "Atlas/Notes/reading/03-intimate-relationships-and-attachment-styles/03-from-surviving-to-thriving.md",
+      "slug": "reading/03-intimate-relationships-and-attachment-styles/03-from-surviving-to-thriving",
+      "sha256": "8f164f307900e52387e34c55c6a3a078728872b9a48ed4428be107314208a327"
+    },
+    {
+      "source": "src/content/docs/reading/04-cognitive-training-and-behavioral-change/02-how-to-love-better.md",
+      "target": "Atlas/Notes/reading/04-cognitive-training-and-behavioral-change/02-how-to-love-better.md",
+      "slug": "reading/04-cognitive-training-and-behavioral-change/02-how-to-love-better",
+      "sha256": "ede020605ce45e1d0b3e8c4245d59f4e8e1f087153900887df80fca32f4d4714"
+    },
+    {
+      "source": "src/content/docs/reading/04-cognitive-training-and-behavioral-change/08-conversation-on-love.md",
+      "target": "Atlas/Notes/reading/04-cognitive-training-and-behavioral-change/08-conversation-on-love.md",
+      "slug": "reading/04-cognitive-training-and-behavioral-change/08-conversation-on-love",
+      "sha256": "77133f2ce667c41ea0ada0901f8055950a709e4f516af41d3ff12d1778cc7a2a"
+    },
+    {
+      "source": "src/content/docs/reading/04-cognitive-training-and-behavioral-change/爱情这门课你可别挂科.md",
+      "target": "Atlas/Notes/reading/04-cognitive-training-and-behavioral-change/爱情这门课你可别挂科.md",
+      "slug": "reading/04-cognitive-training-and-behavioral-change/爱情这门课你可别挂科",
+      "sha256": "900e1a053c2a06a24f56ed057344e486de16acee9496d936abe7b9109e7e6c94"
+    },
+    {
+      "source": "src/content/docs/tools/obsidian/obsidian同步方案.md",
+      "target": "Atlas/Notes/tools/obsidian/obsidian同步方案.md",
+      "slug": "tools/obsidian/obsidian同步方案",
+      "sha256": "ca652e49731cc201dbdaf37c2660101bfb4eeacbc9e3defdc2b059134d5cfb6d"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/1-身体系统的结构和功能.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/1-身体系统的结构和功能.md",
+      "slug": "workout/nsca-cscs/1-身体系统的结构和功能",
+      "sha256": "5c1859e54ea275ecb48f83aafd42c78472514abac8923fc9b29ccb633b8465b6"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/12-测试选择与实施的原则.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/12-测试选择与实施的原则.md",
+      "slug": "workout/nsca-cscs/12-测试选择与实施的原则",
+      "sha256": "51298ce8b7c6d52d3ed55a6b4fb5dde2fe42d7e721d62568d768ef74945cae3a"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/13-选定测试的执行、评分与解释.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/13-选定测试的执行、评分与解释.md",
+      "slug": "workout/nsca-cscs/13-选定测试的执行、评分与解释",
+      "sha256": "c1839948fd452771e88409666145534016cbbc736401c8d24ee25a529a47e9bd"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/14-准备活动与柔韧性训练.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/14-准备活动与柔韧性训练.md",
+      "slug": "workout/nsca-cscs/14-准备活动与柔韧性训练",
+      "sha256": "022951f6fdf22211b9aed50d28fd0b052f609f87e2e1d40c6e21d1d9f6d1f23a"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/15-自由重量和器械训练技术.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/15-自由重量和器械训练技术.md",
+      "slug": "workout/nsca-cscs/15-自由重量和器械训练技术",
+      "sha256": "72295fe7be4cc65946b0e159edaa1e2f547743329743f22d8654ef5bd607eaa7"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/16-传统动作的变式训练和非传统器械训练的练习方法.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/16-传统动作的变式训练和非传统器械训练的练习方法.md",
+      "slug": "workout/nsca-cscs/16-传统动作的变式训练和非传统器械训练的练习方法",
+      "sha256": "d3a946028e39b74c1e39379a270cffc045c8ef9cdf3d275bb03162ee66793e02"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/17-抗阻训练的计划设计.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/17-抗阻训练的计划设计.md",
+      "slug": "workout/nsca-cscs/17-抗阻训练的计划设计",
+      "sha256": "e7af019bd5dee4f8c91972c00d1c53182ea9246e07244c28fed2c28ffae435c9"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/18-快速伸缩复合训练的计划设计和技术.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/18-快速伸缩复合训练的计划设计和技术.md",
+      "slug": "workout/nsca-cscs/18-快速伸缩复合训练的计划设计和技术",
+      "sha256": "26d688f746f5e6d184a04abd4595b0cd1b8dc12d449c34b4e6e9b936d13a1936"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/19-速度与敏捷性训练的计划设计和技术.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/19-速度与敏捷性训练的计划设计和技术.md",
+      "slug": "workout/nsca-cscs/19-速度与敏捷性训练的计划设计和技术",
+      "sha256": "c1c1db8b2493339435e348c0dccd2b85eeeffb6a88ec3a857b7e106991213c1b"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/2-抗阻训练的生物力学.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/2-抗阻训练的生物力学.md",
+      "slug": "workout/nsca-cscs/2-抗阻训练的生物力学",
+      "sha256": "6e595277b18e432589fe3e33bae71750675abaa2816b21d3de8258ffec6beb50"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/20-有氧耐力训练的计划设计和技术.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/20-有氧耐力训练的计划设计和技术.md",
+      "slug": "workout/nsca-cscs/20-有氧耐力训练的计划设计和技术",
+      "sha256": "200e22020ee0d1d0a58da1847a9f226a2b262943b7d332cd729f490f03eba31c"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/21-周期.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/21-周期.md",
+      "slug": "workout/nsca-cscs/21-周期",
+      "sha256": "343f5f61c9c38d51113ef4ec0ce14aa197038a13283a54787edae9e5af09a98b"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/22-康复与重建.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/22-康复与重建.md",
+      "slug": "workout/nsca-cscs/22-康复与重建",
+      "sha256": "e9da544399afa1d750e49db99894c89fa620c082c786c75b2e0ff694772dbf6f"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/23-场地设计、布局与规划.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/23-场地设计、布局与规划.md",
+      "slug": "workout/nsca-cscs/23-场地设计、布局与规划",
+      "sha256": "4ada45fa4860adc126d006a1038fafec42c3769902b53e9680770a54838967a2"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/24-场地的政策、程序与法律问题.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/24-场地的政策、程序与法律问题.md",
+      "slug": "workout/nsca-cscs/24-场地的政策、程序与法律问题",
+      "sha256": "8e66ecd380596d788c0b7162d84720b0da541eedbaefe26a65956b9fbdb4fdf7"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/3-运动与训练的生物能量学.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/3-运动与训练的生物能量学.md",
+      "slug": "workout/nsca-cscs/3-运动与训练的生物能量学",
+      "sha256": "483646690655e5001f79b4a4f7a2cfa6970c1c2425577eea5d9ca836d0ac7cd3"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/4-抗阻训练的内分泌反应.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/4-抗阻训练的内分泌反应.md",
+      "slug": "workout/nsca-cscs/4-抗阻训练的内分泌反应",
+      "sha256": "056adcc691aa45fa7b22a6386be43ff4cfe8edddf09ed1f729ccfca4fa12b6a6"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/5-无氧训练计划的适应.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/5-无氧训练计划的适应.md",
+      "slug": "workout/nsca-cscs/5-无氧训练计划的适应",
+      "sha256": "b231b80d6b118b9efda2bf048e932fb667b63a7cc055b86b889a8b2151346a90"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/bioenergetics-basic.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/bioenergetics-basic.md",
+      "slug": "workout/nsca-cscs/bioenergetics-basic",
+      "sha256": "f0db210db7369617730e7261ee7e59908431a837e4fa077879980bb6b741b45c"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/biomechanical-fundamentals-of-resistance-training.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/biomechanical-fundamentals-of-resistance-training.md",
+      "slug": "workout/nsca-cscs/biomechanical-fundamentals-of-resistance-training",
+      "sha256": "783b8228fde2c66659280ce6064c30c41dcc8c391c0d310813fd9eaf3ab8b8d9"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/cardiovascular-system-basic.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/cardiovascular-system-basic.md",
+      "slug": "workout/nsca-cscs/cardiovascular-system-basic",
+      "sha256": "58df48955d055279f8c81a539fc9a8abbef8bb6d156f55f8e7537b465a8f3021"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/muscular-system-basic.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/muscular-system-basic.md",
+      "slug": "workout/nsca-cscs/muscular-system-basic",
+      "sha256": "004b3ae7e0069b324bc903b5eb131f733fabdd3f5fe347ee3a5403265025e5f9"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/nervous-system-basic.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/nervous-system-basic.md",
+      "slug": "workout/nsca-cscs/nervous-system-basic",
+      "sha256": "99cb9beac020e0eb863587606504bd165d55c00922f515cf5abdc11d4bcad2b5"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/respiratory-system-basic.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/respiratory-system-basic.md",
+      "slug": "workout/nsca-cscs/respiratory-system-basic",
+      "sha256": "2688d68b0b9144b7d22217cb1573244bad295eb8983c1606f22c97309b965990"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/skeletal-system-basic.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/skeletal-system-basic.md",
+      "slug": "workout/nsca-cscs/skeletal-system-basic",
+      "sha256": "242ef8cd3eb457f7d0b79936720f42c721cf399d0f987734db555ae22de284fc"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/sports-anatomy-basic.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/sports-anatomy-basic.md",
+      "slug": "workout/nsca-cscs/sports-anatomy-basic",
+      "sha256": "c8020f06d2b7b337f479b611aa97d02aafdb0cf189199622de7e4142614c62a4"
+    },
+    {
+      "source": "src/content/docs/workout/nsca-cscs/the-endocrine-response-to-resistance-training.md",
+      "target": "Atlas/Notes/workout/nsca-cscs/the-endocrine-response-to-resistance-training.md",
+      "slug": "workout/nsca-cscs/the-endocrine-response-to-resistance-training",
+      "sha256": "dc51a6f6f92f2012b1cf4b219a83c3056afdf85a5e9f3905b7cdb5ebe5a5ee54"
+    },
+    {
+      "source": "src/content/docs/workout/personal-plan.md",
+      "target": "Atlas/Notes/workout/personal-plan.md",
+      "slug": "workout/personal-plan",
+      "sha256": "cff02a2eebca0163edef7b664150b3da5fca4faf46a49217b96805bcfea66d42"
+    },
+    {
+      "source": "src/content/docs/workout/physical-therapy/shoulder-impingement-syndrome.md",
+      "target": "Atlas/Notes/workout/physical-therapy/shoulder-impingement-syndrome.md",
+      "slug": "workout/physical-therapy/shoulder-impingement-syndrome",
+      "sha256": "98bab392609a9b0d2d5b78214957a722d844ea853a81af1930c62981e90f745b"
+    },
+    {
+      "source": "src/content/docs/workout/rebuilding-milo/rebuilding-milo-intro.md",
+      "target": "Atlas/Notes/workout/rebuilding-milo/rebuilding-milo-intro.md",
+      "slug": "workout/rebuilding-milo/rebuilding-milo-intro",
+      "sha256": "ade96c41ef26a26859d153d98fadcaf1d60482125625dceda347e31df6173a5e"
+    },
+    {
+      "source": "src/content/docs/workout/rebuilding-milo/rebuilding-milo-low-back-pain.md",
+      "target": "Atlas/Notes/workout/rebuilding-milo/rebuilding-milo-low-back-pain.md",
+      "slug": "workout/rebuilding-milo/rebuilding-milo-low-back-pain",
+      "sha256": "7fddb7a8e1291fb1e2d611c47efdda4adf50df0179b9c7c83a5b145c640f72ac"
+    },
+    {
+      "source": "src/content/docs/workout/rebuilding-milo/rebuilding-milo-shoulder-pain.md",
+      "target": "Atlas/Notes/workout/rebuilding-milo/rebuilding-milo-shoulder-pain.md",
+      "slug": "workout/rebuilding-milo/rebuilding-milo-shoulder-pain",
+      "sha256": "56a8d8a3fe635be99706283a2727ec7e7625608b0618c72c134be25fd9e76d39"
+    },
+    {
+      "source": "src/content/docs/workout/training-program/cycle-calc.mdx",
+      "target": "Atlas/Notes/workout/training-program/cycle-calc.md",
+      "slug": "workout/training-program/cycle-calc",
+      "sha256": "dba7b1fc87a96ffda6c546e90027c7749ff9e6a2609ebe205bbac15031738626"
+    },
+    {
+      "source": "src/content/docs/workout/training-program/cycle-plan.mdx",
+      "target": "Atlas/Notes/workout/training-program/cycle-plan.md",
+      "slug": "workout/training-program/cycle-plan",
+      "sha256": "022884361171aba0936bab5eb12c014fc6a18da3ffbb42399444078bdb1d769a"
+    }
+  ],
+  "deduplicated": [
+    {
+      "source": "docs/reading/爱情这门课你可别挂科.md",
+      "target": "reading/04-cognitive-training-and-behavioral-change/爱情这门课你可别挂科.md"
+    }
+  ],
+  "mdx": [
+    {
+      "source": "dishes/soup/辣豆腐汤.mdx",
+      "target": "dishes/soup/辣豆腐汤.md"
+    },
+    {
+      "source": "workout/training-program/cycle-calc.mdx",
+      "target": "workout/training-program/cycle-calc.md"
+    },
+    {
+      "source": "workout/training-program/cycle-plan.mdx",
+      "target": "workout/training-program/cycle-plan.md"
+    }
+  ],
+  "categories": {
+    "ai": {
+      "label": "AI ✨",
+      "position": 11
+    },
+    "ai/n8n": {
+      "label": "n8n",
+      "position": 1,
+      "collapsed": true
+    },
+    "coding": {
+      "label": "编程",
+      "position": 1
+    },
+    "coding/algorithm": {
+      "label": "算法",
+      "position": 10
+    },
+    "coding/algorithm/search-algorithm": {
+      "label": "搜索算法",
+      "position": 2
+    },
+    "coding/algorithm/sorting-algorithm": {
+      "label": "排序算法",
+      "position": 1
+    },
+    "coding/browser": {
+      "label": "浏览器",
+      "position": 7
+    },
+    "coding/css": {
+      "label": "CSS",
+      "position": 2
+    },
+    "coding/data-structures": {
+      "label": "数据结构",
+      "position": 9
+    },
+    "coding/design-pattern": {
+      "label": "设计模式",
+      "position": 7
+    },
+    "coding/framework": {
+      "label": "前端框架",
+      "position": 5
+    },
+    "coding/framework/react": {
+      "label": "React",
+      "position": 2
+    },
+    "coding/framework/supabase": {
+      "label": "supabase",
+      "position": 3
+    },
+    "coding/framework/vue": {
+      "label": "Vue",
+      "position": 1
+    },
+    "coding/front-end-engineering": {
+      "label": "前端工程化",
+      "position": 6
+    },
+    "coding/front-end-engineering/deploy": {
+      "label": "部署",
+      "position": 6
+    },
+    "coding/front-end-engineering/release-strategy": {
+      "label": "发布策略",
+      "position": 4
+    },
+    "coding/html": {
+      "label": "HTML",
+      "position": 1
+    },
+    "coding/javascript": {
+      "label": "JavaScript",
+      "position": 3
+    },
+    "coding/network": {
+      "label": "计算机网络",
+      "position": 8
+    },
+    "coding/typescript": {
+      "label": "TypeScript",
+      "position": 4
+    },
+    "coding/typescript/advance": {
+      "label": "进阶",
+      "position": 2
+    },
+    "coding/typescript/basic": {
+      "label": "基础",
+      "position": 1
+    },
+    "coding/typescript/type-challenge": {
+      "label": "类型体操",
+      "position": 3
+    },
+    "dishes": {
+      "label": "菜谱",
+      "position": 8
+    },
+    "dishes/soup": {
+      "label": "汤",
+      "position": 1
+    },
+    "functional-medicine": {
+      "label": "功能医学",
+      "position": 7
+    },
+    "functional-medicine/endocrine-system-and-hormones": {
+      "label": "内分泌系统与激素",
+      "position": 1
+    },
+    "music-theory": {
+      "label": "基础乐理",
+      "position": 6
+    },
+    "nutrition-science": {
+      "label": "营养科学",
+      "position": 5
+    },
+    "nutrition-science/anti-aging": {
+      "label": "抗衰老",
+      "position": 5
+    },
+    "nutrition-science/fat-loss": {
+      "label": "科学减脂",
+      "position": 4
+    },
+    "nutrition-science/functional-nutrients": {
+      "label": "功能营养素",
+      "position": 2
+    },
+    "nutrition-science/medical-basic": {
+      "label": "医学常识",
+      "position": 3
+    },
+    "nutrition-science/vitamin": {
+      "label": "维生素",
+      "position": 2
+    },
+    "photography": {
+      "label": "摄影",
+      "position": 10
+    },
+    "photography/iPhone-photography-guide": {
+      "label": "《iPhone手机摄影指南》",
+      "position": 1
+    },
+    "reading": {
+      "label": "读书",
+      "position": 9
+    },
+    "workout": {
+      "label": "workout",
+      "position": 2
+    },
+    "workout/nsca-cscs": {
+      "label": "NSCA CSCS",
+      "position": 4
+    },
+    "workout/physical-therapy": {
+      "label": "物理治疗",
+      "position": 5
+    },
+    "workout/rebuilding-milo": {
+      "label": "《肌骨重建》",
+      "position": 3
+    },
+    "workout/training-program": {
+      "label": "周期训练设计",
+      "position": 1
+    }
+  },
+  "preservedOtherFiles": [
+    "functional-medicine/endocrine-system-and-hormones/下丘脑-垂体-肾上腺"
+  ]
+}

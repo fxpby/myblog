@@ -1,0 +1,10 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { getVault } from '../../lib/vault.mjs';
+import { renderBase } from '../../lib/base-view.mjs';
+import Icon from '../../components/Icon.astro';
+export function getStaticPaths() { return getVault().bases.map((base) => ({ params: { slug: base.slug }, props: { basePath: base.path } })); }
+const vault = getVault(); const base = vault.bases.find((base) => base.path === Astro.props.basePath);
+const html = renderBase(base, vault);
+---
+<Shell title={base.title} wide><main id="main" class="collection-main"><header class="page-heading collection-heading"><div><p class="eyebrow">A COLLECTION OF LITTLE THINGS</p><h1>{base.title}</h1><p>{base.description}</p></div><span class="collection-emblem"><Icon name={base.icon || 'grid'} size={35}/></span></header><div set:html={html}/><div class="collection-footnote"><Icon name="leaf" size={17}/><span>同一份笔记，可以有很多种读法。</span><a href="/collections/">浏览其他集合</a></div></main></Shell>

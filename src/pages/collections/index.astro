@@ -1,0 +1,7 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import Icon from '../../components/Icon.astro';
+import { getVault } from '../../lib/vault.mjs';
+const vault = getVault();
+---
+<Shell title="集合"><main id="main" class="listing-main"><header class="page-heading"><p class="eyebrow">DIFFERENT WAYS TO SEE</p><h1>把日常，收进集合。</h1><p>一本书，一顿饭，一个值得反复翻看的片段。</p></header><div class="collection-index">{vault.bases.map((base) => <a class="collection-index-card" href={base.href}><span class="collection-icon"><Icon name={base.icon || 'grid'} size={25}/></span><h2>{base.title}</h2><p>{base.description}</p><span>{base.config.views.length} 种读法</span></a>)}<a class="collection-index-card" href="/library/books/"><span class="collection-icon"><Icon name="book" size={25}/></span><h2>完整书架</h2><p>在读、已读、想读，都有自己的位置。</p><span>按阅读状态浏览</span></a><a class="collection-index-card" href="/library/movies/"><span class="collection-icon"><Icon name="movie" size={25}/></span><h2>影视手记</h2><p>让某个镜头和故事，留下回声。</p><span>按观看状态浏览</span></a></div></main></Shell>

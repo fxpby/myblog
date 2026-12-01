@@ -1,0 +1,17 @@
+views:
+  - type: cards
+    name: Gallery
+    filters:
+      and:
+        - file.inFolder("Atlas/Sources/Books")
+        - kind == "book"
+        - status == "reading"
+    order:
+      - file.basename
+    sort:
+      - property: status
+        direction: DESC
+      - property: date
+        direction: DESC
+    image: note.cover
+    cardSize: 100

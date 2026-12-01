@@ -1,0 +1,7 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { getVault } from '../../lib/vault.mjs';
+import { buildKnowledge } from '../../lib/navigation.mjs';
+const topics=buildKnowledge(getVault());
+---
+<Shell title="知识库"><main id="main" class="listing-main"><header class="page-heading"><p class="eyebrow">A MAP OF UNDERSTANDING</p><h1>知识库</h1><p>按主题进入，在专栏里连读，也沿着关联走向别处。</p></header><div class="topic-grid">{topics.map((topic)=><a class="topic-card" href={topic.href}><div class="topic-top"><h2>{topic.title}</h2><span>{topic.root.totalNotes} 篇</span></div><p>{topic.description}</p><div class="topic-children">{topic.root.children.length ? topic.root.children.slice(0,4).map((child)=><span>{child.title}</span>) : <span>{topic.root.totalNotes ? '浏览主题笔记' : '等待接入内容'}</span>}</div></a>)}</div><p class="sample-caption">主题目录由网站栏目配置生成，源笔记可以继续放在原来的 Vault 位置。</p></main></Shell>

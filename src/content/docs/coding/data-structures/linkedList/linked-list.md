@@ -1,4 +1,0 @@
----
-title: "linked list"
----
-

@@ -1,4 +1,0 @@
----
-title: "sorted linked list"
----
-

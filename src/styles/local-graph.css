@@ -1,0 +1,100 @@
+.local-graph-card { --radius-lg: 9px; --border-subtle: var(--line); --bg-elevated: var(--surface); --text-faint: var(--muted); --text-muted: var(--muted); --border-strong: var(--line); --accent: var(--orange); }
+/* 1-Hop Local Graph Card */
+.local-graph-card {
+  margin-top: 1.65rem;
+  padding: 0.85rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+}
+
+.local-graph-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.local-graph-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  font-size: 0.68rem;
+  color: var(--text-faint);
+}
+
+.lg-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.lg-dot.is-out {
+  background: #527a9c;
+}
+.lg-dot.is-in {
+  background: #5c8c66;
+}
+
+.local-graph-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lg-edge {
+  stroke: var(--border-strong);
+  stroke-width: 1.2;
+}
+.lg-edge.is-both {
+  stroke: var(--accent);
+  stroke-opacity: 0.55;
+}
+
+.lg-center circle {
+  fill: var(--accent);
+}
+.lg-center .lg-halo {
+  fill: var(--accent);
+  opacity: 0.16;
+}
+
+.lg-node circle {
+  transition: transform 0.15s ease, r 0.15s ease;
+}
+.lg-node.is-out circle {
+  fill: #527a9c;
+}
+.lg-node.is-in circle {
+  fill: #5c8c66;
+}
+.lg-node.is-both circle {
+  fill: var(--accent);
+}
+.lg-node text {
+  font-size: 9.2px;
+  fill: var(--text-muted);
+  transition: fill 0.15s ease;
+}
+.lg-node:hover circle {
+  r: 8;
+}
+.lg-node:hover text {
+  fill: var(--accent);
+  font-weight: 600;
+}
+
+.local-graph-caption {
+  margin-top: 0.35rem;
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--border-subtle);
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+  min-height: 2.1em;
+}
+.local-graph-card .toc-heading { font-size: 12px; font-weight: 500; color: var(--ink); }
+.local-graph-card .local-graph-caption { font-size: 12px; }
+.lg-node:focus-visible circle { r: 8; }
+.lg-node:focus-visible text { fill: var(--accent); font-weight: 600; }

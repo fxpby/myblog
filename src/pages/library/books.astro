@@ -1,0 +1,8 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { getVault } from '../../lib/vault.mjs';
+import { renderBase, builtInLibrary } from '../../lib/base-view.mjs';
+const vault = getVault(); const html = renderBase(builtInLibrary('book'), vault);
+const reading = vault.bases.find((base) => base.path.endsWith('Books in progress.base'));
+---
+<Shell title="书架"><main id="main" class="collection-main"><header class="page-heading"><p class="eyebrow">BETWEEN THE PAGES</p><h1>书架</h1><p>读过的书，正在读的书，还有以后想遇见的书。</p>{reading && <a class="subtle-link" href={reading.href}>查看原生「正在阅读」集合</a>}</header><div set:html={html}/>{vault.notes.some((note) => note.kind === 'book' && note.data.demo) && <p class="sample-caption">带「演示条目」标记的书目仅用于展示阅读状态与笔记连接。</p>}</main></Shell>

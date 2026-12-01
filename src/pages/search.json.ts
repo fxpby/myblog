@@ -1,0 +1,5 @@
+import { getVault } from '../lib/vault.mjs';
+export function GET() {
+  const records = getVault().notes.map((note) => ({ id: note.id, title: note.title, href: note.href, summary: note.summary, kind: note.kind, tags: note.tags, keywords: [note.data.author, note.data.director, note.data.maker, ...[].concat(note.data.dishes || []), ...[].concat(note.data.recipe_categories || [])].filter(Boolean).map((value) => String(value).replace(/!?\[\[[^\]]+\]\]/g,'')) }));
+  return new Response(JSON.stringify(records), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
+}

@@ -1,4 +1,0 @@
----
-title: "circular linked list"
----
-

@@ -1,0 +1,12 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import KnowledgeTree from '../../components/KnowledgeTree.astro';
+import { getVault } from '../../lib/vault.mjs';
+import { buildKnowledge } from '../../lib/navigation.mjs';
+import { dateText } from '../../lib/utils.mjs';
+export function getStaticPaths(){return buildKnowledge(getVault()).flatMap((topic)=>[...topic.folders.values()].map((folder)=>({params:{section:topic.slug+(folder.path?'/'+folder.path:'')},props:{topicSlug:topic.slug,folderPath:folder.path}})));}
+const topics=buildKnowledge(getVault());const topic=topics.find((topic)=>topic.slug===Astro.props.topicSlug);const folder=topic.folders.get(Astro.props.folderPath);
+const crumbs=[{title:'知识库',href:'/knowledge/'},{title:topic.title,href:topic.href}];
+if(folder.path){const parts=folder.path.split('/');parts.forEach((_,i)=>{const target=topic.folders.get(parts.slice(0,i+1).join('/'));crumbs.push({title:target.title,href:target.href});});}
+---
+<Shell title={folder.path?`${folder.title} · ${topic.title}`:topic.title}><main id="main" class="listing-main"><header class="page-heading"><nav class="breadcrumbs" aria-label="当前位置">{crumbs.map((crumb,index)=><>{index>0&&<span>/</span>}<a href={crumb.href}>{crumb.title}</a></>)}</nav><h1>{folder.title}<span class="heading-count">{folder.totalNotes}</span></h1><p>{folder.path?`属于「${topic.title}」的专栏，共 ${folder.totalNotes} 篇公开笔记。`:topic.description}</p>{folder.intro&&<a class="subtle-link" href={folder.intro.href}>从专栏导览开始阅读</a>}</header><div class="browse-layout"><aside class="browse-tree"><div class="sidebar-heading"><a href={topic.href}>{topic.title}</a><span>{topic.root.totalNotes}</span></div><KnowledgeTree topic={topic}/></aside><section class="folder-content">{folder.children.length>0&&<section><h2 class="folder-section-title">下级专栏</h2><div class="subsection-grid">{folder.children.map((child)=><a href={child.href}><strong>{child.title}</strong><span>{child.totalNotes} 篇</span></a>)}</div></section>}{folder.notes.length>0&&<section><h2 class="folder-section-title">本栏笔记</h2>{folder.notes.map((note)=><a class="browse-note" href={note.href}><div class="browse-note-top"><span>{note.readingMinutes} 分钟阅读</span><span>{dateText(note.data.date)}</span></div><h2>{note.title}</h2><p>{note.summary}</p></a>)}</section>}{folder.totalNotes===0&&<div class="empty-state"><strong>这个主题还留着空位</strong><p>接入对应的公开笔记后，专栏和篇数会自动出现。</p></div>}</section></div></main></Shell>
