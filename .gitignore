@@ -8,3 +8,6 @@ public/_vault/
 .content-export-*/
 *.log
 .obsidian/workspace*.json
+.cache/vault-images/
+public/.vault-build-*/
+oss.json
