@@ -3,6 +3,7 @@ title: tsconfig.json
 publish: true
 slug: coding/typescript/tsconfig
 legacy_path: coding/typescript/tsconfig
+created: 2022-02-10T23:57:34+08:00
 ---
 ## 创建
 

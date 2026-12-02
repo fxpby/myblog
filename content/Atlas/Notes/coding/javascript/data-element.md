@@ -3,6 +3,7 @@ title: 数据类型
 publish: true
 slug: coding/javascript/data-element
 legacy_path: coding/javascript/data-element
+created: 2021-10-19T23:49:08+08:00
 ---
 ## 基本类型
 

@@ -3,6 +3,7 @@ title: 迭代器模式 Iterator Pattern
 publish: true
 slug: coding/design-pattern/iterator-pattern-basics
 legacy_path: coding/design-pattern/iterator-pattern-basics
+created: 2022-01-22T19:13:34+08:00
 ---
 ## 介绍
 

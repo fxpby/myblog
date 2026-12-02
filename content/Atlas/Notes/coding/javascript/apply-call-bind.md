@@ -8,6 +8,7 @@ tags:
 publish: true
 slug: coding/javascript/apply-call-bind
 legacy_path: coding/javascript/apply-call-bind
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 1. apply
 

@@ -5,6 +5,7 @@ publish: true
 slug: ai/n8n/n8n-cloud-deploy
 legacy_path: ai/n8n/n8n-cloud-deploy
 order: 1
+created: 2025-10-07T15:39:17+08:00
 ---
 ## 1. 🤲 huggingface 注册
 

@@ -2,6 +2,8 @@ import path from 'node:path';
 import { encodePath, array, recordDate } from './utils.mjs';
 import { knowledgeTopics, folderLabels } from '../../navigation.config.mjs';
 import legacyFolders from '../../legacy-folders.config.json' with {type:'json'};
+import { kitchen } from '../../kitchen.config.mjs';
+import { kitchenBase, kitchenNotes } from './kitchen.mjs';
 
 const inside = (file, root) => file === root || file.startsWith(root + '/');
 export function compareNotes(a,b) {
@@ -54,7 +56,11 @@ export function readingContext(note, vault, models = buildKnowledge(vault)) {
     if(folder?.path){const parts=folder.path.split('/');parts.forEach((_,i)=>{const target=topic.folders.get(parts.slice(0,i+1).join('/'));crumbs.push({title:target.title,href:target.href});});}
     return {title:topic.title,href:topic.href,topic,crumbs,notes:topic.notes};
   }
-  const contexts={book:['书架','/library/books/'],movie:['影视','/library/movies/'],meal:['两人食堂',vault.bases.find((base)=>base.path.endsWith('两人食堂.base'))?.href || '/collections/'],essay:['随笔','/essays/'],status:['动态','/status/'],daily:['公开日记','/journal/?kind=daily'],monthly:['月度回顾','/journal/?kind=monthly'],yearly:['年度回顾','/journal/?kind=yearly']};
+  if(kitchen.kinds.includes(note.kind)){
+    const href=kitchenBase(vault)?.href || kitchen.href;
+    return {title:kitchen.title,href,topic:null,crumbs:[{title:kitchen.title,href}],notes:kitchenNotes(vault)};
+  }
+  const contexts={book:['书架','/library/books/'],movie:['影视','/library/movies/'],essay:['随笔','/essays/'],status:['动态','/status/'],daily:['公开日记','/journal/?kind=daily'],monthly:['月度回顾','/journal/?kind=monthly'],yearly:['年度回顾','/journal/?kind=yearly']};
   const [title,href]=contexts[note.kind] || ['关联笔记','/notes/'];
   const notes=contexts[note.kind] ? vault.notes.filter((candidate)=>candidate.kind===note.kind) : [...new Set([...note.links,...note.backlinks])].map((key)=>vault.byFile.get(key)).filter(Boolean);
   return {title,href,topic:null,crumbs:[{title,href}],notes};

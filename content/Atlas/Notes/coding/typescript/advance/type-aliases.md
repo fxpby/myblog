@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/advance/type-aliases
 legacy_path: coding/typescript/advance/type-aliases
+created: 2025-03-19T16:24:09+08:00
 ---
 
 使用类型别名给类型起一个新的名字，使用 `type` 创建类型别名，常用于联合类型

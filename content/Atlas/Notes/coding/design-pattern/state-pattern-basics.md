@@ -3,6 +3,7 @@ title: 状态模式 State Pattern
 publish: true
 slug: coding/design-pattern/state-pattern-basics
 legacy_path: coding/design-pattern/state-pattern-basics
+created: 2022-01-23T23:00:12+08:00
 ---
 ## 介绍
 

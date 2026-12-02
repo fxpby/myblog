@@ -1,20 +1,11 @@
-import React, {useEffect} from 'react';
+import React from 'react';
 import BaseTable from './BaseTable';
 
-const styles = {
-  tableArea: {
-    padding: '10px',
-    display: 'flex',
-    gap: '8px',
-    flexDirection: 'column',
-  },
-};
-
 export default function TableArea(props) {
-  const {tableDataList, tableColumn, unit} = props;
+  const { tableDataList, tableColumn, unit } = props;
 
   return (
-    <div style={styles.tableArea}>
+    <div className="flex flex-col gap-5">
       {tableDataList?.map((table, index) => (
         <BaseTable
           key={index}

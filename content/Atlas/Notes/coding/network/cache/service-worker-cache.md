@@ -8,6 +8,7 @@ tags:
 publish: true
 slug: coding/network/cache/service-worker-cache
 legacy_path: coding/network/cache/service-worker-cache
+created: 2025-03-19T21:22:51+08:00
 ---
 
 ## 基本概念

@@ -5,6 +5,7 @@ publish: true
 slug: ai/sse-mcp-server
 legacy_path: ai/sse-mcp-server
 order: 1
+created: 2025-08-14T23:27:17+08:00
 ---
 ## 🎯 1. 功能目标
 

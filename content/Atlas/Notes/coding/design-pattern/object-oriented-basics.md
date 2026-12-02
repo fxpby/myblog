@@ -5,6 +5,7 @@ publish: true
 slug: coding/design-pattern/object-oriented-basics
 legacy_path: coding/design-pattern/object-oriented-basics
 order: 2
+created: 2022-01-06T23:56:41+08:00
 ---
 ## 继承
 

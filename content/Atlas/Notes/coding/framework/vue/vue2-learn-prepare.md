@@ -3,6 +3,7 @@ title: 源码学习 - 准备工作
 publish: true
 slug: coding/framework/vue/vue2-learn-prepare
 legacy_path: coding/framework/vue/vue2-learn-prepare
+created: 2025-03-19T19:08:45+08:00
 ---
 ## 目录结构
 

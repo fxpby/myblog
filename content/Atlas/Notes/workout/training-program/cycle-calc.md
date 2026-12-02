@@ -4,6 +4,7 @@ publish: true
 slug: workout/training-program/cycle-calc
 legacy_path: workout/training-program/cycle-calc
 tool: workout-cycle
+created: 2024-08-05T01:03:39+08:00
 ---
 v1 初版，bug 多多，后续迭代优化，bug 和 功能建议欢迎提 issue 或邮箱 && 其他方式联系😘
 

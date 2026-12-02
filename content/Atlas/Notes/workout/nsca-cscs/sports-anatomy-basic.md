@@ -4,6 +4,7 @@ id: sports-anatomy-basic
 publish: true
 slug: workout/nsca-cscs/sports-anatomy-basic
 legacy_path: workout/nsca-cscs/sports-anatomy-basic
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 解剖学姿势
 

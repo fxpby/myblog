@@ -8,6 +8,7 @@ tags:
 publish: true
 slug: coding/leetcode/tree/lowest-common-ancestor-of-a-binary-search-tree
 legacy_path: coding/leetcode/tree/lowest-common-ancestor-of-a-binary-search-tree
+created: 2025-03-20T09:14:31+08:00
 ---
 
 给定一个二叉搜索树, 找到该树中两个指定节点的最近公共祖先。

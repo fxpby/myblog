@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-declare
 legacy_path: coding/typescript/basic/ts-declare
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 声明文件 declare
 

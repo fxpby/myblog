@@ -3,6 +3,7 @@ title: 周期计划
 publish: true
 slug: workout/training-program/cycle-plan
 legacy_path: workout/training-program/cycle-plan
+created: 2024-07-10T15:05:54+08:00
 ---
 ![21.周期](https://fxpby.oss-cn-beijing.aliyuncs.com/blogImg/workout/cscs/21.%E5%91%A8%E6%9C%9F.png)
 `大周期`通常以年或半年为单位规划，通常一个完整大周期由持续数周或数月不同适应方向的`中周期`组建，中周期由无数个`渐进超负荷小周期`和`减载小周期`组建

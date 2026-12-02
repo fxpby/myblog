@@ -3,6 +3,7 @@ title: 模拟购物车
 publish: true
 slug: coding/design-pattern/comprehensive-application-case
 legacy_path: coding/design-pattern/comprehensive-application-case
+created: 2022-02-08T01:45:43+08:00
 ---
 ## 功能点
 

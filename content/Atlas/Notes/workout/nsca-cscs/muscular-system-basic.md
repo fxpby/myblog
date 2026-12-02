@@ -4,6 +4,7 @@ id: muscular-system-basic
 publish: true
 slug: workout/nsca-cscs/muscular-system-basic
 legacy_path: workout/nsca-cscs/muscular-system-basic
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 肌肉组织分类
 

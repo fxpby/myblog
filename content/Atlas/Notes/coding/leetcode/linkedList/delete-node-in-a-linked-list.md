@@ -3,6 +3,7 @@ title: 237. 删除链表中的节点
 publish: true
 slug: coding/leetcode/linkedList/delete-node-in-a-linked-list
 legacy_path: coding/leetcode/linkedList/delete-node-in-a-linked-list
+created: 2021-12-21T00:43:43+08:00
 ---
 ## 题目描述
 

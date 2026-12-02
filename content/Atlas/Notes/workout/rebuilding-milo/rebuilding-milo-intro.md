@@ -6,6 +6,7 @@ publish: true
 slug: workout/rebuilding-milo/rebuilding-milo-intro
 legacy_path: workout/rebuilding-milo/rebuilding-milo-intro
 order: 1
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 优秀模型的特征
 

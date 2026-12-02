@@ -3,6 +3,7 @@ title: 中介者模式 Mediator Pattern
 publish: true
 slug: coding/design-pattern/mediator-pattern-basics
 legacy_path: coding/design-pattern/mediator-pattern-basics
+created: 2022-02-05T01:23:22+08:00
 ---
 ## 介绍
 

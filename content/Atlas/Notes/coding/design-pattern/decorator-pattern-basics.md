@@ -3,6 +3,7 @@ title: 装饰器模式 Decorator Pattern
 publish: true
 slug: coding/design-pattern/decorator-pattern-basics
 legacy_path: coding/design-pattern/decorator-pattern-basics
+created: 2022-01-18T01:17:24+08:00
 ---
 ## 介绍
 

@@ -1,0 +1,658 @@
+{
+  "version": 1,
+  "images": {
+    "x/Attachments/简单食堂/微信图片_20261201171200_387_128.jpg": {
+      "originalBytes": 3364977,
+      "variants": [
+        {
+          "name": "b20802d5cd083e99a66b2a3b-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 39788,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/b20802d5cd083e99a66b2a3b-480.webp"
+        },
+        {
+          "name": "b20802d5cd083e99a66b2a3b-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 145818,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/b20802d5cd083e99a66b2a3b-960.webp"
+        },
+        {
+          "name": "b20802d5cd083e99a66b2a3b-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 235668,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/b20802d5cd083e99a66b2a3b-1280.webp"
+        },
+        {
+          "name": "b20802d5cd083e99a66b2a3b-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 419838,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/b20802d5cd083e99a66b2a3b-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171157_385_128.jpg": {
+      "originalBytes": 3396425,
+      "variants": [
+        {
+          "name": "bb6b356dab8b50bf0adee731-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 41850,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/bb6b356dab8b50bf0adee731-480.webp"
+        },
+        {
+          "name": "bb6b356dab8b50bf0adee731-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 136032,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/bb6b356dab8b50bf0adee731-960.webp"
+        },
+        {
+          "name": "bb6b356dab8b50bf0adee731-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 221800,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/bb6b356dab8b50bf0adee731-1280.webp"
+        },
+        {
+          "name": "bb6b356dab8b50bf0adee731-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 393688,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/bb6b356dab8b50bf0adee731-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171224_400_128.jpg": {
+      "originalBytes": 4564184,
+      "variants": [
+        {
+          "name": "f812f64de251108ea8d2e4e4-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 58126,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/f812f64de251108ea8d2e4e4-480.webp"
+        },
+        {
+          "name": "f812f64de251108ea8d2e4e4-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 220440,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/f812f64de251108ea8d2e4e4-960.webp"
+        },
+        {
+          "name": "f812f64de251108ea8d2e4e4-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 389856,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/f812f64de251108ea8d2e4e4-1280.webp"
+        },
+        {
+          "name": "f812f64de251108ea8d2e4e4-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 773426,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/f812f64de251108ea8d2e4e4-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171208_391_128.jpg": {
+      "originalBytes": 4613025,
+      "variants": [
+        {
+          "name": "e8ba478a9c2c49ca39d8157c-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 32850,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/e8ba478a9c2c49ca39d8157c-480.webp"
+        },
+        {
+          "name": "e8ba478a9c2c49ca39d8157c-960.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 110930,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/e8ba478a9c2c49ca39d8157c-960.webp"
+        },
+        {
+          "name": "e8ba478a9c2c49ca39d8157c-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 175728,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/e8ba478a9c2c49ca39d8157c-1280.webp"
+        },
+        {
+          "name": "e8ba478a9c2c49ca39d8157c-1920.webp",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 338638,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/e8ba478a9c2c49ca39d8157c-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171227_402_128.jpg": {
+      "originalBytes": 1459679,
+      "variants": [
+        {
+          "name": "a0940e68a6cbc5e8b3cbfd77-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 20698,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/a0940e68a6cbc5e8b3cbfd77-480.webp"
+        },
+        {
+          "name": "a0940e68a6cbc5e8b3cbfd77-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 48496,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/a0940e68a6cbc5e8b3cbfd77-960.webp"
+        },
+        {
+          "name": "a0940e68a6cbc5e8b3cbfd77-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 68708,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/a0940e68a6cbc5e8b3cbfd77-1280.webp"
+        },
+        {
+          "name": "a0940e68a6cbc5e8b3cbfd77-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 112188,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/a0940e68a6cbc5e8b3cbfd77-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171151_382_128.jpg": {
+      "originalBytes": 3132827,
+      "variants": [
+        {
+          "name": "38100aec26a26b23f8cdc9c5-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 45648,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/38100aec26a26b23f8cdc9c5-480.webp"
+        },
+        {
+          "name": "38100aec26a26b23f8cdc9c5-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 156906,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/38100aec26a26b23f8cdc9c5-960.webp"
+        },
+        {
+          "name": "38100aec26a26b23f8cdc9c5-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 250018,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/38100aec26a26b23f8cdc9c5-1280.webp"
+        },
+        {
+          "name": "38100aec26a26b23f8cdc9c5-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 434122,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/38100aec26a26b23f8cdc9c5-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171215_395_128.jpg": {
+      "originalBytes": 3080653,
+      "variants": [
+        {
+          "name": "68d606505b8c90f7d9431249-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 33840,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/68d606505b8c90f7d9431249-480.webp"
+        },
+        {
+          "name": "68d606505b8c90f7d9431249-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 95950,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/68d606505b8c90f7d9431249-960.webp"
+        },
+        {
+          "name": "68d606505b8c90f7d9431249-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 144448,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/68d606505b8c90f7d9431249-1280.webp"
+        },
+        {
+          "name": "68d606505b8c90f7d9431249-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 273336,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/68d606505b8c90f7d9431249-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171212_393_128.jpg": {
+      "originalBytes": 3535238,
+      "variants": [
+        {
+          "name": "fb984773f98f0fd4c5d34e0c-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 48854,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/fb984773f98f0fd4c5d34e0c-480.webp"
+        },
+        {
+          "name": "fb984773f98f0fd4c5d34e0c-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 178704,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/fb984773f98f0fd4c5d34e0c-960.webp"
+        },
+        {
+          "name": "fb984773f98f0fd4c5d34e0c-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 294426,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/fb984773f98f0fd4c5d34e0c-1280.webp"
+        },
+        {
+          "name": "fb984773f98f0fd4c5d34e0c-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 523700,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/fb984773f98f0fd4c5d34e0c-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171149_381_128.jpg": {
+      "originalBytes": 3018757,
+      "variants": [
+        {
+          "name": "9db47f314b7698a564930f4c-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 47142,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/9db47f314b7698a564930f4c-480.webp"
+        },
+        {
+          "name": "9db47f314b7698a564930f4c-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 153218,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/9db47f314b7698a564930f4c-960.webp"
+        },
+        {
+          "name": "9db47f314b7698a564930f4c-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 231148,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/9db47f314b7698a564930f4c-1280.webp"
+        },
+        {
+          "name": "9db47f314b7698a564930f4c-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 390398,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/9db47f314b7698a564930f4c-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171219_397_128.jpg": {
+      "originalBytes": 3204646,
+      "variants": [
+        {
+          "name": "b2fd2e35bef013ba8ddd6df2-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 45234,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/b2fd2e35bef013ba8ddd6df2-480.webp"
+        },
+        {
+          "name": "b2fd2e35bef013ba8ddd6df2-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 135950,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/b2fd2e35bef013ba8ddd6df2-960.webp"
+        },
+        {
+          "name": "b2fd2e35bef013ba8ddd6df2-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 217322,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/b2fd2e35bef013ba8ddd6df2-1280.webp"
+        },
+        {
+          "name": "b2fd2e35bef013ba8ddd6df2-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 376126,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/b2fd2e35bef013ba8ddd6df2-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171206_390_128.jpg": {
+      "originalBytes": 3450837,
+      "variants": [
+        {
+          "name": "635764310e191aa130a94257-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 39780,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/635764310e191aa130a94257-480.webp"
+        },
+        {
+          "name": "635764310e191aa130a94257-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 136894,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/635764310e191aa130a94257-960.webp"
+        },
+        {
+          "name": "635764310e191aa130a94257-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 227330,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/635764310e191aa130a94257-1280.webp"
+        },
+        {
+          "name": "635764310e191aa130a94257-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 416112,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/635764310e191aa130a94257-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171202_388_128.jpg": {
+      "originalBytes": 3754685,
+      "variants": [
+        {
+          "name": "9686c22fa7df0d2ab0a0375b-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 49724,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/9686c22fa7df0d2ab0a0375b-480.webp"
+        },
+        {
+          "name": "9686c22fa7df0d2ab0a0375b-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 169686,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/9686c22fa7df0d2ab0a0375b-960.webp"
+        },
+        {
+          "name": "9686c22fa7df0d2ab0a0375b-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 269444,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/9686c22fa7df0d2ab0a0375b-1280.webp"
+        },
+        {
+          "name": "9686c22fa7df0d2ab0a0375b-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 498156,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/9686c22fa7df0d2ab0a0375b-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171214_394_128.jpg": {
+      "originalBytes": 3136467,
+      "variants": [
+        {
+          "name": "769ebb51f3cc40bbd00f3de1-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 42838,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/769ebb51f3cc40bbd00f3de1-480.webp"
+        },
+        {
+          "name": "769ebb51f3cc40bbd00f3de1-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 155076,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/769ebb51f3cc40bbd00f3de1-960.webp"
+        },
+        {
+          "name": "769ebb51f3cc40bbd00f3de1-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 259070,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/769ebb51f3cc40bbd00f3de1-1280.webp"
+        },
+        {
+          "name": "769ebb51f3cc40bbd00f3de1-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 454780,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/769ebb51f3cc40bbd00f3de1-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/2026-07-25-1810-me.jpg": {
+      "originalBytes": 182061,
+      "variants": [
+        {
+          "name": "f496c9dbce934464fab55f51-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 32682,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/f496c9dbce934464fab55f51-480.webp"
+        },
+        {
+          "name": "f496c9dbce934464fab55f51-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 88458,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/f496c9dbce934464fab55f51-960.webp"
+        },
+        {
+          "name": "f496c9dbce934464fab55f51-1276.webp",
+          "width": 1276,
+          "height": 1276,
+          "bytes": 133274,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/f496c9dbce934464fab55f51-1276.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171222_399_128.jpg": {
+      "originalBytes": 3994962,
+      "variants": [
+        {
+          "name": "610dbeb124908010f357f7f8-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 40770,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/610dbeb124908010f357f7f8-480.webp"
+        },
+        {
+          "name": "610dbeb124908010f357f7f8-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 165544,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/610dbeb124908010f357f7f8-960.webp"
+        },
+        {
+          "name": "610dbeb124908010f357f7f8-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 290156,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/610dbeb124908010f357f7f8-1280.webp"
+        },
+        {
+          "name": "610dbeb124908010f357f7f8-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 568008,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/610dbeb124908010f357f7f8-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171153_383_128.jpg": {
+      "originalBytes": 4030637,
+      "variants": [
+        {
+          "name": "521ef00529f80dfd99b4690d-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 53744,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/521ef00529f80dfd99b4690d-480.webp"
+        },
+        {
+          "name": "521ef00529f80dfd99b4690d-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 196362,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/521ef00529f80dfd99b4690d-960.webp"
+        },
+        {
+          "name": "521ef00529f80dfd99b4690d-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 339790,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/521ef00529f80dfd99b4690d-1280.webp"
+        },
+        {
+          "name": "521ef00529f80dfd99b4690d-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 649466,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/521ef00529f80dfd99b4690d-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171155_384_128.jpg": {
+      "originalBytes": 3007910,
+      "variants": [
+        {
+          "name": "da97ac5d704f3dcde73f2501-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 33816,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/da97ac5d704f3dcde73f2501-480.webp"
+        },
+        {
+          "name": "da97ac5d704f3dcde73f2501-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 112486,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/da97ac5d704f3dcde73f2501-960.webp"
+        },
+        {
+          "name": "da97ac5d704f3dcde73f2501-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 182780,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/da97ac5d704f3dcde73f2501-1280.webp"
+        },
+        {
+          "name": "da97ac5d704f3dcde73f2501-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 342976,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/da97ac5d704f3dcde73f2501-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171158_386_128.jpg": {
+      "originalBytes": 2770613,
+      "variants": [
+        {
+          "name": "4885722201a4b57f21deab57-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 38960,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/4885722201a4b57f21deab57-480.webp"
+        },
+        {
+          "name": "4885722201a4b57f21deab57-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 127894,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/4885722201a4b57f21deab57-960.webp"
+        },
+        {
+          "name": "4885722201a4b57f21deab57-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 195238,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/4885722201a4b57f21deab57-1280.webp"
+        },
+        {
+          "name": "4885722201a4b57f21deab57-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 333140,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/4885722201a4b57f21deab57-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171226_401_128.jpg": {
+      "originalBytes": 3605950,
+      "variants": [
+        {
+          "name": "6cda772d115812fec97d3cbf-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 53218,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/6cda772d115812fec97d3cbf-480.webp"
+        },
+        {
+          "name": "6cda772d115812fec97d3cbf-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 191648,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/6cda772d115812fec97d3cbf-960.webp"
+        },
+        {
+          "name": "6cda772d115812fec97d3cbf-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 304112,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/6cda772d115812fec97d3cbf-1280.webp"
+        },
+        {
+          "name": "6cda772d115812fec97d3cbf-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 539086,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/6cda772d115812fec97d3cbf-1920.webp"
+        }
+      ]
+    },
+    "x/Attachments/简单食堂/微信图片_20261201171220_398_128.jpg": {
+      "originalBytes": 2778631,
+      "variants": [
+        {
+          "name": "a63d34fb36593aea9a57573d-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 22416,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/a63d34fb36593aea9a57573d-480.webp"
+        },
+        {
+          "name": "a63d34fb36593aea9a57573d-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 82072,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/a63d34fb36593aea9a57573d-960.webp"
+        },
+        {
+          "name": "a63d34fb36593aea9a57573d-1280.webp",
+          "width": 1280,
+          "height": 1280,
+          "bytes": 134518,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/a63d34fb36593aea9a57573d-1280.webp"
+        },
+        {
+          "name": "a63d34fb36593aea9a57573d-1920.webp",
+          "width": 1920,
+          "height": 1920,
+          "bytes": 242384,
+          "url": "https://fxpby.oss-cn-beijing.aliyuncs.com/project/blog-vault/web-images/a63d34fb36593aea9a57573d-1920.webp"
+        }
+      ]
+    }
+  }
+}

@@ -1,13 +1,27 @@
 const escape = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]!));
 import { bindLocalGraphs } from './local-graph';
 bindLocalGraphs();
-for (const menu of document.querySelectorAll<HTMLElement>('[data-nav-menu]')) {
+const navMenus = [...document.querySelectorAll<HTMLElement>('[data-nav-menu]')];
+for (const menu of navMenus) {
   const toggle=menu.querySelector<HTMLButtonElement>('[data-nav-toggle]')!;
   const panel=menu.querySelector<HTMLElement>('[data-nav-panel]')!;
-  const setOpen=(open:boolean)=>{panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));};
+  let closeTimer: ReturnType<typeof setTimeout> | undefined;
+  const setOpen=(open:boolean)=>{
+    clearTimeout(closeTimer);
+    if (open) {
+      for (const other of navMenus) {
+        if (other !== menu) {
+          other.querySelector<HTMLElement>('[data-nav-panel]')!.hidden = true;
+          other.querySelector<HTMLButtonElement>('[data-nav-toggle]')?.setAttribute('aria-expanded', 'false');
+        }
+      }
+    }
+    panel.hidden=!open;
+    toggle.setAttribute('aria-expanded',String(open));
+  };
   toggle.addEventListener('click',()=>setOpen(panel.hidden));
   menu.addEventListener('mouseenter',()=>setOpen(true));
-  menu.addEventListener('mouseleave',()=>setOpen(false));
+  menu.addEventListener('mouseleave',()=>{ closeTimer = setTimeout(() => setOpen(false), 140); });
   menu.addEventListener('focusout',(event)=>{if(!menu.contains(event.relatedTarget as Node))setOpen(false);});
   menu.addEventListener('keydown',(event)=>{if(event.key==='Escape'){setOpen(false);toggle.focus();}if(event.key==='ArrowDown'&&event.target===toggle){event.preventDefault();setOpen(true);panel.querySelector<HTMLAnchorElement>('a')?.focus();}});
   document.addEventListener('pointerdown',(event)=>{if(!menu.contains(event.target as Node))setOpen(false);});
@@ -27,13 +41,8 @@ if(journal){
   buttons.forEach((button)=>button.addEventListener('click',()=>choose(button.dataset.journalKind!)));
   choose(new URL(location.href).searchParams.get('kind') || 'all');
 }
-const labels: Record<string,string> = { note:'知识笔记', meal:'餐食', book:'书籍', movie:'影视', essay:'随笔', status:'动态', daily:'日记', monthly:'月度回顾', yearly:'年度回顾' };
+const labels: Record<string,string> = { note:'知识笔记', meal:'餐食', drink:'饮品', book:'书籍', movie:'影视', essay:'随笔', status:'动态', daily:'日记', monthly:'月度回顾', yearly:'年度回顾' };
 
-document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
-  const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-  document.documentElement.dataset.theme = theme;
-  try { localStorage.setItem('garden-theme', theme); } catch {}
-});
 document.querySelector('[data-menu-toggle]')?.addEventListener('click', (event) => {
   const button = event.currentTarget as HTMLButtonElement;
   const menu = document.querySelector('[data-mobile-nav]') as HTMLElement;
@@ -202,13 +211,23 @@ window.addEventListener('scroll',() => { popover.hidden=true; hoverTarget=null; 
 
 const diagrams=[...document.querySelectorAll<HTMLElement>('[data-mermaid]')];
 if (diagrams.length) {
-  let mermaidPromise: Promise<any>;
+  let mermaidModule: any;
+  const rendered = new Set<HTMLElement>();
+  const getTheme = () => document.documentElement.classList.contains('dark') ? 'dark' : 'neutral';
   const render=async (element: HTMLElement) => {
     try {
-      mermaidPromise ||= import('mermaid').then((module) => { const mermaid=module.default; mermaid.initialize({ startOnLoad:false, securityLevel:'strict', theme:document.documentElement.dataset.theme==='dark'?'dark':'neutral', fontFamily:'system-ui' }); return mermaid; });
-      const mermaid=await mermaidPromise; await mermaid.run({ nodes:[element], suppressErrors:true });
+      if (!element.dataset.mermaidSource) element.dataset.mermaidSource = element.textContent || '';
+      mermaidModule ||= (await import('mermaid')).default;
+      mermaidModule.initialize({ startOnLoad:false, securityLevel:'strict', theme:getTheme(), fontFamily:'system-ui' });
+      element.removeAttribute('data-processed');
+      element.textContent = element.dataset.mermaidSource;
+      await mermaidModule.run({ nodes:[element], suppressErrors:true });
+      rendered.add(element);
     } catch { element.closest('figure')?.querySelector('figcaption')?.replaceChildren(document.createTextNode('图示未能渲染，保留源码供阅读。')); }
   };
   const observer=new IntersectionObserver((entries) => { for (const entry of entries) if(entry.isIntersecting){ observer.unobserve(entry.target); render(entry.target as HTMLElement); } },{rootMargin:'200px'});
   diagrams.forEach((diagram) => observer.observe(diagram));
+  window.addEventListener('site-theme-change', () => {
+    for (const diagram of rendered) render(diagram);
+  });
 }

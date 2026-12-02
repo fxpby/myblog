@@ -5,6 +5,7 @@ publish: true
 slug: nutrition-science/vitamin/vitamin-b9
 legacy_path: nutrition-science/vitamin/vitamin-b9
 order: 9
+created: 2025-04-29T16:26:32+08:00
 ---
 ## 什么是维生素 B9
 

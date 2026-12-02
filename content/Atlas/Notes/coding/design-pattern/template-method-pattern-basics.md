@@ -3,6 +3,7 @@ title: 模板方法模式
 publish: true
 slug: coding/design-pattern/template-method-pattern-basics
 legacy_path: coding/design-pattern/template-method-pattern-basics
+created: 2022-01-30T23:59:44+08:00
 ---
 ## 介绍
 

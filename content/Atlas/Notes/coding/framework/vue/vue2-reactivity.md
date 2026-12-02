@@ -3,6 +3,7 @@ title: 响应式原理
 publish: true
 slug: coding/framework/vue/vue2-reactivity
 legacy_path: coding/framework/vue/vue2-reactivity
+created: 2025-03-19T19:08:45+08:00
 ---
 上篇文章中提到 `/src/core/instance/init.js` 中有个 `_init` 方法，这里有 `initState` 方法
 

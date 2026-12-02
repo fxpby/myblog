@@ -1,10 +1,13 @@
 import { queryBase, propertyValue } from './expressions.mjs';
-import { escape as e, array, statusLabels, yearOf } from './utils.mjs';
+import { escape as e, array, statusLabels, kindLabels, yearOf } from './utils.mjs';
+import { imageHtml } from './image-html.mjs';
 
 export const propertyLabel = (base, key) => base.properties?.[key]?.displayName || base.properties?.['note.' + key.replace(/^note\./, '')]?.displayName || ({ 'file.name': '名称', 'file.basename': '名称', date: '日期', author: '作者', status: '状态', rating: '评分', director: '导演' })[key] || key.replace(/^note\./, '');
 let sequence = 0;
 export function displayValue(value, property = '', note, vault) {
   if (value == null || value === '') return '<span class="muted">—</span>';
+  if (property.replace(/^note\./, '') === 'kind') return e(kindLabels[value] || value);
+  if (property.replace(/^note\./, '') === 'favorite') return value === true ? '是' : '否';
   if (Array.isArray(value)) return value.map((item) => `<span class="tag">${displayValue(item, '', note, vault)}</span>`).join(' ');
   if (typeof value === 'string' && value.includes('[[') && vault && note) {
     let result = ''; let last = 0;
@@ -23,7 +26,7 @@ export function displayValue(value, property = '', note, vault) {
 
 function cover(note, vault, view) {
   const raw = propertyValue(note, view.image || 'note.cover'); const image = vault.resolveAsset(raw, note);
-  if (image) return `<img src="${e(image)}" alt="${e(note.title)}" loading="lazy" style="object-fit:${view.imageFit === 'contain' ? 'contain' : 'cover'}">`;
+  if (image) return imageHtml(raw,note,vault,{kind:'card',alt:note.title,style:`object-fit:${view.imageFit === 'contain' ? 'contain' : 'cover'}`});
   const book = ['book', 'movie'].includes(note.kind);
   return `<div class="cover-placeholder ${book ? 'type-cover' : 'photo-placeholder'} color-${note.title.length % 5}">${book ? `<span class="cover-kicker">${note.kind === 'book' ? 'READING NOTES' : 'FILM JOURNAL'}</span><strong>${e(note.title)}</strong><span>${e(note.data.author || note.data.director || '')}</span>` : '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="28" rx="5"/><circle cx="17" cy="20" r="3"/><path d="m9 33 10-9 7 6 5-4 8 8"/></svg><span>原图未提供</span>'}</div>`;
 }
@@ -42,11 +45,11 @@ function renderItems(rows, base, view, vault) {
 
 export function renderBase(base, vault, options = {}) {
   const id = 'base-' + (++sequence); const views = base.config?.views || []; const panels = []; const tabs = [];
-  const requested = options.view;
+  const requested = options.view; const scopedYears = new Set();
   const initial = Math.max(0, views.findIndex((view) => view.name === requested));
   for (let index = 0; index < views.length; index++) {
     const view = views[index]; let rows = []; let error;
-    try { rows = queryBase(base.config, view, vault.notes); } catch (err) { error = err.message; }
+    try { rows = queryBase(base.config, view, vault.notes); rows.forEach(note=>scopedYears.add(yearOf(note))); } catch (err) { error = err.message; }
     tabs.push(`<button type="button" role="tab" id="${id}-tab-${index}" aria-controls="${id}-panel-${index}" aria-selected="${index === initial}" tabindex="${index === initial ? 0 : -1}" data-view="${index}" data-view-name="${e(view.name || '视图 ' + (index + 1))}">${e(view.name || '视图 ' + (index + 1))}<span>${error ? '!' : rows.length}</span></button>`);
     let content;
     if (error) content = `<div class="empty-state query-error"><strong>这个视图暂时无法显示</strong><p>${e(error)}</p><small>没有扩大筛选范围，也没有显示未公开笔记。</small></div>`;
@@ -59,7 +62,7 @@ export function renderBase(base, vault, options = {}) {
     } else content = renderItems(rows, base.config, view, vault);
     panels.push(`<section role="tabpanel" id="${id}-panel-${index}" aria-labelledby="${id}-tab-${index}" data-panel="${index}" ${index !== initial ? 'hidden' : ''}><div class="results-meta"><span data-visible-count>${rows.length}</span> 条记录</div>${content}<div class="empty-state filtered-empty" hidden>没有找到符合搜索条件的记录。</div></section>`);
   }
-  const years = [...new Set(vault.notes.map(yearOf).filter((year) => year !== 'undated'))].sort().reverse();
+  const years = [...scopedYears].filter(year=>year!=='undated').sort().reverse();
   return `<div class="base-view ${options.embedded ? 'base-embedded' : ''}" data-base data-base-id="${id}"><div class="base-toolbar"><div class="view-tabs" role="tablist" aria-label="集合视图">${tabs.join('')}</div><div class="base-filters"><label class="collection-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input data-collection-search placeholder="筛选这个集合…" aria-label="搜索当前集合"></label><select data-year aria-label="按记录年份筛选"><option value="all">所有年份</option>${years.map((year) => `<option value="${year}">${year}</option>`).join('')}<option value="undated">日期未记录</option></select></div></div>${panels.join('')}</div>`;
 }
 

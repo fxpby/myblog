@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/advance/ts-mixins
 legacy_path: coding/typescript/advance/ts-mixins
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 对象的混入
 

@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/leetcode/greedy-algorithm/assign-cookies
 legacy_path: coding/leetcode/greedy-algorithm/assign-cookies
+created: 2025-03-20T09:14:31+08:00
 ---
 ## 题目描述
 

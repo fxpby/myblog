@@ -5,6 +5,7 @@ publish: true
 slug: coding/framework/supabase/supabase-database-data-u
 legacy_path: coding/framework/supabase/supabase-database-data-u
 order: 6
+created: 2025-10-03T17:23:15+08:00
 ---
 ## 分区创建&权限设置
 

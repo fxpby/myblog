@@ -3,6 +3,7 @@ title: 原型模式 Prototype Pattern
 publish: true
 slug: coding/design-pattern/prototype-pattern-basics
 legacy_path: coding/design-pattern/prototype-pattern-basics
+created: 2022-01-24T23:59:01+08:00
 ---
 ## 介绍
 

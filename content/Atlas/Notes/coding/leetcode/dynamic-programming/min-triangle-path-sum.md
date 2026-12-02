@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/leetcode/dynamic-programming/min-triangle-path-sum
 legacy_path: coding/leetcode/dynamic-programming/min-triangle-path-sum
+created: 2025-03-20T09:14:31+08:00
 ---
 给定一个三角形 triangle ，找出自顶向下的最小路径和。
 

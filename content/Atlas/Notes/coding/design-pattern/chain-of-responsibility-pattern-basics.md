@@ -3,6 +3,7 @@ title: 责任链模式 Chain of Responsibility Pattern
 publish: true
 slug: coding/design-pattern/chain-of-responsibility-pattern-basics
 legacy_path: coding/design-pattern/chain-of-responsibility-pattern-basics
+created: 2022-02-01T23:56:55+08:00
 ---
 ## 介绍
 

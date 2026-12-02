@@ -3,6 +3,7 @@ title: 备忘录模式 Memento Pattern
 publish: true
 slug: coding/design-pattern/memento-pattern-basics
 legacy_path: coding/design-pattern/memento-pattern-basics
+created: 2022-02-05T00:35:23+08:00
 ---
 ## 介绍
 

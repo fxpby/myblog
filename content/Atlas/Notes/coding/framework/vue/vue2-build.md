@@ -3,6 +3,7 @@ title: 源码学习 - 构建
 publish: true
 slug: coding/framework/vue/vue2-build
 legacy_path: coding/framework/vue/vue2-build
+created: 2025-03-19T19:08:45+08:00
 ---
 ## 构建过程
 

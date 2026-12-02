@@ -3,6 +3,7 @@ title: 工厂模式 Factory Pattern
 publish: true
 slug: coding/design-pattern/factory-pattern-basics
 legacy_path: coding/design-pattern/factory-pattern-basics
+created: 2022-01-16T21:21:12+08:00
 ---
 ## 🎺介绍
 

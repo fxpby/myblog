@@ -5,6 +5,7 @@ publish: true
 slug: nutrition-science/vitamin/vitamin-b6
 legacy_path: nutrition-science/vitamin/vitamin-b6
 order: 7
+created: 2025-04-29T08:39:42+08:00
 ---
 ## 什么是维生素 B6
 

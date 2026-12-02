@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-object
 legacy_path: coding/typescript/basic/ts-object
+created: 2025-03-19T16:24:09+08:00
 ---
 
 原型链顶端是 Object

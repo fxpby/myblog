@@ -3,6 +3,7 @@ title: 往返缓存(Back/forward cache)
 publish: true
 slug: coding/network/cache/bfcache
 legacy_path: coding/network/cache/bfcache
+created: 2025-03-19T21:22:51+08:00
 ---
 ## bfcache 是什么
 

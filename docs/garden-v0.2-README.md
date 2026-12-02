@@ -1,5 +1,7 @@
 # 拾间 · Obsidian Garden v0.2
 
+> 历史文档：保留 v0.2 原型阶段的名称和样本。当前食堂已调整为“简单食堂”，最新目录、字段和使用方法见 [食堂指南](../vault-kit/食堂指南.md)。
+
 独立的 Astro 5 数字花园原型。采用 `my-brain` 所使用的“文件系统 Vault 索引 + 独立 Markdown 渲染管线 + 自定义 Astro 页面”组织方式，应用主体为本项目重新编写；局部图谱按需求移植自 my-brain，许可见 THIRD_PARTY_NOTICES.md；没有 Starlight、React、Notion、远程数据库或 GitHub 连接要求。
 
 这是可运行的第二版，重点验证真实 `.base` 样本与 Markdown 共用数据，而不是宣称兼容全部 Obsidian 插件。

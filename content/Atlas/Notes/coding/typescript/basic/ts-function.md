@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-function
 legacy_path: coding/typescript/basic/ts-function
+created: 2025-03-19T16:24:09+08:00
 ---
 
 ```ts

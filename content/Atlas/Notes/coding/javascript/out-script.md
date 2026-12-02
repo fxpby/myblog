@@ -3,6 +3,7 @@ title: 异步脚本
 publish: true
 slug: coding/javascript/out-script
 legacy_path: coding/javascript/out-script
+created: 2025-03-19T16:24:09+08:00
 ---
 - 针对外部文件有效
 

@@ -3,6 +3,7 @@ title: 单例模式 Singleton Pattern
 publish: true
 slug: coding/design-pattern/singleton-pattern-basics
 legacy_path: coding/design-pattern/singleton-pattern-basics
+created: 2022-01-16T22:44:43+08:00
 ---
 ## 🎺介绍
 

@@ -5,6 +5,7 @@ publish: true
 slug: coding/data-structures/time-complexity/time-complexity
 legacy_path: coding/data-structures/time-complexity/time-complexity
 order: 1
+created: 2021-12-17T01:04:25+08:00
 ---
 - 一个函数，用大 O 表示
 - 定性描述该算法的运行时间

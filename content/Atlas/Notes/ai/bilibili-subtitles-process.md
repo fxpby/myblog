@@ -5,6 +5,7 @@ publish: true
 slug: ai/bilibili-subtitles-process
 legacy_path: ai/bilibili-subtitles-process
 order: 3
+created: 2025-08-25T22:33:31+08:00
 ---
 ## 🔖 1. 提取字幕文本
 

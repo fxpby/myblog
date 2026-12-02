@@ -10,6 +10,7 @@ tags:
 publish: true
 slug: coding/leetcode/linkedList/remove-duplicates-from-sorted-list
 legacy_path: coding/leetcode/linkedList/remove-duplicates-from-sorted-list
+created: 2021-12-28T00:43:47+08:00
 ---
 ## 题目描述
 

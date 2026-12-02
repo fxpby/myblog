@@ -5,6 +5,7 @@ publish: true
 slug: dishes/dishes-design-principle
 legacy_path: dishes/dishes-design-principle
 order: 1
+created: 2025-06-20T15:11:01+08:00
 ---
 ## ❤️ enjoy
 

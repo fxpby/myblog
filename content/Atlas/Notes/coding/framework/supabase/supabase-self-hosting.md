@@ -5,6 +5,7 @@ publish: true
 slug: coding/framework/supabase/supabase-self-hosting
 legacy_path: coding/framework/supabase/supabase-self-hosting
 order: 1
+created: 2025-09-28T14:22:01+08:00
 ---
 ## 1. 什么是 supabase
 

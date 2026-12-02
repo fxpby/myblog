@@ -3,6 +3,7 @@ title: 观察者模式 Observer Pattern
 publish: true
 slug: coding/design-pattern/observer-pattern-basics
 legacy_path: coding/design-pattern/observer-pattern-basics
+created: 2022-01-20T23:47:38+08:00
 ---
 ## 介绍
 

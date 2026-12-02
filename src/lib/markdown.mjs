@@ -10,6 +10,7 @@ import { createHighlighter } from 'shiki';
 import { escape as e, textOf } from './utils.mjs';
 import { renderBase } from './base-view.mjs';
 import { expandReferences } from './references.mjs';
+import { imageHtml } from './image-html.mjs';
 
 let highlighter;
 const langs = ['javascript', 'typescript', 'json', 'bash', 'python', 'css', 'html', 'yaml', 'sql', 'markdown'];
@@ -40,7 +41,7 @@ export async function renderMarkdown(body, note, vault, stack = []) {
       if (/\.(mp3|ogg|wav)$/i.test(raw)) return `<audio controls src="${e(src)}"></audio>`;
       if (/\.(mp4|webm)$/i.test(raw)) return `<video controls src="${e(src)}"></video>`;
       const width = /^\d+(x\d+)?$/.test(label) ? Math.max(20, Math.min(2000, Number(label.split('x')[0]))) : null;
-      return `<img class="vault-image" src="${e(src)}" alt="${e(width ? '' : label)}" loading="lazy" ${width ? `style="max-width:min(100%,${width}px)"` : ''}>`;
+      return imageHtml(raw,note,vault,{className:'vault-image',alt:width?'':label,style:width?`max-width:min(100%,${width}px)`:''});
     }
     const resolved = vault.resolveNote(raw, note);
     if (!resolved) return '<span class="unavailable-link" title="目标未公开或不存在">未公开笔记</span>';
@@ -76,7 +77,7 @@ export async function renderMarkdown(body, note, vault, stack = []) {
       }
       if (child.type === 'image') {
         const src = vault.resolveAsset(child.url, note);
-        result.push(src ? rawHtml(`<img class="vault-image" src="${e(src)}" alt="${e(child.alt || '')}" loading="lazy">`) : rawHtml('<span class="missing-image">原图未提供，或附件未获准发布</span>'));
+        result.push(src ? rawHtml(imageHtml(child.url,note,vault,{className:'vault-image',alt:child.alt || ''})) : rawHtml('<span class="missing-image">原图未提供，或附件未获准发布</span>'));
         continue;
       }
       if (child.type === 'link') {

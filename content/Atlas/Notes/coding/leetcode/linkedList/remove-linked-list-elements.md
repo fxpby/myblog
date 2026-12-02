@@ -7,6 +7,7 @@ tags:
 publish: true
 slug: coding/leetcode/linkedList/remove-linked-list-elements
 legacy_path: coding/leetcode/linkedList/remove-linked-list-elements
+created: 2025-03-20T09:14:31+08:00
 ---
 ## 题目描述
 

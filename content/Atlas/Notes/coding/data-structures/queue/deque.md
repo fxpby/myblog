@@ -3,6 +3,7 @@ title: 双端队列
 publish: true
 slug: coding/data-structures/queue/deque
 legacy_path: coding/data-structures/queue/deque
+created: 2020-11-24T00:15:41+08:00
 ---
 ## 1.创建Deque类
 

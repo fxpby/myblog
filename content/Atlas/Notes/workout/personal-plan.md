@@ -3,6 +3,7 @@ title: 自用计划
 publish: true
 slug: workout/personal-plan
 legacy_path: workout/personal-plan
+created: 2025-05-12T16:05:07+08:00
 ---
 ## plan A
 

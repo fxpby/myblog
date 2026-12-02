@@ -8,6 +8,7 @@ tags:
 publish: true
 slug: coding/javascript/compose-pipe
 legacy_path: coding/javascript/compose-pipe
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 为什么需要 compose 或 pipe 函数
 

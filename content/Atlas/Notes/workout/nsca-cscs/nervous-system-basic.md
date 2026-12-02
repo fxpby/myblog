@@ -4,6 +4,7 @@ id: nervous-system-basic
 publish: true
 slug: workout/nsca-cscs/nervous-system-basic
 legacy_path: workout/nsca-cscs/nervous-system-basic
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 神经系统的组成
 

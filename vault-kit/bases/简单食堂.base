@@ -1,0 +1,128 @@
+filters:
+  and:
+    - file.inFolder("Efforts/Areas/简单食堂")
+    - or:
+        - kind == "meal"
+        - kind == "drink"
+properties:
+  file.name:
+    displayName: 名称
+  note.kind:
+    displayName: 类型
+  note.cover:
+    displayName: 照片
+  note.date:
+    displayName: 日期
+  note.time:
+    displayName: 时间
+  note.meal:
+    displayName: 餐次
+  note.dishes:
+    displayName: 菜品
+  note.categories:
+    displayName: 分类
+  note.servings:
+    displayName: 份量
+  note.duration:
+    displayName: 用时（分钟）
+  note.favorite:
+    displayName: 常做常喝
+  note.recipe_status:
+    displayName: 整理状态
+views:
+  - type: cards
+    name: 全部
+    order:
+      - file.name
+      - kind
+      - date
+      - categories
+    sort:
+      - property: date
+        direction: DESC
+      - property: time
+        direction: DESC
+    image: note.cover
+    imageAspectRatio: 1
+    imageFit: cover
+    cardSize: 220
+  - type: cards
+    name: 餐食
+    filters: kind == "meal"
+    order:
+      - file.name
+      - date
+      - meal
+      - categories
+    sort:
+      - property: date
+        direction: DESC
+      - property: time
+        direction: DESC
+    image: note.cover
+    imageAspectRatio: 1
+    cardSize: 220
+  - type: cards
+    name: 饮品
+    filters: kind == "drink"
+    order:
+      - file.name
+      - date
+      - categories
+    sort:
+      - property: date
+        direction: DESC
+      - property: time
+        direction: DESC
+    image: note.cover
+    imageAspectRatio: 1
+    cardSize: 220
+  - type: table
+    name: 时间线
+    order:
+      - file.name
+      - kind
+      - date
+      - time
+      - categories
+      - servings
+      - duration
+      - recipe_status
+    sort:
+      - property: date
+        direction: DESC
+      - property: time
+        direction: DESC
+    columnSize:
+      file.name: 240
+      note.categories: 200
+  - type: cards
+    name: 常做常喝
+    filters: favorite == true
+    order:
+      - file.name
+      - kind
+      - categories
+    sort:
+      - property: date
+        direction: DESC
+      - property: time
+        direction: DESC
+    image: note.cover
+    imageAspectRatio: 1
+    cardSize: 220
+  - type: table
+    name: 待整理
+    filters: recipe_status == "待整理"
+    order:
+      - file.name
+      - kind
+      - date
+      - recipe_status
+    sort:
+      - property: date
+        direction: DESC
+      - property: time
+        direction: DESC
+    columnSize:
+      file.name: 260

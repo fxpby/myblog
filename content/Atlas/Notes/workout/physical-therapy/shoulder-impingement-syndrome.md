@@ -3,6 +3,7 @@ title: 肩峰撞击综合症
 publish: true
 slug: workout/physical-therapy/shoulder-impingement-syndrome
 legacy_path: workout/physical-therapy/shoulder-impingement-syndrome
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 相关结构基础概念
 

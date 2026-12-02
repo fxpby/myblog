@@ -7,6 +7,7 @@ tags:
 publish: true
 slug: coding/network/cache/memory-cache-disk-cache
 legacy_path: coding/network/cache/memory-cache-disk-cache
+created: 2025-03-19T21:22:51+08:00
 ---
 
 ## Memory Cache

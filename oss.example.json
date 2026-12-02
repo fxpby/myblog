@@ -1,0 +1,11 @@
+{
+  "aliyun": {
+    "accessKeyId": "YOUR_ACCESS_KEY_ID",
+    "accessKeySecret": "YOUR_ACCESS_KEY_SECRET",
+    "bucket": "your-bucket",
+    "area": "oss-cn-beijing",
+    "path": "project/blog-vault/",
+    "customUrl": "",
+    "options": ""
+  }
+}

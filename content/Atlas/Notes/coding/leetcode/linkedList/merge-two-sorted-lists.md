@@ -8,6 +8,7 @@ tags:
 publish: true
 slug: coding/leetcode/linkedList/merge-two-sorted-lists
 legacy_path: coding/leetcode/linkedList/merge-two-sorted-lists
+created: 2025-03-20T09:14:31+08:00
 ---
 ## 题目描述
 

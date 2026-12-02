@@ -6,6 +6,7 @@ publish: true
 slug: workout/rebuilding-milo/rebuilding-milo-low-back-pain
 legacy_path: workout/rebuilding-milo/rebuilding-milo-low-back-pain
 order: 2
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 例子 - 似曾相识的故事
 

@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-type-assertions
 legacy_path: coding/typescript/basic/ts-type-assertions
+created: 2025-03-19T16:24:09+08:00
 ---
 
 类型断言允许转换为更具体或不太具体的类型版本

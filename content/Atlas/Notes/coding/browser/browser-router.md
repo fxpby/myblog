@@ -8,6 +8,7 @@ tags:
 publish: true
 slug: coding/browser/browser-router
 legacy_path: coding/browser/browser-router
+created: 2025-03-19T19:33:44+08:00
 ---
 
 ## 1. 路由是什么

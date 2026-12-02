@@ -11,6 +11,8 @@ import { site } from '../../site.config.mjs';
 import { array, encodePath, textOf } from './utils.mjs';
 import { calendarPeriod } from './navigation.mjs';
 import { expandReferences } from './references.mjs';
+import { readSnapshotImages, preparedImages, writeMediaAssets, savePreparedImages, imageSource, fullImageUrl } from './images.mjs';
+import { syncOssImages } from './oss-images.mjs';
 
 const assetExtensions = new Set(['.jpg', '.jpeg', '.png', '.gif', '.webp', '.avif', '.svg', '.pdf', '.mp3', '.mp4', '.webm', '.ogg', '.wav']);
 const inDir = (file, dir) => dir === '.' || file === dir || file.startsWith(dir + '/');
@@ -96,6 +98,8 @@ export function loadVault(root, inputPolicy, collectionConfig = {}) {
   walk(root);
   const notes = []; const bases = []; const diagnostics = [];
   const rawAssets = new Map(files.filter((file) => assetExtensions.has(path.extname(file.rel).toLowerCase())).map((file) => [file.rel, file.abs]));
+  const snapshotImages=readSnapshotImages(root);
+  for(const [alias,image] of snapshotImages)if(!rawAssets.has(alias))rawAssets.set(alias,image.source);
   const slugs = new Set();
   for (const file of files) {
     const ext = path.extname(file.rel).toLowerCase();
@@ -202,10 +206,17 @@ export function loadVault(root, inputPolicy, collectionConfig = {}) {
     }
     for (const target of refs.media) { const asset = assetPath(target, note); if (asset) assetUse.add(asset); }
   }
+  const assets=[...assetUse].map(rel=>({path:rel,source:rawAssets.get(rel),...(snapshotImages.has(rel)?{image:snapshotImages.get(rel)}:{})}));
+  const images=preparedImages(root,assets);
   function resolveAsset(raw, from) {
     if (typeof raw === 'string' && /^https?:\/\//i.test(raw)) return raw;
     const rel = assetPath(raw, from);
-    return rel && assetUse.has(rel) ? '/_vault/' + encodePath(rel) : null;
+    return rel && assetUse.has(rel) ? images.has(rel)?fullImageUrl(images.get(rel)):'/_vault/' + encodePath(rel) : null;
+  }
+  function resolveImage(raw,from,options={}) {
+    const src=resolveAsset(raw,from);if(!src)return null;
+    const rel=assetPath(raw,from);
+    return images.has(rel)?imageSource(images.get(rel),options.kind):{src};
   }
   // Summaries use public link identities too, including ordinary Markdown links.
   for (const note of notes) {
@@ -219,7 +230,7 @@ export function loadVault(root, inputPolicy, collectionConfig = {}) {
   }
   const byFile = new Map(notes.map((note) => [note.path, note]));
   if (new Set(bases.map((base) => base.slug)).size !== bases.length) throw new Error('集合 URL 重复，请在 site.config.mjs 中设置不同 slug');
-  return { root, notes, bases, byFile, diagnostics, resolveNote, resolveMarkdownNote, resolveAsset, assets: [...assetUse].map((rel) => ({ path: rel, source: rawAssets.get(rel) })) };
+  return { root, notes, bases, byFile, diagnostics, resolveNote, resolveMarkdownNote, resolveAsset, resolveImage, assets };
 }
 
 let cached;
@@ -232,13 +243,19 @@ export function getVault() {
   return cached;
 }
 
-export function prepareAssets() {
+export async function prepareAssets({upload=true}={}) {
   cached = undefined;
   const vault = getVault(); const target = path.join(site.root, 'public', '_vault');
-  fs.rmSync(target, { force: true, recursive: true }); fs.mkdirSync(target, { recursive: true });
-  for (const asset of vault.assets) {
-    const destination = path.join(target, asset.path);
-    fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.copyFileSync(asset.source, destination);
-  }
-  return vault;
+  const stage=fs.mkdtempSync(path.join(site.root,'public','.vault-build-'));
+  try {
+    let ossStats;
+    const beforeCopy=upload && process.env.OSS_UPLOAD!=='0' && fs.existsSync(path.join(site.root,'oss.json'))
+      ? async images=>{if(images.size)ossStats=await syncOssImages(images,{referer:site.url});}
+      : undefined;
+    const {images,stats}=await writeMediaAssets(vault.assets,stage,{beforeCopy});
+    fs.rmSync(target,{force:true,recursive:true});fs.renameSync(stage,target);
+    savePreparedImages(vault.root,vault.assets,images);
+    cached=undefined;
+    return Object.assign(getVault(),{imageStats:stats,ossStats});
+  }finally{if(fs.existsSync(stage))fs.rmSync(stage,{force:true,recursive:true});}
 }

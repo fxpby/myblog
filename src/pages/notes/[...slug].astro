@@ -6,7 +6,8 @@ import Icon from '../../components/Icon.astro';
 import { getVault } from '../../lib/vault.mjs';
 import { readingContext } from '../../lib/navigation.mjs';
 import { renderMarkdown } from '../../lib/markdown.mjs';
-import { dateText, kindLabels, statusLabels } from '../../lib/utils.mjs';
+import { recordDate, dateText, kindLabels, statusLabels, array } from '../../lib/utils.mjs';
+import { kitchen } from '../../../kitchen.config.mjs';
 export function getStaticPaths() { return getVault().notes.map((note) => ({ params: { slug: note.slug }, props: { notePath: note.path } })); }
 const vault = getVault(); const note = vault.byFile.get(Astro.props.notePath);
 const context = readingContext(note,vault);
@@ -14,7 +15,8 @@ const html = await renderMarkdown(note.body, note, vault);
 const toc = note.headings.filter((heading) => heading.depth >= 2 && heading.depth <= 4);
 const incoming = note.backlinks.map((path) => vault.byFile.get(path));
 const outgoing = note.links.map((path) => vault.byFile.get(path));
-const displayDate = note.calendar?.period?.replaceAll('-','.') || dateText(note.data.date);
+const displayDate = note.calendar?.period?.replaceAll('-','.') || dateText(recordDate(note));
+const isKitchen=kitchen.kinds.includes(note.kind);
 ---
 <Shell title={note.title} description={note.summary} wide pageClass="reader-page">
   <main id="main" class="reader-layout">
@@ -23,7 +25,7 @@ const displayDate = note.calendar?.period?.replaceAll('-','.') || dateText(note.
       <button class="file-toggle text-button" data-file-toggle aria-expanded="false"><Icon name="menu" size={16}/>浏览当前栏目</button>
       <nav class="breadcrumbs" aria-label="当前位置">{context.crumbs.map((crumb,index)=><>{index>0&&<span>/</span>}<a href={crumb.href}>{crumb.title}</a></>)}</nav>
       <article data-pagefind-body data-pagefind-filter={`kind:${note.kind}`}>
-        <header class="article-header"><div class="article-tags"><span class="content-kind">{kindLabels[note.kind] || note.kind}</span>{note.tags.map((tag) => <a href={`/notes/?q=${encodeURIComponent(tag)}`}>#{tag}</a>)}</div><h1 data-pagefind-meta="title">{note.title}</h1><div class="article-meta"><span>{displayDate}</span><span>{note.readingMinutes} 分钟阅读</span>{note.data.demo && <span class="demo-label">演示内容</span>}{note.data.status && <span class="tag">{statusLabels[note.data.status] || note.data.status}</span>}</div>{['book','movie'].includes(note.kind) && <p class="article-author">{note.data.author || note.data.director}</p>}</header>
+        <header class="article-header"><div class="article-tags"><span class="content-kind">{kindLabels[note.kind] || note.kind}</span>{note.tags.map((tag) => <a href={`/notes/?q=${encodeURIComponent(tag)}`}>#{tag}</a>)}</div><h1 data-pagefind-meta="title">{note.title}</h1><div class="article-meta"><span>{displayDate}</span>{isKitchen && note.data.time && <span>{note.data.time}</span>}<span>{note.readingMinutes} 分钟阅读</span>{note.data.demo && <span class="demo-label">演示内容</span>}{note.data.status && <span class="tag">{statusLabels[note.data.status] || note.data.status}</span>}</div>{['book','movie'].includes(note.kind) && <p class="article-author">{note.data.author || note.data.director}</p>}{isKitchen && <div class="article-meta">{typeof note.data.servings==='number' && <span>{note.data.servings} {note.kind==='drink'?'杯':'份'}</span>}{typeof note.data.duration==='number' && <span>{note.data.duration} 分钟</span>}{note.data.meal && <span>{note.data.meal}</span>}{note.data.favorite===true && <span class="tag">常做常喝</span>}{array(note.data.categories).map(category=><a class="tag" href={`${kitchen.href}?q=${encodeURIComponent(String(category))}`}>{category}</a>)}</div>}</header>
         <div class="prose" set:html={html}/>
       </article>
       <section class="connections" data-pagefind-ignore><div class="section-heading"><h2>沿着联系继续阅读</h2><span>{incoming.length} 条反向链接</span></div><div class="connection-columns"><div><h3>引用本文</h3>{incoming.length ? incoming.map((n) => <a href={n.href} data-note-preview={n.id}>{n.title}<span>{kindLabels[n.kind] || '笔记'}</span></a>) : <p class="muted">还没有公开笔记引用这里。</p>}</div><div><h3>本文提到</h3>{outgoing.length ? outgoing.map((n) => <a href={n.href} data-note-preview={n.id}>{n.title}<span>{kindLabels[n.kind] || '笔记'}</span></a>) : <p class="muted">暂时没有其他关联。</p>}</div></div></section>

@@ -7,6 +7,7 @@ tags:
 publish: true
 slug: coding/network/cache/browser-load-mode-http-cache
 legacy_path: coding/network/cache/browser-load-mode-http-cache
+created: 2025-03-19T21:22:51+08:00
 ---
 
 ## Chrome 中的三种加载模式

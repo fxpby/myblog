@@ -3,6 +3,7 @@ title: 206. 反转单链表 Reverse Linked List
 publish: true
 slug: coding/leetcode/linkedList/reverse-linked-list
 legacy_path: coding/leetcode/linkedList/reverse-linked-list
+created: 2021-12-23T23:58:09+08:00
 ---
 ## 题目描述
 

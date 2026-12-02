@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-never
 legacy_path: coding/typescript/basic/ts-never
+created: 2025-03-19T16:24:09+08:00
 ---
 表示不应该存在的状态
 

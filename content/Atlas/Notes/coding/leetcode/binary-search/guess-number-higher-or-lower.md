@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/leetcode/binary-search/guess-number-higher-or-lower
 legacy_path: coding/leetcode/binary-search/guess-number-higher-or-lower
+created: 2025-03-20T09:14:31+08:00
 ---
 ## 题目描述
 

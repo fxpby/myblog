@@ -5,6 +5,7 @@ publish: true
 slug: coding/framework/supabase/supabase-data-cr
 legacy_path: coding/framework/supabase/supabase-data-cr
 order: 3
+created: 2025-09-28T23:12:22+08:00
 ---
 项目地址 [https://github.com/fxpby/person-management](https://github.com/fxpby/person-management)
 

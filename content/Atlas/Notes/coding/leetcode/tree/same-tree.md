@@ -8,6 +8,7 @@ tags:
 publish: true
 slug: coding/leetcode/tree/same-tree
 legacy_path: coding/leetcode/tree/same-tree
+created: 2025-03-20T09:14:31+08:00
 ---
 ## 题目描述
 

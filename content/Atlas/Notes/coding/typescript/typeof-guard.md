@@ -3,6 +3,7 @@ title: typeof 类型守卫
 publish: true
 slug: coding/typescript/typeof-guard
 legacy_path: coding/typescript/typeof-guard
+created: 2022-02-21T23:56:56+08:00
 ---
 `typeof` 返回字符串
 

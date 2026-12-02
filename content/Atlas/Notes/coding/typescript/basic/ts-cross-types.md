@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-cross-types
 legacy_path: coding/typescript/basic/ts-cross-types
+created: 2025-03-19T16:24:09+08:00
 ---
 
 类似 extend

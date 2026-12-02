@@ -4,6 +4,7 @@ id: skeletal-system-basic
 publish: true
 slug: workout/nsca-cscs/skeletal-system-basic
 legacy_path: workout/nsca-cscs/skeletal-system-basic
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 骨的分类构成
 

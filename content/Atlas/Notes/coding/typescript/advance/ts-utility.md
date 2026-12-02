@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/advance/ts-utility
 legacy_path: coding/typescript/advance/ts-utility
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 内置工具类型
 

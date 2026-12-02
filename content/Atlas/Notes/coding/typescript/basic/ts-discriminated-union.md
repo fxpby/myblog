@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-discriminated-union
 legacy_path: coding/typescript/basic/ts-discriminated-union
+created: 2025-03-19T16:24:09+08:00
 ---
 
 如果一个类型是多个类型的联合类型，且多个类型含有一个公共属性，那么就可以利用这个公共属性，来创建不同的类型保护区块。

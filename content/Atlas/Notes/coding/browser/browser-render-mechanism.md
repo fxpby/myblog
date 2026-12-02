@@ -5,6 +5,7 @@ publish: true
 slug: coding/browser/browser-render-mechanism
 legacy_path: coding/browser/browser-render-mechanism
 order: 1
+created: 2025-03-19T19:33:44+08:00
 ---
 ## 1. 浏览器的渲染流程
 

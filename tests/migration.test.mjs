@@ -26,17 +26,17 @@ test('external source, legacy URLs, publication and clean exports work together'
     assert.match(html,/href="\/tools\/workout-cycle\/"/);
     const referenceHtml=await renderMarkdown(note.body,note,vault);
     assert.equal(referenceHtml.includes('Secret label'),false);
-    exportVault(vault,target);
+    await exportVault(vault,target);
     const source=fs.readFileSync(path.join(target,note.path),'utf8');
     for(const secret of ['Secret','Hidden alias','PRIVATE_CONTENT_731','private.svg','private-ref'])assert.equal(source.includes(secret),false);
     assert.equal(fs.existsSync(path.join(target,'Assets/used.svg')),true);
     assert.equal(fs.existsSync(path.join(target,'Assets/private.svg')),false);
     assert.equal(loadVault(target,policy).notes.length,2);
     fs.unlinkSync(path.join(root,note.path));
-    exportVault(loadVault(root,policy),target);
+    await exportVault(loadVault(root,policy),target);
     assert.equal(fs.existsSync(path.join(target,note.path)),false);
     assert.equal(fs.existsSync(path.join(target,'Assets/used.svg')),false);
-    assert.throws(()=>exportVault(vault,path.join(root,'export')),/分离/);
+    await assert.rejects(()=>exportVault(vault,path.join(root,'export')),/分离/);
   } finally {fs.rmSync(temp,{recursive:true,force:true});}
 });
 

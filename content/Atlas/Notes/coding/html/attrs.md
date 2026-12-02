@@ -3,6 +3,7 @@ title: HTML 属性和 DOM 属性关系
 publish: true
 slug: coding/html/attrs
 legacy_path: coding/html/attrs
+created: 2022-02-26T23:59:37+08:00
 ---
 ## 两种属性名的关系
 

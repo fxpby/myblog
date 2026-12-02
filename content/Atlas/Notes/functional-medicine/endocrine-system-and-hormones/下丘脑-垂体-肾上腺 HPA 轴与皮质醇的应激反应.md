@@ -5,6 +5,7 @@ publish: true
 slug: functional-medicine/endocrine-system-and-hormones/下丘脑-垂体-肾上腺 HPA 轴与皮质醇的应激反应
 legacy_path: functional-medicine/endocrine-system-and-hormones/下丘脑-垂体-肾上腺 HPA 轴与皮质醇的应激反应
 order: 2
+created: 2025-09-22T18:00:47+08:00
 ---
 ## 肾上腺内分泌
 

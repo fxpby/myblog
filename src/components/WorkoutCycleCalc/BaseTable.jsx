@@ -1,58 +1,65 @@
 import React from 'react';
 import {
   Table,
-  Thead,
-  Tbody,
-  Tr,
-  Th,
-  Td,
-  TableContainer,
+  TableBody,
   TableCaption,
-} from '@chakra-ui/react';
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from '@/components/ui/table';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function BaseTable(props) {
-  const {tableIndex, tableData, tableColumn, unit} = props;
+  const { tableIndex, tableData, tableColumn, unit } = props;
   const toPercent = (num) => {
     return `${Number(num * 100).toFixed(2)}%`;
   };
   return (
-    <TableContainer>
-      <Table variant="simple">
-        <TableCaption>{`中周期-${tableIndex + 1}`}</TableCaption>
-        <Thead>
-          <Tr>
-            {tableColumn.map((col) => (
-              <Th key={col.id}>{col.label}</Th>
-            ))}
-          </Tr>
-        </Thead>
-        <Tbody>
-          {tableData.map((row, idx) => (
-            <Tr key={idx}>
-              <Td>{row.week}</Td>
-              <Td>{row.group}</Td>
-              <Td>{row.count}</Td>
-              <Td>
-                {row.absoluteStrength[0].toFixed(2)}
-                {unit}/{toPercent(row.absoluteStrength[1])}
-              </Td>
-              <Td>{toPercent(row.relativeStrength)}</Td>
-              <Td>
-                {row.trainingLoad[0].toFixed(2)}
-                {unit}/{toPercent(row.trainingLoad[1])}
-              </Td>
-              <Td>
-                {row.capacity.toFixed(2)}
-                {unit}
-              </Td>
-              <Td>
-                {row.lightTraining.toFixed(2)}
-                {unit}
-              </Td>
-            </Tr>
-          ))}
-        </Tbody>
-      </Table>
-    </TableContainer>
+    <Card className="gap-2 py-4">
+      <CardHeader className="px-5">
+        <CardTitle className="text-base">{`中周期-${tableIndex + 1}`}</CardTitle>
+      </CardHeader>
+      <CardContent className="px-5">
+        <div className="rounded-lg border border-border overflow-hidden">
+          <Table>
+            <TableCaption className="mb-2">{`中周期-${tableIndex + 1}`}</TableCaption>
+            <TableHeader className="bg-muted/60">
+              <TableRow>
+                {tableColumn.map((col) => (
+                  <TableHead key={col.id}>{col.label}</TableHead>
+                ))}
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {tableData.map((row, idx) => (
+                <TableRow key={idx} className="font-mono text-xs tabular-nums">
+                  <TableCell className="font-sans font-medium">{row.week}</TableCell>
+                  <TableCell>{row.group}</TableCell>
+                  <TableCell>{row.count}</TableCell>
+                  <TableCell>
+                    {row.absoluteStrength[0].toFixed(2)}
+                    {unit}/{toPercent(row.absoluteStrength[1])}
+                  </TableCell>
+                  <TableCell>{toPercent(row.relativeStrength)}</TableCell>
+                  <TableCell>
+                    {row.trainingLoad[0].toFixed(2)}
+                    {unit}/{toPercent(row.trainingLoad[1])}
+                  </TableCell>
+                  <TableCell>
+                    {row.capacity.toFixed(2)}
+                    {unit}
+                  </TableCell>
+                  <TableCell>
+                    {row.lightTraining.toFixed(2)}
+                    {unit}
+                  </TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </div>
+      </CardContent>
+    </Card>
   );
 }

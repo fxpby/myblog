@@ -3,6 +3,7 @@ title: 策略模式 Strategy Pattern
 publish: true
 slug: coding/design-pattern/strategy-pattern-basics
 legacy_path: coding/design-pattern/strategy-pattern-basics
+created: 2022-01-30T00:08:16+08:00
 ---
 ## 介绍
 

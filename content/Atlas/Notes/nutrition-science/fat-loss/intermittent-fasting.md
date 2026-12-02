@@ -3,6 +3,7 @@ title: 断食饮食法
 publish: true
 slug: nutrition-science/fat-loss/intermittent-fasting
 legacy_path: nutrition-science/fat-loss/intermittent-fasting
+created: 2025-06-30T10:27:11+08:00
 ---
 ## 基础操作三要素
 

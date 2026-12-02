@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/advance/ts-three-diagonal
 legacy_path: coding/typescript/advance/ts-three-diagonal
+created: 2025-03-19T16:24:09+08:00
 ---
 包含单个 XML 标签的单行注释，注释的内容作为编译器指令使用
 

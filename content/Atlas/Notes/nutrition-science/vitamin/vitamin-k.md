@@ -5,6 +5,7 @@ publish: true
 slug: nutrition-science/vitamin/vitamin-k
 legacy_path: nutrition-science/vitamin/vitamin-k
 order: 14
+created: 2025-05-03T22:42:23+08:00
 ---
 ## 什么是维生素 K
 

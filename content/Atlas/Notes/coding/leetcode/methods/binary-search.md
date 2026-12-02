@@ -3,6 +3,7 @@ title: binary search
 publish: true
 slug: coding/leetcode/methods/binary-search
 legacy_path: coding/leetcode/methods/binary-search
+created: 2021-09-21T00:02:50+08:00
 ---
 ## 背景描述
 

@@ -4,6 +4,7 @@ id: the-endocrine-response-to-resistance-training
 publish: true
 slug: workout/nsca-cscs/the-endocrine-response-to-resistance-training
 legacy_path: workout/nsca-cscs/the-endocrine-response-to-resistance-training
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 荷尔蒙的合成、存储与分泌
 

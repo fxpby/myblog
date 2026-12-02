@@ -8,6 +8,7 @@ tags:
 publish: true
 slug: coding/leetcode/tree/binary-tree-right-side-view
 legacy_path: coding/leetcode/tree/binary-tree-right-side-view
+created: 2025-03-20T09:14:31+08:00
 ---
 ## 题目描述
 

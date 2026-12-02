@@ -5,6 +5,7 @@ publish: true
 slug: nutrition-science/vitamin/vitamin-b2
 legacy_path: nutrition-science/vitamin/vitamin-b2
 order: 4
+created: 2025-04-27T21:47:28+08:00
 ---
 ## 什么是维生素 B2
 

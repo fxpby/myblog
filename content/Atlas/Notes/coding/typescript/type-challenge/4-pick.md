@@ -7,6 +7,7 @@ tags:
 publish: true
 slug: coding/typescript/type-challenge/4-pick
 legacy_path: coding/typescript/type-challenge/4-pick
+created: 2025-03-19T16:24:09+08:00
 ---
 
 ## 题目描述

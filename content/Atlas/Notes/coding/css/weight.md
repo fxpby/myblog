@@ -3,6 +3,7 @@ title: 权重
 publish: true
 slug: coding/css/weight
 legacy_path: coding/css/weight
+created: 2019-11-29T00:44:48+08:00
 ---
 ## 一、!important(不推荐使用)
 

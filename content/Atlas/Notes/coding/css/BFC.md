@@ -3,6 +3,7 @@ title: 块级格式化上下文 block formatting context
 publish: true
 slug: coding/css/BFC
 legacy_path: coding/css/BFC
+created: 2019-07-29T21:15:10+08:00
 ---
 一个只有`块级盒子`参与的独立块级渲染区域，规定了内部的`块级盒子`如何布局，且与区域外部无关
 

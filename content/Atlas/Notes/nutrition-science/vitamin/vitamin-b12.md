@@ -5,6 +5,7 @@ publish: true
 slug: nutrition-science/vitamin/vitamin-b12
 legacy_path: nutrition-science/vitamin/vitamin-b12
 order: 10
+created: 2025-04-29T17:21:56+08:00
 ---
 ## 什么是维生素 B12
 

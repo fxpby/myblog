@@ -5,6 +5,7 @@ publish: true
 slug: coding/framework/supabase/supabase-data-cd
 legacy_path: coding/framework/supabase/supabase-data-cd
 order: 5
+created: 2025-10-03T14:17:23+08:00
 ---
 ## 新增数据
 

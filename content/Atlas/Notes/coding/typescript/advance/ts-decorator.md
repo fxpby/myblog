@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/advance/ts-decorator
 legacy_path: coding/typescript/advance/ts-decorator
+created: 2025-03-19T16:24:09+08:00
 ---
 需提前在 `tsconfig.json` 中 把 `target` 下方的 `experimentalDecorators` 和 `emitDecoratorMetadata` 置为 `true`
 

@@ -5,6 +5,7 @@ publish: true
 slug: coding/front-end-engineering/build-frontend-project-standardization
 legacy_path: coding/front-end-engineering/build-frontend-project-standardization
 order: 3
+created: 2025-03-19T19:26:33+08:00
 ---
 ## 前言
 

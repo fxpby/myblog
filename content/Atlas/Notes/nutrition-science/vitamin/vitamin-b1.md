@@ -5,6 +5,7 @@ publish: true
 slug: nutrition-science/vitamin/vitamin-b1
 legacy_path: nutrition-science/vitamin/vitamin-b1
 order: 3
+created: 2025-04-26T22:15:59+08:00
 ---
 ## 什么是维生素 B1
 

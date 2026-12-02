@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/advance/ts-enum
 legacy_path: coding/typescript/advance/ts-enum
+created: 2025-03-19T16:24:09+08:00
 ---
 
 ## 数字枚举

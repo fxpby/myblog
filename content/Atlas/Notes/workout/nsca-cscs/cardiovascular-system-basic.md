@@ -4,6 +4,7 @@ id: cardiovascular-system-basic
 publish: true
 slug: workout/nsca-cscs/cardiovascular-system-basic
 legacy_path: workout/nsca-cscs/cardiovascular-system-basic
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 心血管/循环系统
 

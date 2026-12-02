@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/advance/ts-tuple
 legacy_path: coding/typescript/advance/ts-tuple
+created: 2025-03-19T16:24:09+08:00
 ---
 
 ## 定义

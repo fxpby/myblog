@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/javascript/js-closures
 legacy_path: coding/javascript/js-closures
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 作用域
 

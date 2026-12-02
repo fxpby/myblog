@@ -3,6 +3,7 @@ title: 代理模式 Proxy Pattern
 publish: true
 slug: coding/design-pattern/proxy-pattern-basics
 legacy_path: coding/design-pattern/proxy-pattern-basics
+created: 2022-01-18T23:46:00+08:00
 ---
 ## 介绍
 

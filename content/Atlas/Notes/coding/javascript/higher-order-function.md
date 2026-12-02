@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/javascript/higher-order-function
 legacy_path: coding/javascript/higher-order-function
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 什么是高阶函数
 

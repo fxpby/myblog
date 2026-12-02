@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/leetcode/dynamic-programming/longest-increasing-subsequence
 legacy_path: coding/leetcode/dynamic-programming/longest-increasing-subsequence
+created: 2025-03-20T09:14:31+08:00
 ---
 给你一个整数数组 nums ，找到其中最长严格递增子序列的长度。
 

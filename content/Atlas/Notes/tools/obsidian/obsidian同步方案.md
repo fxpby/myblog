@@ -3,6 +3,7 @@ title: obsidian 同步方案
 publish: true
 slug: tools/obsidian/obsidian同步方案
 legacy_path: tools/obsidian/obsidian同步方案
+created: 2025-09-22T19:21:37+08:00
 ---
 ## 1. 背景
 

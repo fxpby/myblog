@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/advance/ts-class
 legacy_path: coding/typescript/advance/ts-class
+created: 2025-03-19T16:24:09+08:00
 ---
 
 ## 定义类

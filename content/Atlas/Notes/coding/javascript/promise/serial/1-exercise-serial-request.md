@@ -7,6 +7,7 @@ tags:
 publish: true
 slug: coding/javascript/promise/serial/1-exercise-serial-request
 legacy_path: coding/javascript/promise/serial/1-exercise-serial-request
+created: 2025-03-19T16:24:09+08:00
 ---
 
 ## 题目描述

@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/front-end-engineering/cicd/jenkins-intro
 legacy_path: coding/front-end-engineering/cicd/jenkins-intro
+created: 2025-03-19T19:26:33+08:00
 ---
 ## Jenkins 介绍
 

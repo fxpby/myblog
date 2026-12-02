@@ -3,6 +3,7 @@ title: 删除排序数组中的重复项
 publish: true
 slug: coding/leetcode/array/remove-duplicates-from-sorted-array
 legacy_path: coding/leetcode/array/remove-duplicates-from-sorted-array
+created: 2021-09-21T00:02:50+08:00
 ---
 <!--
  * @Author: your name

@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-type-annotation
 legacy_path: coding/typescript/basic/ts-type-annotation
+created: 2025-03-19T16:24:09+08:00
 ---
 
 冒号 + 类型，如下面的`: string` 就是类型注释

@@ -3,6 +3,7 @@ title: Babel
 publish: true
 slug: coding/front-end-engineering/babel
 legacy_path: coding/front-end-engineering/babel
+created: 2025-03-19T19:26:33+08:00
 ---
 ## 1. 什么是 Babel
 

@@ -3,6 +3,7 @@ title: 垂直居中
 publish: true
 slug: coding/css/VCenter
 legacy_path: coding/css/VCenter
+created: 2019-07-29T21:15:10+08:00
 ---
 ## 单行内联元素垂直居中
 

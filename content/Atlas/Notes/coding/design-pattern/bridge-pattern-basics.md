@@ -3,6 +3,7 @@ title: 桥接模式 Bridge Pattern
 publish: true
 slug: coding/design-pattern/bridge-pattern-basics
 legacy_path: coding/design-pattern/bridge-pattern-basics
+created: 2022-01-25T23:57:00+08:00
 ---
 ## 介绍
 

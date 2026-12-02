@@ -5,6 +5,7 @@ publish: true
 slug: coding/front-end-engineering/travis-ci-for-vuepress
 legacy_path: coding/front-end-engineering/travis-ci-for-vuepress
 order: 1
+created: 2021-09-21T01:47:40+08:00
 ---
 ## 背景
 

@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/data-structures/tree/binary-search-tree
 legacy_path: coding/data-structures/tree/binary-search-tree
+created: 2025-03-20T09:14:31+08:00
 ---
 ## 1. 性质
 

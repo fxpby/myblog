@@ -3,6 +3,7 @@ title: 栈
 publish: true
 slug: coding/data-structures/stack/stack-intro
 legacy_path: coding/data-structures/stack/stack-intro
+created: 2021-12-18T19:41:08+08:00
 ---
 ## 特点
 

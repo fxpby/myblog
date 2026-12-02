@@ -47,7 +47,7 @@ test('reading contexts hide organizational ancestors and keep meals separate fro
   assert.deepEqual(context.crumbs.map((crumb)=>crumb.title),['知识库','编程','浏览器']);
   assert.equal(context.notes.every((item)=>item.path.startsWith('Knowledge/编程/')),true);
   const meal=readingContext(vault.notes.find((note)=>note.kind==='meal'),vault);
-  assert.equal(meal.topic,null);assert.equal(meal.notes.length,3);assert.equal(meal.crumbs[0].title,'两人食堂');
+  assert.equal(meal.topic,null);assert.equal(meal.notes.length,3);assert.equal(meal.crumbs[0].title,'简单食堂');
 });
 test('public URLs and preview identities do not mirror physical Vault folders',()=>{
   for(const note of vault.notes){

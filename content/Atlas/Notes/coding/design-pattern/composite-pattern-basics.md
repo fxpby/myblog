@@ -3,6 +3,7 @@ title: 组合模式 Composite Pattern
 publish: true
 slug: coding/design-pattern/composite-pattern-basics
 legacy_path: coding/design-pattern/composite-pattern-basics
+created: 2022-01-26T23:47:32+08:00
 ---
 ## 介绍
 

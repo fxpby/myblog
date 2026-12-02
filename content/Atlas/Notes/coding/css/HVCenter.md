@@ -3,6 +3,7 @@ title: 水平垂直居中
 publish: true
 slug: coding/css/HVCenter
 legacy_path: coding/css/HVCenter
+created: 2019-11-29T00:44:48+08:00
 ---
 ## 固定宽高元素水平垂直居中
 

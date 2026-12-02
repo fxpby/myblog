@@ -3,6 +3,7 @@ title: 甲状腺激素（thyroid hormones）
 publish: true
 slug: nutrition-science/medical-basic/thyroid/thyroid
 legacy_path: nutrition-science/medical-basic/thyroid/thyroid
+created: 2025-03-19T15:27:55+08:00
 ---
 由甲状腺滤泡上皮细胞合成的酪氨酸碘化物
 

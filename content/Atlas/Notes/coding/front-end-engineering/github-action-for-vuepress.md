@@ -5,6 +5,7 @@ publish: true
 slug: coding/front-end-engineering/github-action-for-vuepress
 legacy_path: coding/front-end-engineering/github-action-for-vuepress
 order: 2
+created: 2021-10-22T00:13:16+08:00
 ---
 ## 背景
 

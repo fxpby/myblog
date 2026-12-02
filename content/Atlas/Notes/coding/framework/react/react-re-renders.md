@@ -7,6 +7,7 @@ tags:
 publish: true
 slug: coding/framework/react/react-re-renders
 legacy_path: coding/framework/react/react-re-renders
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 🍰1. React 的 `re-render` 是什么
 

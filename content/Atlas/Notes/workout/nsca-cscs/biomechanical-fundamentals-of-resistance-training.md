@@ -4,6 +4,7 @@ id: biomechanical-fundamentals-of-resistance-training
 publish: true
 slug: workout/nsca-cscs/biomechanical-fundamentals-of-resistance-training
 legacy_path: workout/nsca-cscs/biomechanical-fundamentals-of-resistance-training
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 生物力学的基本概念
 

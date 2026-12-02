@@ -3,6 +3,7 @@ title: URI、URL、URN、Data URI 和 Object URL/Blob URL
 publish: true
 slug: coding/network/http/URI-URL-URN
 legacy_path: coding/network/http/URI-URL-URN
+created: 2025-03-19T21:22:51+08:00
 ---
 ## URI
 

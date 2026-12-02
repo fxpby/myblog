@@ -5,6 +5,7 @@ publish: true
 slug: coding/framework/supabase/supabase-table-design
 legacy_path: coding/framework/supabase/supabase-table-design
 order: 2
+created: 2025-09-28T22:36:27+08:00
 ---
 前面我们自部署了相关服务，进入了管理面板，我们用 supabase 的很重要一点就是用它来 CURD~
 

@@ -3,6 +3,7 @@ title: 适配器模式 Adapter Pattern
 publish: true
 slug: coding/design-pattern/adapter-pattern-basics
 legacy_path: coding/design-pattern/adapter-pattern-basics
+created: 2022-01-17T22:09:07+08:00
 ---
 ## 介绍
 

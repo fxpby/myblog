@@ -3,6 +3,7 @@ title: favicon 相关粗略总结
 publish: true
 slug: coding/html/favicon
 legacy_path: coding/html/favicon
+created: 2021-09-21T00:02:50+08:00
 ---
 ## favicon 是什么？
 

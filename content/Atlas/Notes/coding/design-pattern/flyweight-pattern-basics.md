@@ -3,6 +3,7 @@ title: 享元模式
 publish: true
 slug: coding/design-pattern/flyweight-pattern-basics
 legacy_path: coding/design-pattern/flyweight-pattern-basics
+created: 2022-01-28T00:59:42+08:00
 ---
 ## 介绍
 

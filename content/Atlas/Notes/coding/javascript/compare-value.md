@@ -3,6 +3,7 @@ title: typeof/instanceof/{}.toString 检查类型
 publish: true
 slug: coding/javascript/compare-value
 legacy_path: coding/javascript/compare-value
+created: 2021-10-19T23:49:08+08:00
 ---
 ## typeof
 

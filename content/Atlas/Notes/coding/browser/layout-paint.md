@@ -3,6 +3,7 @@ title: 浏览器的重排和重绘
 publish: true
 slug: coding/browser/layout-paint
 legacy_path: coding/browser/layout-paint
+created: 2025-03-19T19:33:44+08:00
 ---
 浏览器渲染过程在解析 `HTML` 后，会依次进入 `Layout` 和 `Paint` 阶段。**样式或节点的更改，以及对布局信息的访问**，都有可能导致重排和重绘。
 重排和重绘的过程在主线程中进行，不合理的重排重绘会导致**渲染卡顿，用户交互滞后**等性能问题

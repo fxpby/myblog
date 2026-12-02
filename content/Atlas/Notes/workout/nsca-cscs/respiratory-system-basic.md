@@ -4,6 +4,7 @@ id: respiratory-system-basic
 publish: true
 slug: workout/nsca-cscs/respiratory-system-basic
 legacy_path: workout/nsca-cscs/respiratory-system-basic
+created: 2025-03-19T14:54:34+08:00
 ---
 呼吸系统的主要功能：对氧气和二氧化碳进行基础交换
 

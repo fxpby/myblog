@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-symbol
 legacy_path: coding/typescript/basic/ts-symbol
+created: 2025-03-19T16:24:09+08:00
 ---
 ```ts
 let name1:symbol = Symbol('olu')

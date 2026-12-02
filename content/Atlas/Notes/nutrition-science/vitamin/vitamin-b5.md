@@ -5,6 +5,7 @@ publish: true
 slug: nutrition-science/vitamin/vitamin-b5
 legacy_path: nutrition-science/vitamin/vitamin-b5
 order: 6
+created: 2025-04-28T21:59:46+08:00
 ---
 ## 什么是维生素 B5
 

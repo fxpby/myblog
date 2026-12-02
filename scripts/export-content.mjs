@@ -6,7 +6,8 @@ import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkGfm from 'remark-gfm';
 import { visit } from 'unist-util-visit';
-import { getVault } from '../src/lib/vault.mjs';
+import { prepareAssets } from '../src/lib/vault.mjs';
+import { writeMediaAssets } from '../src/lib/images.mjs';
 
 const websiteRoutes = new Set(['/', '/notes/', '/knowledge/', '/journal/', '/essays/', '/status/', '/library/books/', '/library/movies/', '/collections/', '/tools/workout-cycle/', '/tools/food-calories/']);
 const external = value => /^(https?:|mailto:|#)/i.test(value);
@@ -57,7 +58,17 @@ export function publicMarkdown(body, note, vault) {
   return result;
 }
 
-export function exportVault(vault, destination) {
+export function publicProperties(note, vault) {
+  const clean = (value) => {
+    if (typeof value === 'string') return publicMarkdown(value, note, vault);
+    if (Array.isArray(value)) return value.map(clean);
+    if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, clean(item)]));
+    return value;
+  };
+  return { ...clean(note.data), publish: true };
+}
+
+export async function exportVault(vault, destination) {
   const target=path.resolve(destination);
   const source=fs.realpathSync(vault.root);
   if(fs.existsSync(target) && fs.lstatSync(target).isSymbolicLink())throw new Error('导出目录不能是符号链接');
@@ -67,16 +78,10 @@ export function exportVault(vault, destination) {
   if(canonical===source || canonical.startsWith(source+path.sep) || source.startsWith(canonical+path.sep))throw new Error('导出目录必须与完整 Vault 分离');
   const stage=fs.mkdtempSync(path.join(path.dirname(target),'.content-export-'));
   const write=(rel,text)=>{const to=path.join(stage,rel);fs.mkdirSync(path.dirname(to),{recursive:true});fs.writeFileSync(to,text);};
-  const clean=(value,note)=>{
-    if(typeof value==='string')return publicMarkdown(value,note,vault);
-    if(Array.isArray(value))return value.map(item=>clean(item,note));
-    if(value && typeof value==='object')return Object.fromEntries(Object.entries(value).map(([key,item])=>[key,clean(item,note)]));
-    return value;
-  };
   try {
-    for(const note of vault.notes)write(note.path,'---\n'+stringify({...clean(note.data,note),publish:true})+'---\n'+publicMarkdown(note.body,note,vault));
+    for(const note of vault.notes)write(note.path,'---\n'+stringify(publicProperties(note,vault))+'---\n'+publicMarkdown(note.body,note,vault));
     for(const base of vault.bases)write(base.path,fs.readFileSync(path.join(vault.root,base.path),'utf8'));
-    for(const asset of vault.assets){const to=path.join(stage,asset.path);fs.mkdirSync(path.dirname(to),{recursive:true});fs.copyFileSync(asset.source,to);}
+    await writeMediaAssets(vault.assets,stage,{snapshot:true});
     write('README.md','---\npublish: false\n---\n# 公开内容快照\n\n本目录由 npm run export:content 生成，请在独立 Vault 中编辑笔记，再重新导出。\n');
     // A complete replacement also removes withdrawn notes and their old attachments.
     fs.rmSync(target,{recursive:true,force:true});fs.renameSync(stage,target);
@@ -85,7 +90,7 @@ export function exportVault(vault, destination) {
 }
 
 if(process.argv[1] && import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){
-  const vault=getVault();
-  const result=exportVault(vault,path.resolve('content'));
+  const vault=await prepareAssets();
+  const result=await exportVault(vault,path.resolve('content'));
   console.log('公开快照已更新：',result);
 }

@@ -3,6 +3,7 @@ title: 家庭备药
 publish: true
 slug: nutrition-science/medical-basic/home-medication
 legacy_path: nutrition-science/medical-basic/home-medication
+created: 2025-05-31T20:46:11+08:00
 ---
 ## 一、外伤处理
 

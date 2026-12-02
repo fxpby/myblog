@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/javascript/promise/traffic-light/1-exercise-traffic-light
 legacy_path: coding/javascript/promise/traffic-light/1-exercise-traffic-light
+created: 2025-03-19T16:24:09+08:00
 ---
 
 ## 题目描述

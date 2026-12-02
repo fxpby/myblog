@@ -3,6 +3,7 @@ title: 命令模式 Command Pattern
 publish: true
 slug: coding/design-pattern/command-pattern-basics
 legacy_path: coding/design-pattern/command-pattern-basics
+created: 2022-02-03T23:52:12+08:00
 ---
 ## 介绍
 

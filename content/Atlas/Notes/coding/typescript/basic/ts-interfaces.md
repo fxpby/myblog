@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-interfaces
 legacy_path: coding/typescript/basic/ts-interfaces
+created: 2025-03-19T16:24:09+08:00
 ---
 
 使用接口定义对象的类型

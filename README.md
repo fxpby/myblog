@@ -1,83 +1,159 @@
-# 邂逅大大小小陆 · 数字花园
+# 邂逅大大小小陆
 
-Astro 5 自定义页面、Obsidian Markdown / Bases、Pagefind、Shiki、Mermaid 和 KaTeX。以 obsidian-garden v0.2 为基础迁移，已移除 Starlight。React 仅用于保留的两个计算器。
+> 写下所知，也留下生活。
 
-## 本地启动
+我的个人博客与数字花园。整理编程、AI、训练和营养知识，也记录阅读、随笔，以及一个人认真吃饭的日常。
 
-需要 Node.js 22.19+（建议 Node.js 24 LTS）。
+在 Obsidian 中写作，用 Markdown 保存内容，再通过 Astro 生成网站。让笔记之间的联系、长期积累的知识和生活里的小事，都有可以回看的位置。
+
+[博客地址](https://serendipityhaven.com) · [快速开始](#快速开始) · [写作与提交](#写作与提交) · [项目文档](#项目文档)
+
+## 内容与栏目
+
+| 栏目     | 收集的内容                                                     |
+| -------- | -------------------------------------------------------------- |
+| 知识库   | 编程、AI、锻炼、营养科学、基础乐理与工具笔记，按主题和专栏组织 |
+| 书影音   | 书籍与影视档案，记录阅读、观看状态及相关笔记                   |
+| 简单食堂 | 自己做过、吃过的餐食，也记录喜欢的饮品，用照片和时间线串起日常 |
+| 记录     | 随笔、动态、公开日记，以及月度和年度回顾                       |
+| 小工具   | 食材营养计算器、训练周期动作计算器                             |
+
+## 项目特色
+
+- **笔记彼此连接**：支持 Obsidian 双链、反向链接、悬浮预览和一跳局部关系图，沿着关联继续阅读。
+- **集合由内容驱动**：读取 Obsidian Bases 定义，以表格、照片卡片、筛选和排序呈现食堂、书目等内容。
+- **为阅读保留空间**：文章目录、代码高亮、数学公式、Mermaid 图表，以及 Pagefind 全文搜索。
+- **多种阅读外观**：提供多套配色，支持浅色、深色和跟随系统模式。
+- **原图留在笔记库**：网站自动生成多尺寸 WebP，按场景加载；可接入阿里云 OSS，复用已上传图片的地址。
+- **写作与网站分开管理**：独立 Vault 是写作源，仓库保存筛选后的公开快照，远程构建无需访问完整笔记库。
+
+## 从笔记到网站
+
+```text
+Obsidian Vault         content/                 Astro 网站
+Markdown · Bases   →   公开笔记与图片映射    →   静态页面 · 搜索 · 集合
+     写作源                提交到 Git                构建与部署
+```
+
+本地开发直接读取 Vault，并监听内容变化。提交前，将获准公开的笔记、集合定义和引用附件同步到 `content/`，再以这份快照验证构建。
+
+笔记通过属性决定是否公开；`private: true`、`draft: true`、`publish: false` 及目录排除规则都会阻止发布。完整 Vault 中的私人内容、模板和迁移备份保留在本地。具体规则见 [写作指南](vault-kit/写作指南.md) 与 [提交前检查](docs/提交前检查.md)。
+
+## 快速开始
+
+需要 **Node.js 22.19+** 和 npm。
+
+### 预览仓库中的公开内容
 
 ```bash
-npm install
-cp .env.example .env
-# 编辑 .env 中的 VAULT_DIR，指向独立 Vault 的绝对路径。
+git clone https://github.com/fxpby/myblog.git
+cd myblog
+npm ci
 npm run dev
 ```
 
-当前机器的 `.env` 已配置 `/Users/fxpby/obsidian/blog-vault`。用 Obsidian 打开这个目录，在那里编辑所有笔记；网站代码仍在 myblog。项目内的 content/ 是生成的公开快照，不是第二个写作源。
+未配置 `.env` 时，默认读取仓库内的 `content/`。浏览器打开终端提示的本地地址即可。
 
-- `/knowledge/`：知识主题和专栏目录
-- `/library/books/`、`/library/movies/`：书影音集合
-- `/collections/kitchen/`：两人食堂
-- `/journal/`：公开时间记录
-- `/tools/workout-cycle/`、`/tools/food-calories/`：旧站计算器
+### 连接自己的 Obsidian Vault
 
-没有迁入旧 Vault 的私人笔记，也没有把演示书目和餐食当作真实数据。集合暂为空时，可在新 Vault 中自行添加记录。
-
-## 写作和发布
-
-1. 在独立 Vault 中创建或编辑 Markdown。
-2. 新笔记默认私密；确认发布时设置 `publish: true`。
-3. 通过 `npm run inspect` 检查公开清单。
-4. 开发服务器监听外部 Vault 文件变动并刷新页面。
-
-`private: true`、`draft: true`、`publish: false` 都会阻止发布；excludeDirs 优先级最高。隐藏目录、符号链接以及 `_Migration/`、模板、绘图目录不进入站点。不要把布尔值写成字符串。
-
-旧博客的 288 篇笔记保留公开状态，沿用旧相对路径作为稳定 slug；旧网址生成静态跳转页。移植详情与尚未覆盖的兼容项见 [迁移说明](docs/迁移说明.md)。
-
-## 公开内容快照
+复制配置示例：
 
 ```bash
-npm run export:content
-npm test
-npm run build
-npm run check:output
+cp .env.example .env
 ```
 
-`export:content` 从本机 Vault 导出获准的 Markdown、Bases 和实际使用的附件，完整替换 content/，撤回的文件会从快照移除。未公开链接的目标和显示文字会被替换。公开正文中自行写入的自然语言、代码及原始 HTML 不会自动脱敏，导出后仍应查看 Git diff。
+在 `.env` 中设置独立 Vault 的绝对路径，并按需修改站点地址：
 
-之后提交网站代码与 content/，远程构建无需访问完整 Vault。`.env`、`publish.local.json` 和生成的 public/_vault/ 已忽略；完整 Vault 不属于 myblog 仓库。
+```dotenv
+VAULT_DIR=/absolute/path/to/your-vault
+PUBLISH_POLICY=publish.config.json
+SITE_URL=https://your-domain.example
+```
 
-没有 `.env` 的机器直接读取 content/。可在本机验证这种构建：
+在 Obsidian 中打开该目录，添加一篇笔记：
+
+```markdown
+---
+title: 第一篇公开笔记
+publish: true
+slug: my-first-note
+---
+
+从一个值得记下的问题开始。
+```
+
+重新运行 `npm run dev`，即可在网站中查看。`slug` 用于固定文章网址；笔记改名后保留它，链接就能继续使用。栏目与源目录的对应关系在 `navigation.config.mjs` 中配置。
+
+## 写作与提交
+
+日常编辑发生在 Obsidian Vault 中，`content/` 由同步流程生成。提交 GitHub 前，在项目根目录运行：
 
 ```bash
-env VAULT_DIR=content npm run build
+npm run precommit
 ```
 
-现有 GitHub 自动部署流程已移除，保留手动验证工作流。本次不上传、不提交、不部署；之后再配置目标服务器。
+这一条命令会同步公开内容、核对属性和正文、运行测试，再仅使用 `content/` 构建并检查网站。完成后检查 Git 差异，自行暂存、提交和推送。
 
-## 目录与配置
+不上传新图片时，可使用：
 
-| 位置 | 用途 |
-| --- | --- |
-| 独立 blog-vault | 唯一写作源，包含知识、随笔、Calendar、集合和附件 |
-| content/ | 生成的公开快照，供远程构建使用 |
-| navigation.config.mjs | 网站栏目和 Vault 来源目录映射 |
-| legacy-folders.config.json | 旧分类名称与排序信息 |
-| publish.config.json | 发布规则，初始仅放行两个指定 Base；笔记按 publish 属性控制 |
-| site.config.mjs | 站点名称、域名与集合地址 |
-| tests/fixtures/ | 原型样本，仅供自动测试 |
-| docs/迁移清单.json | 288 篇笔记的来源、目标及原文件哈希 |
+```bash
+npm run precommit -- --no-upload
+```
 
-新 Vault 的结构沿用 Atlas / Calendar / Efforts / x，新增 Writing/Essays 和 Writing/Status。新笔记模板默认 `publish: false`。
+图片处理、提交范围和失败处理方式见 [提交前检查](docs/提交前检查.md)。脚本也可直接执行：`./scripts/precommit.mjs`。
 
-动态、随笔、日记、月报和年报的模板已整理为 Obsidian 核心 Templates / Daily Notes 格式。Vault 首页提供写作入口，详细操作见 [写作指南](vault-kit/写作指南.md)。模板源版本位于 vault-kit/templates，实际使用的版本位于独立 Vault 的 x/Templates。
+### 常用命令
 
-动态使用 date（日期）和 time（文本时间）两个属性；网站按上海时区组合排序与展示，原有 date 完整时间格式仍然兼容。书目、餐食等其他旧模板仍保留原有约定，若含 Templater 表达式需另行启用对应插件。
+| 命令                     | 用途                                     |
+| ------------------------ | ---------------------------------------- |
+| `npm run dev`            | 本地开发，读取当前配置的内容源           |
+| `npm run precommit`      | 提交前同步与完整检查，需要连接独立 Vault |
+| `npm run export:content` | 从 Vault 更新公开快照                    |
+| `npm run check:content`  | 检查公开快照是否与 Vault 一致            |
+| `npm run images:sync`    | 优化图片并同步缺少的 OSS 对象            |
+| `npm test`               | 运行自动化测试                           |
+| `npm run build`          | 构建静态网站和全文搜索索引               |
+| `npm run check:output`   | 检查构建后的页面、搜索数据和内部链接     |
+| `npm run preview`        | 本地预览构建结果                         |
 
-## 兼容范围
+构建结果位于 `dist/`，可交给静态站点托管服务。仓库目前提供手动触发的 GitHub Actions 验证流程，推送不会自动部署。
 
-支持双链、属性链接、反链、一跳局部图谱、目录、大纲、悬浮预览，以及常用 Bases 表格、卡片、筛选与排序。复杂公式、this、第三方插件视图、Canvas 和全局图谱尚未实现。
+## 技术栈
 
-原始 HTML 按文本转义；不要在 Vault 中导入 JSX。两个原有计算器由网站组件独立承载，笔记保留入口。
+| 部分       | 使用的技术                                            |
+| ---------- | ----------------------------------------------------- |
+| 页面与交互 | Astro 5、React 19、TypeScript                         |
+| 样式与组件 | Tailwind CSS 4、shadcn/ui、Radix UI                   |
+| 内容       | Markdown、YAML Frontmatter、Obsidian Bases            |
+| 排版与搜索 | Shiki、KaTeX、Mermaid、Pagefind                       |
+| 图片       | Sharp、响应式 WebP、阿里云 OSS（可选）                |
+| 验证       | Node.js Test Runner、公开快照一致性检查、静态输出检查 |
 
-原型的详细说明归档于 [garden-v0.2](docs/garden-v0.2-README.md)。图谱代码许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+## 项目结构
+
+```text
+myblog/
+├── src/                    # 页面、组件、样式与内容解析
+├── content/                # 提交到仓库的公开内容快照
+├── public/                 # 站点静态资源
+├── vault-kit/              # Obsidian 模板、Bases 与写作指南
+├── scripts/                # 同步、图片处理、构建检查与迁移工具
+├── tests/                  # 自动化测试与独立样本
+├── docs/                   # 使用说明与迁移记录
+├── site.config.mjs         # 站点信息与内容源
+├── navigation.config.mjs   # 栏目与 Vault 目录映射
+├── publish.config.json     # 发布规则
+├── kitchen.config.mjs      # 简单食堂配置
+└── image.config.mjs        # 图片质量与尺寸
+```
+
+## 项目文档
+
+- [写作指南](vault-kit/写作指南.md)：目录、笔记类型与模板使用。
+- [简单食堂](vault-kit/食堂指南.md)：餐食和饮品的属性、照片与集合视图。
+- [提交前检查](docs/提交前检查.md)：同步脚本、构建验证和 Git 提交范围。
+- [图片优化与 OSS](docs/图片优化与OSS.md)：压缩参数、对象映射与图片撤回。
+- [创建日期回填](docs/创建日期回填说明.md)：从旧博客 Git 历史恢复笔记时间的规则与记录。
+- [旧博客迁移](docs/迁移说明.md)：历史内容、旧网址与兼容处理。
+
+当前支持常用的 Markdown、双链和 Bases 视图；复杂 Bases 公式、插件专属视图、Canvas 与全局图谱尚未实现。原始 HTML 按文本转义，交互组件由网站独立承载。

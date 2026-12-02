@@ -3,6 +3,7 @@ title: 搜索插入位置
 publish: true
 slug: coding/leetcode/array/search-insert-position
 legacy_path: coding/leetcode/array/search-insert-position
+created: 2021-09-21T00:02:50+08:00
 ---
 <!--
  * @Author: your name

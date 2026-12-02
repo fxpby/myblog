@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-array
 legacy_path: coding/typescript/basic/ts-array
+created: 2025-03-19T16:24:09+08:00
 ---
 
 - `type[]`

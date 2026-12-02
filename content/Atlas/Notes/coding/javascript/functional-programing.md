@@ -7,6 +7,7 @@ tags:
 publish: true
 slug: coding/javascript/functional-programing
 legacy_path: coding/javascript/functional-programing
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 函数式编程要求
 

@@ -5,6 +5,7 @@ publish: true
 slug: ai/n8n/n8n-supabase-rag-qa-flow
 legacy_path: ai/n8n/n8n-supabase-rag-qa-flow
 order: 2
+created: 2025-10-08T16:35:29+08:00
 ---
 之前有学习实践写过一个 `LLM + MCP + RAG` 实现极简 Agent 客户端（不依赖框架）的项目
 

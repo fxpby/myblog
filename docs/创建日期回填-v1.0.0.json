@@ -1,0 +1,2184 @@
+{
+  "repository": "https://github.com/fxpby/myblog",
+  "ref": "v1.0.0",
+  "tagCommit": "4d2848f96a9a3cc101a0bce9772a06d373284097",
+  "timezone": "Asia/Shanghai",
+  "field": "created",
+  "timestampMeaning": "沿 v1.0.0 祖先历史可确认的首次入库作者时间，不代表真实写作开始时间。复制事件不继承被复制来源的日期；空文件的无关重命名也不回溯。",
+  "historicalDocuments": 105,
+  "matchedDocuments": 58,
+  "unmatchedHistoricalDocuments": 47,
+  "preserveExistingDates": true,
+  "records": [
+    {
+      "historicalPath": "docs/note/CSS/BFC.md",
+      "target": "Atlas/Notes/coding/css/BFC.md",
+      "title": "块级格式化上下文 block formatting context",
+      "created": "2019-07-29T21:15:10+08:00",
+      "method": "reviewed-same-document",
+      "similarity": 0.35372,
+      "review": "相同的定位方案与注意事项段落，后续扩充了触发条件和作用",
+      "initial": {
+        "sha": "47dd7006ee5b5a6bd087759779704a8800e82546",
+        "authorDate": "2019-07-29T21:15:10+08:00",
+        "committerDate": "2019-07-29T21:15:10+08:00",
+        "message": "first commit",
+        "path": "docs/note/CSS/BFC.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/47dd7006ee5b5a6bd087759779704a8800e82546",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/note/CSS/BFC.md",
+          "event": "add"
+        },
+        {
+          "sha": "47dd7006ee5b5a6bd087759779704a8800e82546",
+          "authorDate": "2019-07-29T21:15:10+08:00",
+          "committerDate": "2019-07-29T21:15:10+08:00",
+          "message": "first commit",
+          "path": "docs/note/CSS/BFC.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "d4206547c16f3140c3b349099f309077c774bb94d4561b4eb9964ce4340d35ed",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/CSS/Flex.md",
+      "target": "Atlas/Notes/coding/css/Flex.md",
+      "title": "Flex 布局",
+      "created": "2019-07-29T21:15:10+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.88129,
+      "review": null,
+      "initial": {
+        "sha": "47dd7006ee5b5a6bd087759779704a8800e82546",
+        "authorDate": "2019-07-29T21:15:10+08:00",
+        "committerDate": "2019-07-29T21:15:10+08:00",
+        "message": "first commit",
+        "path": "docs/note/CSS/Flex.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/47dd7006ee5b5a6bd087759779704a8800e82546",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/note/CSS/Flex.md",
+          "event": "add"
+        },
+        {
+          "sha": "47dd7006ee5b5a6bd087759779704a8800e82546",
+          "authorDate": "2019-07-29T21:15:10+08:00",
+          "committerDate": "2019-07-29T21:15:10+08:00",
+          "message": "first commit",
+          "path": "docs/note/CSS/Flex.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "2f30c2a5a97104e91c608a3e3371e772f3c07c0e2825693730ec216546cd4d57",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/CSS/HCenter.md",
+      "target": "Atlas/Notes/coding/css/HCenter.md",
+      "title": "水平居中",
+      "created": "2019-07-29T21:15:10+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "47dd7006ee5b5a6bd087759779704a8800e82546",
+        "authorDate": "2019-07-29T21:15:10+08:00",
+        "committerDate": "2019-07-29T21:15:10+08:00",
+        "message": "first commit",
+        "path": "docs/note/CSS/HCenter.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/47dd7006ee5b5a6bd087759779704a8800e82546",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/note/CSS/HCenter.md",
+          "event": "add"
+        },
+        {
+          "sha": "47dd7006ee5b5a6bd087759779704a8800e82546",
+          "authorDate": "2019-07-29T21:15:10+08:00",
+          "committerDate": "2019-07-29T21:15:10+08:00",
+          "message": "first commit",
+          "path": "docs/note/CSS/HCenter.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "8795f2fcef5ac0899f92a16a83df90e4bc9bf7466fb3d9bdcaba81237b6ce5c2",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/CSS/HVCenter.md",
+      "target": "Atlas/Notes/coding/css/HVCenter.md",
+      "title": "水平垂直居中",
+      "created": "2019-11-29T00:44:48+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+        "authorDate": "2019-11-29T00:44:48+08:00",
+        "committerDate": "2019-11-29T00:44:48+08:00",
+        "message": "update",
+        "path": "docs/note/CSS/HVCenter.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/note/CSS/HVCenter.md",
+          "event": "add"
+        },
+        {
+          "sha": "5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+          "authorDate": "2019-11-29T00:44:48+08:00",
+          "committerDate": "2019-11-29T00:44:48+08:00",
+          "message": "update",
+          "path": "docs/note/CSS/HVCenter.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "c94eb23c8495cb555a49ce9aedad527f51ffd96e5a1d6500fcb3d84e97f83191",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/CSS/VCenter.md",
+      "target": "Atlas/Notes/coding/css/VCenter.md",
+      "title": "垂直居中",
+      "created": "2019-07-29T21:15:10+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.98499,
+      "review": null,
+      "initial": {
+        "sha": "47dd7006ee5b5a6bd087759779704a8800e82546",
+        "authorDate": "2019-07-29T21:15:10+08:00",
+        "committerDate": "2019-07-29T21:15:10+08:00",
+        "message": "first commit",
+        "path": "docs/note/CSS/VCenter.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/47dd7006ee5b5a6bd087759779704a8800e82546",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/note/CSS/VCenter.md",
+          "event": "add"
+        },
+        {
+          "sha": "47dd7006ee5b5a6bd087759779704a8800e82546",
+          "authorDate": "2019-07-29T21:15:10+08:00",
+          "committerDate": "2019-07-29T21:15:10+08:00",
+          "message": "first commit",
+          "path": "docs/note/CSS/VCenter.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "e97ac5a96e6441aabe92b9c74efcdf9ec8ff87d660b4b4b38d8c8729a0f5cfaf",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/CSS/weight.md",
+      "target": "Atlas/Notes/coding/css/weight.md",
+      "title": "权重",
+      "created": "2019-11-29T00:44:48+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+        "authorDate": "2019-11-29T00:44:48+08:00",
+        "committerDate": "2019-11-29T00:44:48+08:00",
+        "message": "update",
+        "path": "docs/note/CSS/weight.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/note/CSS/weight.md",
+          "event": "add"
+        },
+        {
+          "sha": "5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+          "authorDate": "2019-11-29T00:44:48+08:00",
+          "committerDate": "2019-11-29T00:44:48+08:00",
+          "message": "update",
+          "path": "docs/note/CSS/weight.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "7a4e558f66cbdd2ce99ee26a2e93dccf8806cee48f3d240293fac9d4d6baf110",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/dataStructures/array/array.md",
+      "target": "Atlas/Notes/coding/data-structures/array/array.md",
+      "title": "数组",
+      "created": "2020-11-24T00:15:41+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "fb5f3b9baa0df49513e248dc43091d35e9730045",
+        "authorDate": "2020-11-24T00:15:41+08:00",
+        "committerDate": "2020-11-24T00:15:41+08:00",
+        "message": "chore: update files",
+        "path": "docs/dataStructures/array/array.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/fb5f3b9baa0df49513e248dc43091d35e9730045",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/dataStructures/array/array.md",
+          "event": "add"
+        },
+        {
+          "sha": "fb5f3b9baa0df49513e248dc43091d35e9730045",
+          "authorDate": "2020-11-24T00:15:41+08:00",
+          "committerDate": "2020-11-24T00:15:41+08:00",
+          "message": "chore: update files",
+          "path": "docs/dataStructures/array/array.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "8d89244f7592ac04eeb25f8e82bcac72d09a4807b27bc7d0b5c615c3831a0905",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/dataStructures/queue/deque.md",
+      "target": "Atlas/Notes/coding/data-structures/queue/deque.md",
+      "title": "双端队列",
+      "created": "2020-11-24T00:15:41+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "fb5f3b9baa0df49513e248dc43091d35e9730045",
+        "authorDate": "2020-11-24T00:15:41+08:00",
+        "committerDate": "2020-11-24T00:15:41+08:00",
+        "message": "chore: update files",
+        "path": "docs/dataStructures/queue/deque.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/fb5f3b9baa0df49513e248dc43091d35e9730045",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/dataStructures/queue/deque.md",
+          "event": "add"
+        },
+        {
+          "sha": "fb5f3b9baa0df49513e248dc43091d35e9730045",
+          "authorDate": "2020-11-24T00:15:41+08:00",
+          "committerDate": "2020-11-24T00:15:41+08:00",
+          "message": "chore: update files",
+          "path": "docs/dataStructures/queue/deque.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "d39421767a62b54ebc6c1a5388bb5a580c7e64b04e5228323d815eaf2771f517",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/dataStructures/queue/queue.md",
+      "target": "Atlas/Notes/coding/data-structures/queue/queue.md",
+      "title": "队列",
+      "created": "2020-11-24T00:15:41+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "fb5f3b9baa0df49513e248dc43091d35e9730045",
+        "authorDate": "2020-11-24T00:15:41+08:00",
+        "committerDate": "2020-11-24T00:15:41+08:00",
+        "message": "chore: update files",
+        "path": "docs/dataStructures/queue/queue.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/fb5f3b9baa0df49513e248dc43091d35e9730045",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/dataStructures/queue/queue.md",
+          "event": "add"
+        },
+        {
+          "sha": "fb5f3b9baa0df49513e248dc43091d35e9730045",
+          "authorDate": "2020-11-24T00:15:41+08:00",
+          "committerDate": "2020-11-24T00:15:41+08:00",
+          "message": "chore: update files",
+          "path": "docs/dataStructures/queue/queue.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "f6a33235f76749cb1641dfc2e30cb682e23b3a8325984b58e43525652f3ee8d6",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/dataStructures/spaceComplexity/spaceComplexity.md",
+      "target": "Atlas/Notes/coding/data-structures/space-complexity/space-complexity.md",
+      "title": "空间复杂度",
+      "created": "2021-12-17T01:22:30+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.91111,
+      "review": null,
+      "initial": {
+        "sha": "a80dd43c03b586ef057296ab4387936894c4b088",
+        "authorDate": "2021-12-17T01:22:30+08:00",
+        "committerDate": "2021-12-17T01:22:30+08:00",
+        "message": "feat: add docs spaceComplexity.md",
+        "path": "docs/dataStructures/spaceComplexity/spaceComplexity.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/a80dd43c03b586ef057296ab4387936894c4b088",
+      "creationEvents": [
+        {
+          "sha": "a80dd43c03b586ef057296ab4387936894c4b088",
+          "authorDate": "2021-12-17T01:22:30+08:00",
+          "committerDate": "2021-12-17T01:22:30+08:00",
+          "message": "feat: add docs spaceComplexity.md",
+          "path": "docs/dataStructures/spaceComplexity/spaceComplexity.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "0cd641dc69896023aeaa8a1afccf03d2a887d1aae6869e53d3c97ea670402546",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/dataStructures/stack/stack-array.md",
+      "target": "Atlas/Notes/coding/data-structures/stack/stack-array.md",
+      "title": "栈",
+      "created": "2020-11-24T00:15:41+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "fb5f3b9baa0df49513e248dc43091d35e9730045",
+        "authorDate": "2020-11-24T00:15:41+08:00",
+        "committerDate": "2020-11-24T00:15:41+08:00",
+        "message": "chore: update files",
+        "path": "docs/dataStructures/stack/stack-array.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/fb5f3b9baa0df49513e248dc43091d35e9730045",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/dataStructures/stack/stack-array.md",
+          "event": "add"
+        },
+        {
+          "sha": "fb5f3b9baa0df49513e248dc43091d35e9730045",
+          "authorDate": "2020-11-24T00:15:41+08:00",
+          "committerDate": "2020-11-24T00:15:41+08:00",
+          "message": "chore: update files",
+          "path": "docs/dataStructures/stack/stack-array.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "67b396740a12ca7e1bd3a235309f0fbc0da18b8d76fa50486112752b2391bdd5",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/dataStructures/stack/stack-intro.md",
+      "target": "Atlas/Notes/coding/data-structures/stack/stack-intro.md",
+      "title": "栈",
+      "created": "2021-12-18T19:41:08+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "a0b2716d6270434df07b478303065921cfd6d192",
+        "authorDate": "2021-12-18T19:41:08+08:00",
+        "committerDate": "2021-12-18T19:41:08+08:00",
+        "message": "feat: update docs",
+        "path": "docs/dataStructures/stack/stack-intro.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/a0b2716d6270434df07b478303065921cfd6d192",
+      "creationEvents": [
+        {
+          "sha": "a0b2716d6270434df07b478303065921cfd6d192",
+          "authorDate": "2021-12-18T19:41:08+08:00",
+          "committerDate": "2021-12-18T19:41:08+08:00",
+          "message": "feat: update docs",
+          "path": "docs/dataStructures/stack/stack-intro.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "ed4750e392657b6db4959ecd36f535b808da2c1659295dd29d0fcbd4de6cfc47",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/dataStructures/timeComplexity/timeComplexity.md",
+      "target": "Atlas/Notes/coding/data-structures/time-complexity/time-complexity.md",
+      "title": "时间复杂度",
+      "created": "2021-12-17T01:04:25+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.88503,
+      "review": null,
+      "initial": {
+        "sha": "b5cd1d99119ea0c516b17f0f02f414b0ba929174",
+        "authorDate": "2021-12-17T01:04:25+08:00",
+        "committerDate": "2021-12-17T01:04:25+08:00",
+        "message": "feat: add docs timeComplexity.md",
+        "path": "docs/dataStructures/timeComplexity/timeComplexity.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/b5cd1d99119ea0c516b17f0f02f414b0ba929174",
+      "creationEvents": [
+        {
+          "sha": "b5cd1d99119ea0c516b17f0f02f414b0ba929174",
+          "authorDate": "2021-12-17T01:04:25+08:00",
+          "committerDate": "2021-12-17T01:04:25+08:00",
+          "message": "feat: add docs timeComplexity.md",
+          "path": "docs/dataStructures/timeComplexity/timeComplexity.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "8bf38fd52fda6eff9bd91162e1879f43b443380afbd2d5b5413f74c4b47aa630",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/adapter-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/adapter-pattern-basics.md",
+      "title": "适配器模式 Adapter Pattern",
+      "created": "2022-01-17T22:09:07+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "14aecee0fdcd469201d79029cb5125a8335a9d56",
+        "authorDate": "2022-01-17T22:09:07+08:00",
+        "committerDate": "2022-01-17T22:09:07+08:00",
+        "message": "feat: add docs base.md with adapter pattern",
+        "path": "docs/designPattern/adapter-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/14aecee0fdcd469201d79029cb5125a8335a9d56",
+      "creationEvents": [
+        {
+          "sha": "14aecee0fdcd469201d79029cb5125a8335a9d56",
+          "authorDate": "2022-01-17T22:09:07+08:00",
+          "committerDate": "2022-01-17T22:09:07+08:00",
+          "message": "feat: add docs base.md with adapter pattern",
+          "path": "docs/designPattern/adapter-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "7188526542234c85859a40f85e1ce1755da594f9177e15c46d8859e6f3196a51",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/bridge-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/bridge-pattern-basics.md",
+      "title": "桥接模式 Bridge Pattern",
+      "created": "2022-01-25T23:57:00+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "178e212350c19a70bc4c6cbee4382501c1b8b71b",
+        "authorDate": "2022-01-25T23:57:00+08:00",
+        "committerDate": "2022-01-25T23:57:00+08:00",
+        "message": "feat: add docs base.md this bridge pattern",
+        "path": "docs/designPattern/bridge-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/178e212350c19a70bc4c6cbee4382501c1b8b71b",
+      "creationEvents": [
+        {
+          "sha": "178e212350c19a70bc4c6cbee4382501c1b8b71b",
+          "authorDate": "2022-01-25T23:57:00+08:00",
+          "committerDate": "2022-01-25T23:57:00+08:00",
+          "message": "feat: add docs base.md this bridge pattern",
+          "path": "docs/designPattern/bridge-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "c4228230284dabbf134f76169123f1f065be56ce83d8e324a27924e15db5e1f4",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/chain-of-responsibility-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/chain-of-responsibility-pattern-basics.md",
+      "title": "责任链模式 Chain of Responsibility Pattern",
+      "created": "2022-02-01T23:56:55+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "341c025444a39ab5c9f1525bfaa48393735e6aa9",
+        "authorDate": "2022-02-01T23:56:55+08:00",
+        "committerDate": "2022-02-01T23:56:55+08:00",
+        "message": "feat: add docs base.md",
+        "path": "docs/designPattern/chain-of-responsibility-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/341c025444a39ab5c9f1525bfaa48393735e6aa9",
+      "creationEvents": [
+        {
+          "sha": "341c025444a39ab5c9f1525bfaa48393735e6aa9",
+          "authorDate": "2022-02-01T23:56:55+08:00",
+          "committerDate": "2022-02-01T23:56:55+08:00",
+          "message": "feat: add docs base.md",
+          "path": "docs/designPattern/chain-of-responsibility-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "4c1dc8e4b3a8863ac8549c97bb3a0c10822bb5083687de3dc2d2f8306ab5c2fe",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/command-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/command-pattern-basics.md",
+      "title": "命令模式 Command Pattern",
+      "created": "2022-02-03T23:52:12+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "b932ae9346cbe168caf5cecd1701e5c5db2c2fc9",
+        "authorDate": "2022-02-03T23:52:12+08:00",
+        "committerDate": "2022-02-03T23:52:12+08:00",
+        "message": "feat: add docs base.md with command pattern",
+        "path": "docs/designPattern/command-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/b932ae9346cbe168caf5cecd1701e5c5db2c2fc9",
+      "creationEvents": [
+        {
+          "sha": "b932ae9346cbe168caf5cecd1701e5c5db2c2fc9",
+          "authorDate": "2022-02-03T23:52:12+08:00",
+          "committerDate": "2022-02-03T23:52:12+08:00",
+          "message": "feat: add docs base.md with command pattern",
+          "path": "docs/designPattern/command-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "d17afc33cced76eb04808504a8319a7acf28162c1c04076142ba08605d2dc757",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/composite-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/composite-pattern-basics.md",
+      "title": "组合模式 Composite Pattern",
+      "created": "2022-01-26T23:47:32+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "68696f9335174e66b0e97a81d78e4b3cc1960737",
+        "authorDate": "2022-01-26T23:47:32+08:00",
+        "committerDate": "2022-01-26T23:47:32+08:00",
+        "message": "feat: add docs base.md with composite pattern",
+        "path": "docs/designPattern/composite-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/68696f9335174e66b0e97a81d78e4b3cc1960737",
+      "creationEvents": [
+        {
+          "sha": "68696f9335174e66b0e97a81d78e4b3cc1960737",
+          "authorDate": "2022-01-26T23:47:32+08:00",
+          "committerDate": "2022-01-26T23:47:32+08:00",
+          "message": "feat: add docs base.md with composite pattern",
+          "path": "docs/designPattern/composite-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "cb66538b3a34f41753c28322bc1ee112a1000dfee671645074f2ea9418c2f5c7",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/comprehensive-application/case1.md",
+      "target": "Atlas/Notes/coding/design-pattern/comprehensive-application-case.md",
+      "title": "模拟购物车",
+      "created": "2022-02-08T01:45:43+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "7b922b98949c641e0e1355238f2a2ecc5d5ce631",
+        "authorDate": "2022-02-08T01:45:43+08:00",
+        "committerDate": "2022-02-08T01:45:43+08:00",
+        "message": "feat: add shoppingCart demo",
+        "path": "docs/designPattern/comprehensive-application/case1.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/7b922b98949c641e0e1355238f2a2ecc5d5ce631",
+      "creationEvents": [
+        {
+          "sha": "7b922b98949c641e0e1355238f2a2ecc5d5ce631",
+          "authorDate": "2022-02-08T01:45:43+08:00",
+          "committerDate": "2022-02-08T01:45:43+08:00",
+          "message": "feat: add shoppingCart demo",
+          "path": "docs/designPattern/comprehensive-application/case1.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "af48edcf5219c85b612ed5fd013a7fa586fa100f7054baa76056b01356a25467",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/decorator-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/decorator-pattern-basics.md",
+      "title": "装饰器模式 Decorator Pattern",
+      "created": "2022-01-18T01:17:24+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "bca3ee1bc05445f7d2fe80e6f0245e07071648e3",
+        "authorDate": "2022-01-18T01:17:24+08:00",
+        "committerDate": "2022-01-18T01:17:24+08:00",
+        "message": "feat: add docs base.md with decorator pattern",
+        "path": "docs/designPattern/decorator-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/bca3ee1bc05445f7d2fe80e6f0245e07071648e3",
+      "creationEvents": [
+        {
+          "sha": "bca3ee1bc05445f7d2fe80e6f0245e07071648e3",
+          "authorDate": "2022-01-18T01:17:24+08:00",
+          "committerDate": "2022-01-18T01:17:24+08:00",
+          "message": "feat: add docs base.md with decorator pattern",
+          "path": "docs/designPattern/decorator-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "597ea483cbedab66a3e09bbeb0b41d55c055d87d1a9a38a8c825d711f7895e47",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/design-principle/design-principle.md",
+      "target": "Atlas/Notes/coding/design-pattern/design-principle-basics.md",
+      "title": "设计原则 SOLID",
+      "created": "2022-01-11T23:46:47+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "4933322055a39bf220e0ff9b7f8bd1fb61f0e7bc",
+        "authorDate": "2022-01-11T23:46:47+08:00",
+        "committerDate": "2022-01-11T23:46:47+08:00",
+        "message": "feat: add docs design-principle.md",
+        "path": "docs/designPattern/design-principle/design-principle.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/4933322055a39bf220e0ff9b7f8bd1fb61f0e7bc",
+      "creationEvents": [
+        {
+          "sha": "4933322055a39bf220e0ff9b7f8bd1fb61f0e7bc",
+          "authorDate": "2022-01-11T23:46:47+08:00",
+          "committerDate": "2022-01-11T23:46:47+08:00",
+          "message": "feat: add docs design-principle.md",
+          "path": "docs/designPattern/design-principle/design-principle.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "e4a32c172fc7ee95408875d6ae8f8bf7c8a87e4a000b898555fd46e70af51611",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/facade-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/facade-pattern-basics.md",
+      "title": "外观模式 Facade Pattern",
+      "created": "2022-01-19T00:11:38+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "0f12777c31c6d9b951f62f4833920cd44096da35",
+        "authorDate": "2022-01-19T00:11:38+08:00",
+        "committerDate": "2022-01-19T00:11:38+08:00",
+        "message": "feat: add docs base.md with facade pattern",
+        "path": "docs/designPattern/facade-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/0f12777c31c6d9b951f62f4833920cd44096da35",
+      "creationEvents": [
+        {
+          "sha": "0f12777c31c6d9b951f62f4833920cd44096da35",
+          "authorDate": "2022-01-19T00:11:38+08:00",
+          "committerDate": "2022-01-19T00:11:38+08:00",
+          "message": "feat: add docs base.md with facade pattern",
+          "path": "docs/designPattern/facade-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "52242abff65a6e79fd9a38db556753bace309c5e0b388a7a561ec062a8b63eeb",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/factory-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/factory-pattern-basics.md",
+      "title": "工厂模式 Factory Pattern",
+      "created": "2022-01-16T21:21:12+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "2d44abe82ee2e8a6634fb8a990e986822c3a1d05",
+        "authorDate": "2022-01-16T21:21:12+08:00",
+        "committerDate": "2022-01-16T21:21:12+08:00",
+        "message": "feat: add docs base.md about factory pattern",
+        "path": "docs/designPattern/factory-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/2d44abe82ee2e8a6634fb8a990e986822c3a1d05",
+      "creationEvents": [
+        {
+          "sha": "2d44abe82ee2e8a6634fb8a990e986822c3a1d05",
+          "authorDate": "2022-01-16T21:21:12+08:00",
+          "committerDate": "2022-01-16T21:21:12+08:00",
+          "message": "feat: add docs base.md about factory pattern",
+          "path": "docs/designPattern/factory-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "7faad57db54be057a65e8ab502b6358f54df22b0c71c6989047c882bccc65c76",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/flyweight-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/flyweight-pattern-basics.md",
+      "title": "享元模式",
+      "created": "2022-01-28T00:59:42+08:00",
+      "method": "reviewed-same-document",
+      "similarity": 0.70678,
+      "review": "原示例几乎完整保留，补充了内容并修正代码",
+      "initial": {
+        "sha": "75751503f9d7fd392800093db8ff7d4481802056",
+        "authorDate": "2022-01-28T00:59:42+08:00",
+        "committerDate": "2022-01-28T00:59:42+08:00",
+        "message": "feat: add docs base.md with flyweight pattern",
+        "path": "docs/designPattern/flyweight-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/75751503f9d7fd392800093db8ff7d4481802056",
+      "creationEvents": [
+        {
+          "sha": "75751503f9d7fd392800093db8ff7d4481802056",
+          "authorDate": "2022-01-28T00:59:42+08:00",
+          "committerDate": "2022-01-28T00:59:42+08:00",
+          "message": "feat: add docs base.md with flyweight pattern",
+          "path": "docs/designPattern/flyweight-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "5ce6a8ce75da95f6bceb41db8e2377a8b87596dd6e9dd4f4ca502ff8bc0bb6cb",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/iterator-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/iterator-pattern-basics.md",
+      "title": "迭代器模式 Iterator Pattern",
+      "created": "2022-01-22T19:13:34+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "57d6ad965e0b3cf87206e445e11d523707946b19",
+        "authorDate": "2022-01-22T19:13:34+08:00",
+        "committerDate": "2022-01-22T19:13:34+08:00",
+        "message": "feat: add docs base.md with Iterator Pattern",
+        "path": "docs/designPattern/iterator-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/57d6ad965e0b3cf87206e445e11d523707946b19",
+      "creationEvents": [
+        {
+          "sha": "57d6ad965e0b3cf87206e445e11d523707946b19",
+          "authorDate": "2022-01-22T19:13:34+08:00",
+          "committerDate": "2022-01-22T19:13:34+08:00",
+          "message": "feat: add docs base.md with Iterator Pattern",
+          "path": "docs/designPattern/iterator-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "8e0619c85422f95dbe2dc4df0879c7492c029c0bf2c0d8131d03f27bdbc3fec8",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/mediator-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/mediator-pattern-basics.md",
+      "title": "中介者模式 Mediator Pattern",
+      "created": "2022-02-05T01:23:22+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "a7e72821776b9ce6ec8b2b4077424c046f923b0f",
+        "authorDate": "2022-02-05T01:23:22+08:00",
+        "committerDate": "2022-02-05T01:23:22+08:00",
+        "message": "feat: add docs base.md with mediator pattern",
+        "path": "docs/designPattern/mediator-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/a7e72821776b9ce6ec8b2b4077424c046f923b0f",
+      "creationEvents": [
+        {
+          "sha": "a7e72821776b9ce6ec8b2b4077424c046f923b0f",
+          "authorDate": "2022-02-05T01:23:22+08:00",
+          "committerDate": "2022-02-05T01:23:22+08:00",
+          "message": "feat: add docs base.md with mediator pattern",
+          "path": "docs/designPattern/mediator-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "4093b9beca17a66ea0f145f7258642678a73c8e0f412b93185e594fa60cc0171",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/memento-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/memento-pattern-basics.md",
+      "title": "备忘录模式 Memento Pattern",
+      "created": "2022-02-05T00:35:23+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "d12376b1138aa93ddd38d980b39bb44ab5867d12",
+        "authorDate": "2022-02-05T00:35:23+08:00",
+        "committerDate": "2022-02-05T00:35:23+08:00",
+        "message": "feat: add docs base.md with memento pattern",
+        "path": "docs/designPattern/memento-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/d12376b1138aa93ddd38d980b39bb44ab5867d12",
+      "creationEvents": [
+        {
+          "sha": "d12376b1138aa93ddd38d980b39bb44ab5867d12",
+          "authorDate": "2022-02-05T00:35:23+08:00",
+          "committerDate": "2022-02-05T00:35:23+08:00",
+          "message": "feat: add docs base.md with memento pattern",
+          "path": "docs/designPattern/memento-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "1692cea37453e0ca3d57dbe011845a64eaf62d37615a970f6360a01f14cc5f2e",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/object-oriented/object-oriented.md",
+      "target": "Atlas/Notes/coding/design-pattern/object-oriented-basics.md",
+      "title": "面向对象三要素",
+      "created": "2022-01-06T23:56:41+08:00",
+      "method": "reviewed-same-document",
+      "similarity": 0.8008,
+      "review": "相同的继承、封装、多态示例；主要差异为格式化",
+      "initial": {
+        "sha": "c227fac22e20937194dbb8eaa05ab041e875121c",
+        "authorDate": "2022-01-06T23:56:41+08:00",
+        "committerDate": "2022-01-06T23:56:41+08:00",
+        "message": "feat: update docs object-oriented.md",
+        "path": "docs/designPattern/object-oriented/object-oriented.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/c227fac22e20937194dbb8eaa05ab041e875121c",
+      "creationEvents": [
+        {
+          "sha": "c227fac22e20937194dbb8eaa05ab041e875121c",
+          "authorDate": "2022-01-06T23:56:41+08:00",
+          "committerDate": "2022-01-06T23:56:41+08:00",
+          "message": "feat: update docs object-oriented.md",
+          "path": "docs/designPattern/object-oriented/object-oriented.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "5d2bba662f505694e14caff583e2312083d5f7225b9e015f69beb6966d779607",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/observer-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/observer-pattern-basics.md",
+      "title": "观察者模式 Observer Pattern",
+      "created": "2022-01-20T23:47:38+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "9a2f4a3e967d847cb3ad75aaf06c5a6b9c2e0249",
+        "authorDate": "2022-01-20T23:47:38+08:00",
+        "committerDate": "2022-01-20T23:47:38+08:00",
+        "message": "feat: add base.md with observer pattern",
+        "path": "docs/designPattern/observer-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/9a2f4a3e967d847cb3ad75aaf06c5a6b9c2e0249",
+      "creationEvents": [
+        {
+          "sha": "9a2f4a3e967d847cb3ad75aaf06c5a6b9c2e0249",
+          "authorDate": "2022-01-20T23:47:38+08:00",
+          "committerDate": "2022-01-20T23:47:38+08:00",
+          "message": "feat: add base.md with observer pattern",
+          "path": "docs/designPattern/observer-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "e2f5c1d3fe0aba37b2d15227f86cf964720685032d33fa6712b12c845aad5596",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/prototype-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/prototype-pattern-basics.md",
+      "title": "原型模式 Prototype Pattern",
+      "created": "2022-01-24T23:59:01+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "a0483393b4d299802cda7787001e6161e25e1e3e",
+        "authorDate": "2022-01-24T23:59:01+08:00",
+        "committerDate": "2022-01-24T23:59:01+08:00",
+        "message": "feat: add docs base.md with prototype pattern",
+        "path": "docs/designPattern/prototype-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/a0483393b4d299802cda7787001e6161e25e1e3e",
+      "creationEvents": [
+        {
+          "sha": "a0483393b4d299802cda7787001e6161e25e1e3e",
+          "authorDate": "2022-01-24T23:59:01+08:00",
+          "committerDate": "2022-01-24T23:59:01+08:00",
+          "message": "feat: add docs base.md with prototype pattern",
+          "path": "docs/designPattern/prototype-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "bffb3385b549cf616c031479f351da488d0e1a30f5b77e6a11c88a747a9fa8c5",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/proxy-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/proxy-pattern-basics.md",
+      "title": "代理模式 Proxy Pattern",
+      "created": "2022-01-18T23:46:00+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.91312,
+      "review": null,
+      "initial": {
+        "sha": "e2b74a6e370ec6d6f6ce94015a49ce611fe62b71",
+        "authorDate": "2022-01-18T23:46:00+08:00",
+        "committerDate": "2022-01-18T23:46:00+08:00",
+        "message": "feat: add docs base.md with proxy pattern",
+        "path": "docs/designPattern/proxy-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/e2b74a6e370ec6d6f6ce94015a49ce611fe62b71",
+      "creationEvents": [
+        {
+          "sha": "e2b74a6e370ec6d6f6ce94015a49ce611fe62b71",
+          "authorDate": "2022-01-18T23:46:00+08:00",
+          "committerDate": "2022-01-18T23:46:00+08:00",
+          "message": "feat: add docs base.md with proxy pattern",
+          "path": "docs/designPattern/proxy-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "ca972ade8ce10a66324b91e1ded60a6be8ad3903ff19140281bb0720564940f3",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/singleton-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/singleton-pattern-basics.md",
+      "title": "单例模式 Singleton Pattern",
+      "created": "2022-01-16T22:44:43+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "c0cd61b240b5b0656271d51e71ce9d09da7accc7",
+        "authorDate": "2022-01-16T22:44:43+08:00",
+        "committerDate": "2022-01-16T22:44:43+08:00",
+        "message": "feat: add docs base.md about singleton pattern",
+        "path": "docs/designPattern/singleton-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/c0cd61b240b5b0656271d51e71ce9d09da7accc7",
+      "creationEvents": [
+        {
+          "sha": "c0cd61b240b5b0656271d51e71ce9d09da7accc7",
+          "authorDate": "2022-01-16T22:44:43+08:00",
+          "committerDate": "2022-01-16T22:44:43+08:00",
+          "message": "feat: add docs base.md about singleton pattern",
+          "path": "docs/designPattern/singleton-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "95292513cecaa04b99c3334c4c7f36f6c93a7d7bc092f21b874e82a489dcbf23",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/state-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/state-pattern-basics.md",
+      "title": "状态模式 State Pattern",
+      "created": "2022-01-23T23:00:12+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "57fd95b33237ce12ad816c96420f9ab51d32c410",
+        "authorDate": "2022-01-23T23:00:12+08:00",
+        "committerDate": "2022-01-23T23:00:12+08:00",
+        "message": "feat: add docs base.md with state pattern",
+        "path": "docs/designPattern/state-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/57fd95b33237ce12ad816c96420f9ab51d32c410",
+      "creationEvents": [
+        {
+          "sha": "57fd95b33237ce12ad816c96420f9ab51d32c410",
+          "authorDate": "2022-01-23T23:00:12+08:00",
+          "committerDate": "2022-01-23T23:00:12+08:00",
+          "message": "feat: add docs base.md with state pattern",
+          "path": "docs/designPattern/state-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "f208f4a1dca3dbff14f7083a4bb5fca74a4845385fc6dccf9e137d599051ff17",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/strategy-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/strategy-pattern-basics.md",
+      "title": "策略模式 Strategy Pattern",
+      "created": "2022-01-30T00:08:16+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "a54a896b35e307482bf458e336d4aa04689944a8",
+        "authorDate": "2022-01-30T00:08:16+08:00",
+        "committerDate": "2022-01-30T00:08:16+08:00",
+        "message": "feat: add docs strategy pattern",
+        "path": "docs/designPattern/strategy-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/a54a896b35e307482bf458e336d4aa04689944a8",
+      "creationEvents": [
+        {
+          "sha": "a54a896b35e307482bf458e336d4aa04689944a8",
+          "authorDate": "2022-01-30T00:08:16+08:00",
+          "committerDate": "2022-01-30T00:08:16+08:00",
+          "message": "feat: add docs strategy pattern",
+          "path": "docs/designPattern/strategy-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "aa3e675324e02c42b869ffdc1f2fb09b88b2e2f28e1bf30e1cc7bccf45701493",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/template-method-pattern/base.md",
+      "target": "Atlas/Notes/coding/design-pattern/template-method-pattern-basics.md",
+      "title": "模板方法模式",
+      "created": "2022-01-30T23:59:44+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "807caf54711b115b2d9d67a1c169d57889ebbe95",
+        "authorDate": "2022-01-30T23:59:44+08:00",
+        "committerDate": "2022-01-30T23:59:44+08:00",
+        "message": "feat: add docs base.md in template method pattern",
+        "path": "docs/designPattern/template-method-pattern/base.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/807caf54711b115b2d9d67a1c169d57889ebbe95",
+      "creationEvents": [
+        {
+          "sha": "807caf54711b115b2d9d67a1c169d57889ebbe95",
+          "authorDate": "2022-01-30T23:59:44+08:00",
+          "committerDate": "2022-01-30T23:59:44+08:00",
+          "message": "feat: add docs base.md in template method pattern",
+          "path": "docs/designPattern/template-method-pattern/base.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "b01b025da7c842c8c71918a5f25ece357b559aceb5ac25207644e7880ab1d409",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/designPattern/uml/uml.md",
+      "target": "Atlas/Notes/coding/design-pattern/uml-basics.md",
+      "title": "UML 类图",
+      "created": "2022-01-08T23:57:42+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.90129,
+      "review": null,
+      "initial": {
+        "sha": "57874d84181121d7c2eca897a81a2e32d58e863f",
+        "authorDate": "2022-01-08T23:57:42+08:00",
+        "committerDate": "2022-01-08T23:57:42+08:00",
+        "message": "feat: update docs uml.md",
+        "path": "docs/designPattern/uml/uml.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/57874d84181121d7c2eca897a81a2e32d58e863f",
+      "creationEvents": [
+        {
+          "sha": "57874d84181121d7c2eca897a81a2e32d58e863f",
+          "authorDate": "2022-01-08T23:57:42+08:00",
+          "committerDate": "2022-01-08T23:57:42+08:00",
+          "message": "feat: update docs uml.md",
+          "path": "docs/designPattern/uml/uml.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "e013512efc64135e7562094b7158c30fd5483485e7480507a3b803a4ce04c034",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/front-end-engineering/github-action-for-vuepress.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/github-action-for-vuepress.md",
+      "title": "初探 GitHub Actions: 实现 VuePress 自动化部署",
+      "created": "2021-10-22T00:13:16+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.92977,
+      "review": null,
+      "initial": {
+        "sha": "fe6f4155f7060c55dbcc419d55e4e71faf32ff45",
+        "authorDate": "2021-10-22T00:13:16+08:00",
+        "committerDate": "2021-10-22T00:13:16+08:00",
+        "message": "feat: add docs",
+        "path": "docs/note/front-end-engineering/github-action-for-vuepress.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/fe6f4155f7060c55dbcc419d55e4e71faf32ff45",
+      "creationEvents": [
+        {
+          "sha": "fe6f4155f7060c55dbcc419d55e4e71faf32ff45",
+          "authorDate": "2021-10-22T00:13:16+08:00",
+          "committerDate": "2021-10-22T00:13:16+08:00",
+          "message": "feat: add docs",
+          "path": "docs/note/front-end-engineering/github-action-for-vuepress.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "b376155ef878c39ccd8967603316c87adbeb042ce1669d3a8aac1b76e90befc7",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/front-end-engineering/travis-ci-for-vuepress.md",
+      "target": "Atlas/Notes/coding/front-end-engineering/travis-ci-for-vuepress.md",
+      "title": "初探 Travis CI: 实现 VuePress 自动化部署",
+      "created": "2021-09-21T01:47:40+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.98976,
+      "review": null,
+      "initial": {
+        "sha": "4b6cd9e3a30177361d312e94b34b5236a3a26883",
+        "authorDate": "2021-09-21T01:47:40+08:00",
+        "committerDate": "2021-09-21T01:47:40+08:00",
+        "message": "chore: add .travis.yml",
+        "path": "docs/note/front-end-engineering/travis-ci-for-vuepress.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/4b6cd9e3a30177361d312e94b34b5236a3a26883",
+      "creationEvents": [
+        {
+          "sha": "4b6cd9e3a30177361d312e94b34b5236a3a26883",
+          "authorDate": "2021-09-21T01:47:40+08:00",
+          "committerDate": "2021-09-21T01:47:40+08:00",
+          "message": "chore: add .travis.yml",
+          "path": "docs/note/front-end-engineering/travis-ci-for-vuepress.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "4a0d64f0029731396ae0da6e7c0dcfe2be19dccf8e69e818dd798e7ca52e2c02",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/HTML/attrs.md",
+      "target": "Atlas/Notes/coding/html/attrs.md",
+      "title": "HTML 属性和 DOM 属性关系",
+      "created": "2022-02-26T23:59:37+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "cb223ed0145dc0899e2f0ff1b935fa46e509865b",
+        "authorDate": "2022-02-26T23:59:37+08:00",
+        "committerDate": "2022-02-26T23:59:37+08:00",
+        "message": "feat: add docs attrs.md",
+        "path": "docs/note/HTML/attrs.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/cb223ed0145dc0899e2f0ff1b935fa46e509865b",
+      "creationEvents": [
+        {
+          "sha": "cb223ed0145dc0899e2f0ff1b935fa46e509865b",
+          "authorDate": "2022-02-26T23:59:37+08:00",
+          "committerDate": "2022-02-26T23:59:37+08:00",
+          "message": "feat: add docs attrs.md",
+          "path": "docs/note/HTML/attrs.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "8488fed4e87d301e7fe6a1bf7bab0e012e190564f35243936be8a4f1297facda",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/HTML/favicon.md",
+      "target": "Atlas/Notes/coding/html/favicon.md",
+      "title": "favicon 相关粗略总结",
+      "created": "2021-09-21T00:02:50+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.9407,
+      "review": null,
+      "initial": {
+        "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+        "authorDate": "2021-09-21T00:02:50+08:00",
+        "committerDate": "2021-09-21T00:02:50+08:00",
+        "message": "chore: 转移md文档至仓库",
+        "path": "docs/note/HTML/favicon.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/080193b41fac44eb790c7fa84257491b675235f3",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/note/HTML/favicon.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "f1d5460d5a3c7b3f837ba26bc33afebdb7a5171e8f6c9dd8ca6672ee8ba7ca78",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/compare-value.md",
+      "target": "Atlas/Notes/coding/javascript/compare-value.md",
+      "title": "typeof/instanceof/{}.toString 检查类型",
+      "created": "2021-10-19T23:49:08+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.89168,
+      "review": null,
+      "initial": {
+        "sha": "f221817457f583ea4f29e8e40ede033908fea72c",
+        "authorDate": "2021-10-19T23:49:08+08:00",
+        "committerDate": "2021-10-19T23:49:08+08:00",
+        "message": "feat: add unfinished docs data-element and compare-value",
+        "path": "docs/note/JavaScript/compare-value.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/f221817457f583ea4f29e8e40ede033908fea72c",
+      "creationEvents": [
+        {
+          "sha": "f221817457f583ea4f29e8e40ede033908fea72c",
+          "authorDate": "2021-10-19T23:49:08+08:00",
+          "committerDate": "2021-10-19T23:49:08+08:00",
+          "message": "feat: add unfinished docs data-element and compare-value",
+          "path": "docs/note/JavaScript/compare-value.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "511790ee1beac031239b6b7763aff398ba3426c481b8fa4960f232fa6f9e55b9",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/data-element.md",
+      "target": "Atlas/Notes/coding/javascript/data-element.md",
+      "title": "数据类型",
+      "created": "2021-10-19T23:49:08+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.91398,
+      "review": null,
+      "initial": {
+        "sha": "f221817457f583ea4f29e8e40ede033908fea72c",
+        "authorDate": "2021-10-19T23:49:08+08:00",
+        "committerDate": "2021-10-19T23:49:08+08:00",
+        "message": "feat: add unfinished docs data-element and compare-value",
+        "path": "docs/note/JavaScript/data-element.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/f221817457f583ea4f29e8e40ede033908fea72c",
+      "creationEvents": [
+        {
+          "sha": "f221817457f583ea4f29e8e40ede033908fea72c",
+          "authorDate": "2021-10-19T23:49:08+08:00",
+          "committerDate": "2021-10-19T23:49:08+08:00",
+          "message": "feat: add unfinished docs data-element and compare-value",
+          "path": "docs/note/JavaScript/data-element.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "48bbb3c1f109882aa168b3957b14bb4e807d674c44d28b43463be308bad17195",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/Copy.md",
+      "target": "Atlas/Notes/coding/javascript/deep-copy.md",
+      "title": "深拷贝",
+      "created": "2019-11-29T00:44:48+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+        "authorDate": "2019-11-29T00:44:48+08:00",
+        "committerDate": "2019-11-29T00:44:48+08:00",
+        "message": "update",
+        "path": "docs/note/JavaScript/Copy.md",
+        "event": "empty-rename-creation"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/note/JavaScript/Copy.md",
+          "event": "add"
+        },
+        {
+          "sha": "5ad86bf7f7f9b398b0b422124c066753bc2d0153",
+          "authorDate": "2019-11-29T00:44:48+08:00",
+          "committerDate": "2019-11-29T00:44:48+08:00",
+          "message": "update",
+          "path": "docs/note/JavaScript/Copy.md",
+          "event": "empty-rename-creation"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "739607984f1786f1d3846dd94c7860fe186a6abf3536d1fb5a5ba3586c1a1870",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/array/merge-sorted-array.md",
+      "target": "Atlas/Notes/coding/leetcode/array/merge-sorted-array.md",
+      "title": "合并两个有序数组",
+      "created": "2021-09-21T00:02:50+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+        "authorDate": "2021-09-21T00:02:50+08:00",
+        "committerDate": "2021-09-21T00:02:50+08:00",
+        "message": "chore: 转移md文档至仓库",
+        "path": "docs/algorithm/array/merge-sorted-array.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/080193b41fac44eb790c7fa84257491b675235f3",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/algorithm/array/merge-sorted-array.md",
+          "event": "add"
+        }
+      ],
+      "renames": [
+        {
+          "commit": "a0b2716d6270434df07b478303065921cfd6d192",
+          "from": "docs/algorithm/array/merge-sorted-array.md",
+          "to": "docs/leetcode/array/merge-sorted-array.md"
+        }
+      ],
+      "beforeSha256": "b20c86b6e4cce55a7b3e58444c50bcf4d670362e51f1e1342a5062fc50907192",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/array/remove-duplicates-from-sorted-array.md",
+      "target": "Atlas/Notes/coding/leetcode/array/remove-duplicates-from-sorted-array.md",
+      "title": "删除排序数组中的重复项",
+      "created": "2021-09-21T00:02:50+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+        "authorDate": "2021-09-21T00:02:50+08:00",
+        "committerDate": "2021-09-21T00:02:50+08:00",
+        "message": "chore: 转移md文档至仓库",
+        "path": "docs/algorithm/array/remove-duplicates-from-sorted-array.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/080193b41fac44eb790c7fa84257491b675235f3",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/algorithm/array/remove-duplicates-from-sorted-array.md",
+          "event": "add"
+        }
+      ],
+      "renames": [
+        {
+          "commit": "a0b2716d6270434df07b478303065921cfd6d192",
+          "from": "docs/algorithm/array/remove-duplicates-from-sorted-array.md",
+          "to": "docs/leetcode/array/remove-duplicates-from-sorted-array.md"
+        }
+      ],
+      "beforeSha256": "d5cdd30a02c631ddebf2d9ee062dd39c49c05e75c8cfc8222228bbfe30270cd4",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/array/remove-element.md",
+      "target": "Atlas/Notes/coding/leetcode/array/remove-element.md",
+      "title": "移除元素",
+      "created": "2021-09-21T00:02:50+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+        "authorDate": "2021-09-21T00:02:50+08:00",
+        "committerDate": "2021-09-21T00:02:50+08:00",
+        "message": "chore: 转移md文档至仓库",
+        "path": "docs/algorithm/array/remove-element.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/080193b41fac44eb790c7fa84257491b675235f3",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/algorithm/array/remove-element.md",
+          "event": "add"
+        }
+      ],
+      "renames": [
+        {
+          "commit": "a0b2716d6270434df07b478303065921cfd6d192",
+          "from": "docs/algorithm/array/remove-element.md",
+          "to": "docs/leetcode/array/remove-element.md"
+        }
+      ],
+      "beforeSha256": "ed9871905e4bf70bc59e541444ccbe0322cac5150ea654580ec888062e95b815",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/array/search-insert-position.md",
+      "target": "Atlas/Notes/coding/leetcode/array/search-insert-position.md",
+      "title": "搜索插入位置",
+      "created": "2021-09-21T00:02:50+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.9676,
+      "review": null,
+      "initial": {
+        "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+        "authorDate": "2021-09-21T00:02:50+08:00",
+        "committerDate": "2021-09-21T00:02:50+08:00",
+        "message": "chore: 转移md文档至仓库",
+        "path": "docs/algorithm/array/search-insert-position.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/080193b41fac44eb790c7fa84257491b675235f3",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/algorithm/array/search-insert-position.md",
+          "event": "add"
+        }
+      ],
+      "renames": [
+        {
+          "commit": "a0b2716d6270434df07b478303065921cfd6d192",
+          "from": "docs/algorithm/array/search-insert-position.md",
+          "to": "docs/leetcode/array/search-insert-position.md"
+        }
+      ],
+      "beforeSha256": "1ae91b9aa570dd00eb608d940198e4057bf7743ed23b0a5930b0d4b0e2a322e3",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/array/twosum.md",
+      "target": "Atlas/Notes/coding/leetcode/array/twosum.md",
+      "title": "两数之和",
+      "created": "2021-09-21T00:02:50+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.95461,
+      "review": null,
+      "initial": {
+        "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+        "authorDate": "2021-09-21T00:02:50+08:00",
+        "committerDate": "2021-09-21T00:02:50+08:00",
+        "message": "chore: 转移md文档至仓库",
+        "path": "docs/algorithm/array/twosum.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/080193b41fac44eb790c7fa84257491b675235f3",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/algorithm/array/twosum.md",
+          "event": "add"
+        }
+      ],
+      "renames": [
+        {
+          "commit": "a0b2716d6270434df07b478303065921cfd6d192",
+          "from": "docs/algorithm/array/twosum.md",
+          "to": "docs/leetcode/array/twosum.md"
+        }
+      ],
+      "beforeSha256": "347c52d10a01a1c826e87f59904dabfaddf274d2b1eedaddf79f1d650faa3ed5",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/linkedList/add-two-numbers.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/add-two-numbers.md",
+      "title": "2. 两数相加",
+      "created": "2021-12-24T00:43:34+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.91552,
+      "review": null,
+      "initial": {
+        "sha": "cfe356c4f7bd0b4b4f43c2505f444b176c53f913",
+        "authorDate": "2021-12-24T00:43:34+08:00",
+        "committerDate": "2021-12-24T00:43:34+08:00",
+        "message": "feat: add docs add-two-numbers.md",
+        "path": "docs/leetcode/linkedList/add-two-numbers.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/cfe356c4f7bd0b4b4f43c2505f444b176c53f913",
+      "creationEvents": [
+        {
+          "sha": "cfe356c4f7bd0b4b4f43c2505f444b176c53f913",
+          "authorDate": "2021-12-24T00:43:34+08:00",
+          "committerDate": "2021-12-24T00:43:34+08:00",
+          "message": "feat: add docs add-two-numbers.md",
+          "path": "docs/leetcode/linkedList/add-two-numbers.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "79cf7f4e1e38e940f26cb7349c388bd1f347750b4640bf26ca085c089bc3ac2b",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/linkedList/delete-node-in-a-linked-list.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/delete-node-in-a-linked-list.md",
+      "title": "237. 删除链表中的节点",
+      "created": "2021-12-21T00:43:43+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.97548,
+      "review": null,
+      "initial": {
+        "sha": "9a1f0755e485ecfc9790019c016d692544cb217b",
+        "authorDate": "2021-12-21T00:43:43+08:00",
+        "committerDate": "2021-12-21T00:43:43+08:00",
+        "message": "feat: add docs delete-node-in-a-linked-list.md",
+        "path": "docs/leetcode/linkedList/delete-node-in-a-linked-list.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/9a1f0755e485ecfc9790019c016d692544cb217b",
+      "creationEvents": [
+        {
+          "sha": "9a1f0755e485ecfc9790019c016d692544cb217b",
+          "authorDate": "2021-12-21T00:43:43+08:00",
+          "committerDate": "2021-12-21T00:43:43+08:00",
+          "message": "feat: add docs delete-node-in-a-linked-list.md",
+          "path": "docs/leetcode/linkedList/delete-node-in-a-linked-list.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "61bad3567ef30e49bd728a049ceaf19e9f85f3c604a80d99cd31e50b2f465a81",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/linkedList/linked-list-cycle.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/linked-list-cycle.md",
+      "title": "141. 环形链表",
+      "created": "2021-12-28T23:58:37+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "0b70b7ebd83f822010622afe4bd612eb8c038d01",
+        "authorDate": "2021-12-28T23:58:37+08:00",
+        "committerDate": "2021-12-28T23:58:37+08:00",
+        "message": "feat: add docs linked-list-cycle.md",
+        "path": "docs/leetcode/linkedList/linked-list-cycle.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/0b70b7ebd83f822010622afe4bd612eb8c038d01",
+      "creationEvents": [
+        {
+          "sha": "0b70b7ebd83f822010622afe4bd612eb8c038d01",
+          "authorDate": "2021-12-28T23:58:37+08:00",
+          "committerDate": "2021-12-28T23:58:37+08:00",
+          "message": "feat: add docs linked-list-cycle.md",
+          "path": "docs/leetcode/linkedList/linked-list-cycle.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "fe783a97149a11db9652f8814917fd2b4157a1de06531b630c464306c823559d",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/linkedList/remove-duplicates-from-sorted-list.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/remove-duplicates-from-sorted-list.md",
+      "title": "83. 删除排序链表中的重复元素",
+      "created": "2021-12-28T00:43:47+08:00",
+      "method": "reviewed-same-document",
+      "similarity": 0.58629,
+      "review": "同路径同题目，旧内容基本包含在扩充后的题解中",
+      "initial": {
+        "sha": "c89f8801584899efe5d1cdf96acdf063bf6005f1",
+        "authorDate": "2021-12-28T00:43:47+08:00",
+        "committerDate": "2021-12-28T00:43:47+08:00",
+        "message": "feat: add docs remove-duplicates-from-sorted-list",
+        "path": "docs/leetcode/linkedList/remove-duplicates-from-sorted-list.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/c89f8801584899efe5d1cdf96acdf063bf6005f1",
+      "creationEvents": [
+        {
+          "sha": "c89f8801584899efe5d1cdf96acdf063bf6005f1",
+          "authorDate": "2021-12-28T00:43:47+08:00",
+          "committerDate": "2021-12-28T00:43:47+08:00",
+          "message": "feat: add docs remove-duplicates-from-sorted-list",
+          "path": "docs/leetcode/linkedList/remove-duplicates-from-sorted-list.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "5cc4d5b310cdff24868f9e9d030094afbaaace639f65044854dc58d90a5963f0",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/linkedList/reverse-linked-list.md",
+      "target": "Atlas/Notes/coding/leetcode/linkedList/reverse-linked-list.md",
+      "title": "206. 反转单链表 Reverse Linked List",
+      "created": "2021-12-23T23:58:09+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "8d6861be46abe0b6044444c5498ba6d432677673",
+        "authorDate": "2021-12-23T23:58:09+08:00",
+        "committerDate": "2021-12-23T23:58:09+08:00",
+        "message": "feat: add docs reverse-linked-list.md",
+        "path": "docs/leetcode/linkedList/reverse-linked-list.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/8d6861be46abe0b6044444c5498ba6d432677673",
+      "creationEvents": [
+        {
+          "sha": "8d6861be46abe0b6044444c5498ba6d432677673",
+          "authorDate": "2021-12-23T23:58:09+08:00",
+          "committerDate": "2021-12-23T23:58:09+08:00",
+          "message": "feat: add docs reverse-linked-list.md",
+          "path": "docs/leetcode/linkedList/reverse-linked-list.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "c8bad0b43d765696affa4356d744ef45ac0624eae9bdd5d2e43e32380d7d1ae0",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/methods/binary-search.md",
+      "target": "Atlas/Notes/coding/leetcode/methods/binary-search.md",
+      "title": "binary search",
+      "created": "2021-09-21T00:02:50+08:00",
+      "method": "reviewed-same-document",
+      "similarity": 0.7194,
+      "review": "同路径方法笔记，当前正文为旧内容的精简版本",
+      "initial": {
+        "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+        "authorDate": "2021-09-21T00:02:50+08:00",
+        "committerDate": "2021-09-21T00:02:50+08:00",
+        "message": "chore: 转移md文档至仓库",
+        "path": "docs/algorithm/methods/binary-search.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/080193b41fac44eb790c7fa84257491b675235f3",
+      "creationEvents": [
+        {
+          "sha": "080193b41fac44eb790c7fa84257491b675235f3",
+          "authorDate": "2021-09-21T00:02:50+08:00",
+          "committerDate": "2021-09-21T00:02:50+08:00",
+          "message": "chore: 转移md文档至仓库",
+          "path": "docs/algorithm/methods/binary-search.md",
+          "event": "add"
+        }
+      ],
+      "renames": [
+        {
+          "commit": "a0b2716d6270434df07b478303065921cfd6d192",
+          "from": "docs/algorithm/methods/binary-search.md",
+          "to": "docs/leetcode/methods/binary-search.md"
+        }
+      ],
+      "beforeSha256": "1f7bd745ee733696b3ffd8c73fe940e97f7d10efcd45a3ec72c107b1b36bd52e",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/queue/number-of-recent-calls.md",
+      "target": "Atlas/Notes/coding/leetcode/queue/number-of-recent-calls.md",
+      "title": "933. 最近的请求次数",
+      "created": "2021-12-20T23:33:14+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.96994,
+      "review": null,
+      "initial": {
+        "sha": "f21898697af95fc43176265f715c2ba01c0c0239",
+        "authorDate": "2021-12-20T23:33:14+08:00",
+        "committerDate": "2021-12-20T23:33:14+08:00",
+        "message": "feat: add docs number-of-recent-calls.md",
+        "path": "docs/leetcode/queue/number-of-recent-calls.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/f21898697af95fc43176265f715c2ba01c0c0239",
+      "creationEvents": [
+        {
+          "sha": "f21898697af95fc43176265f715c2ba01c0c0239",
+          "authorDate": "2021-12-20T23:33:14+08:00",
+          "committerDate": "2021-12-20T23:33:14+08:00",
+          "message": "feat: add docs number-of-recent-calls.md",
+          "path": "docs/leetcode/queue/number-of-recent-calls.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "34d0461dd35319d54afedfe120809145e7fd5eafb6b308b24751064e0d2c9b9f",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/leetcode/stack/valid-parentheses.md",
+      "target": "Atlas/Notes/coding/leetcode/stack/valid-parentheses.md",
+      "title": "20.有效的括号",
+      "created": "2021-12-18T20:52:16+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "fdafbefc08b1aef450ed5f66b6f4abbd4bb21279",
+        "authorDate": "2021-12-18T20:52:16+08:00",
+        "committerDate": "2021-12-18T20:52:16+08:00",
+        "message": "feat: update docs valid-parentheses.md",
+        "path": "docs/leetcode/stack/valid-parentheses.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/fdafbefc08b1aef450ed5f66b6f4abbd4bb21279",
+      "creationEvents": [
+        {
+          "sha": "fdafbefc08b1aef450ed5f66b6f4abbd4bb21279",
+          "authorDate": "2021-12-18T20:52:16+08:00",
+          "committerDate": "2021-12-18T20:52:16+08:00",
+          "message": "feat: update docs valid-parentheses.md",
+          "path": "docs/leetcode/stack/valid-parentheses.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "3c21a6d88dca40885fae4d5c104cb98556b6543f84af5f9a114fd37cfee19603",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/TypeScript/tsconfig.md",
+      "target": "Atlas/Notes/coding/typescript/tsconfig.md",
+      "title": "tsconfig.json",
+      "created": "2022-02-10T23:57:34+08:00",
+      "method": "high-content-overlap",
+      "similarity": 0.97484,
+      "review": null,
+      "initial": {
+        "sha": "b1d76ba5869a63fb54b3103906897687369c88bb",
+        "authorDate": "2022-02-10T23:57:34+08:00",
+        "committerDate": "2022-02-10T23:57:34+08:00",
+        "message": "feat: add docs tsconfig.md",
+        "path": "docs/note/TypeScript/tsconfig.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/b1d76ba5869a63fb54b3103906897687369c88bb",
+      "creationEvents": [
+        {
+          "sha": "b1d76ba5869a63fb54b3103906897687369c88bb",
+          "authorDate": "2022-02-10T23:57:34+08:00",
+          "committerDate": "2022-02-10T23:57:34+08:00",
+          "message": "feat: add docs tsconfig.md",
+          "path": "docs/note/TypeScript/tsconfig.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "21e7347d2b9109c46451bae7a2d1c130aab980efe46f57a0b7b950c9eb26b1a9",
+      "existingCreated": null,
+      "existingDate": null
+    },
+    {
+      "historicalPath": "docs/note/TypeScript/typeof-guard.md",
+      "target": "Atlas/Notes/coding/typescript/typeof-guard.md",
+      "title": "typeof 类型守卫",
+      "created": "2022-02-21T23:56:56+08:00",
+      "method": "normalized-body-exact",
+      "similarity": 1.0,
+      "review": null,
+      "initial": {
+        "sha": "f7ff9530cdb1a8c8ed2b637cee8efeaa652e6358",
+        "authorDate": "2022-02-21T23:56:56+08:00",
+        "committerDate": "2022-02-21T23:56:56+08:00",
+        "message": "feat: add docs typeof-guard.md",
+        "path": "docs/note/TypeScript/typeof-guard.md",
+        "event": "add"
+      },
+      "initialCommitUrl": "https://github.com/fxpby/myblog/commit/f7ff9530cdb1a8c8ed2b637cee8efeaa652e6358",
+      "creationEvents": [
+        {
+          "sha": "f7ff9530cdb1a8c8ed2b637cee8efeaa652e6358",
+          "authorDate": "2022-02-21T23:56:56+08:00",
+          "committerDate": "2022-02-21T23:56:56+08:00",
+          "message": "feat: add docs typeof-guard.md",
+          "path": "docs/note/TypeScript/typeof-guard.md",
+          "event": "add"
+        }
+      ],
+      "renames": [],
+      "beforeSha256": "82e83dbdce2b8e4915eed52d5dbf1b10e8632bb321216c1c484fc223b9fbfb55",
+      "existingCreated": null,
+      "existingDate": null
+    }
+  ],
+  "unmatched": [
+    {
+      "historicalPath": "docs/README.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/README.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/dictionary/dictionary.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/graph/graph.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/hashtable/hashtable.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/hashtable/hashtableSeparateChaining.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/heap/heap.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/linkedList/circularLinkedList.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/linkedList/doublyLinkedList.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/linkedList/linkedlist.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/linkedList/sortedLinkedList.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/queue/hotpotato.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/queue/palindromeChecker.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/set/set.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/dataStructures/tree/binarySearchTree.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/exercise/BitCounting.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/exercise/CountingDuplicates.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/exercise/ExtractDomain.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/exercise/WhoLikesIt.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/leetcode/README.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/ES6/es6.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/HTML/HTML5DOM.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/HTML/Semantics.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/HTML/negativeMargin.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/Array对象的方法.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/Hoisting.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/RegExp.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/closure.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/this.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/JavaScript/type-transform.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/README.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/TypeScript/everyday-types.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/node.js/npm.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/npm/init.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/restartJS/dataType.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/README.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/emit.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/first.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/ref.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/set.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/watch.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/事件监听.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/动态绑定属性.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/插值操作.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/计算属性.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/note/vue/面试题.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    },
+    {
+      "historicalPath": "docs/sql/searchdata/README.md",
+      "reason": "无法确认同一文档，或属于目录索引、空白占位、已移除/拆分内容"
+    }
+  ]
+}

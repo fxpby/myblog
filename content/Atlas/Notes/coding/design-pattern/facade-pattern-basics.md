@@ -3,6 +3,7 @@ title: 外观模式 Facade Pattern
 publish: true
 slug: coding/design-pattern/facade-pattern-basics
 legacy_path: coding/design-pattern/facade-pattern-basics
+created: 2022-01-19T00:11:38+08:00
 ---
 ## 介绍
 

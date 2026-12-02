@@ -3,6 +3,7 @@ title: 给对象的所有方法优雅的添加异常处理
 publish: true
 slug: coding/javascript/handle-object-func-error
 legacy_path: coding/javascript/handle-object-func-error
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 背景
 

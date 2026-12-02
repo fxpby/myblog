@@ -5,6 +5,7 @@ publish: true
 slug: coding/design-pattern/design-principle-basics
 legacy_path: coding/design-pattern/design-principle-basics
 order: 3
+created: 2022-01-11T23:46:47+08:00
 ---
 ## S - 单一职责原则
 

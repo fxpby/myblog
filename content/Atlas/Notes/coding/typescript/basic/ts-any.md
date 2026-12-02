@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-any
 legacy_path: coding/typescript/basic/ts-any
+created: 2025-03-19T16:24:09+08:00
 ---
 
 不希望某个特定值导致类型检查错误，也就是编译器关闭类型检查，所有类型都可以赋值给它，它也可以被赋值给其他任何类型

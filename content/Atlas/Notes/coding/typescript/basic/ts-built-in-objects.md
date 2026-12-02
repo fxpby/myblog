@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/typescript/basic/ts-built-in-objects
 legacy_path: coding/typescript/basic/ts-built-in-objects
+created: 2025-03-19T16:24:09+08:00
 ---
 
 ## ECMAScript 内置对象

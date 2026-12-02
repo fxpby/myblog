@@ -3,6 +3,7 @@ title: vue2 初始化过程
 publish: true
 slug: coding/framework/vue/vue2-init-process
 legacy_path: coding/framework/vue/vue2-init-process
+created: 2025-03-19T19:08:45+08:00
 ---
 每个 Vue2 项目的入口文件都有 `new Vue（options）`, 这里的魔法一起来探寻下吧
 

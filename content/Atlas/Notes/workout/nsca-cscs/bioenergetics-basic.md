@@ -4,6 +4,7 @@ id: bioenergetics-basic
 publish: true
 slug: workout/nsca-cscs/bioenergetics-basic
 legacy_path: workout/nsca-cscs/bioenergetics-basic
+created: 2025-03-19T14:54:34+08:00
 ---
 ## 能量学基础名词
 

@@ -3,6 +3,7 @@ title: 移除元素
 publish: true
 slug: coding/leetcode/array/remove-element
 legacy_path: coding/leetcode/array/remove-element
+created: 2021-09-21T00:02:50+08:00
 ---
 <!--
  * @Author: your name

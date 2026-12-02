@@ -3,6 +3,7 @@ title: 20.有效的括号
 publish: true
 slug: coding/leetcode/stack/valid-parentheses
 legacy_path: coding/leetcode/stack/valid-parentheses
+created: 2021-12-18T20:52:16+08:00
 ---
 ## 题目描述
 

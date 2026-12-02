@@ -3,6 +3,7 @@ title: 二分搜索
 publish: true
 slug: coding/algorithm/search-algorithm/binary-search
 legacy_path: coding/algorithm/search-algorithm/binary-search
+created: 2025-03-20T09:14:31+08:00
 ---
 ## 实现思路
 

@@ -5,6 +5,7 @@ publish: true
 slug: coding/framework/supabase/supabase-auth
 legacy_path: coding/framework/supabase/supabase-auth
 order: 4
+created: 2025-10-02T15:45:59+08:00
 ---
 看到认证两字就想起几年前的一个登录重构需求，当时是把一个技术栈为 PHP+jQuery 上万行代码的盘古级别旧项目重构为 Vue 的新项目，涉及到桌面 web 端、移动设备 web 端、桌面客户端（Mac+PC+盘符）嵌套 web 页面（端别通信、数据结构、版本等需特殊处理），14 种不同维度的登录场景（基础账号、手机号、邮箱、扫码、口令、企业专属、单点、第三方对接等等）
 

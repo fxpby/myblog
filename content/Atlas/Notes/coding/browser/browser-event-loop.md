@@ -6,6 +6,7 @@ tags:
 publish: true
 slug: coding/browser/browser-event-loop
 legacy_path: coding/browser/browser-event-loop
+created: 2025-03-19T19:33:44+08:00
 ---
 ## 1.浏览器的进程模型
 

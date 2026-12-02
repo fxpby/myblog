@@ -5,6 +5,7 @@ publish: true
 slug: coding/design-pattern/uml-basics
 legacy_path: coding/design-pattern/uml-basics
 order: 1
+created: 2022-01-08T23:57:42+08:00
 ---
 ## ✏️ 概述
 

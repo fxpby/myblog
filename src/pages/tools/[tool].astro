@@ -10,9 +10,14 @@ export function getStaticPaths() {
 const {title,note}=Astro.props;
 ---
 <Shell title={title} wide>
-  <main id="main" style="padding:2rem 0;overflow-x:auto">
-    <h1>{title}</h1>
-    <p><a href={note}>阅读使用说明</a></p>
+  <main id="main" class="py-10">
+    <header class="page-heading pt-4 pb-6">
+      <p class="eyebrow">INTERACTIVE UTILITY</p>
+      <h1>{title}</h1>
+      <p>
+        <a class="subtle-link mt-1" href={note}>阅读使用说明与笔记上下文</a>
+      </p>
+    </header>
     <LegacyTool tool={Astro.params.tool}/>
   </main>
 </Shell>

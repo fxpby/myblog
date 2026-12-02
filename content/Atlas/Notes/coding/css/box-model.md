@@ -3,6 +3,7 @@ title: 盒模型 box model
 publish: true
 slug: coding/css/box-model
 legacy_path: coding/css/box-model
+created: 2025-03-19T16:24:09+08:00
 ---
 描述一个由元素生成的矩形盒子，**视觉格式化模型**决定这些盒子的大小、位置以及属性（颜色、背景、边框尺寸等）
 

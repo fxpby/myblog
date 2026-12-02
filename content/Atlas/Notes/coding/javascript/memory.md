@@ -5,6 +5,7 @@ publish: true
 slug: coding/javascript/memory
 legacy_path: coding/javascript/memory
 order: 1
+created: 2025-03-19T16:24:09+08:00
 ---
 ## 为什么要管理内存
 
