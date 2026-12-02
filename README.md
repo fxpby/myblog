@@ -116,7 +116,7 @@ npm run precommit -- --no-upload
 | `npm run check:output`   | 检查构建后的页面、搜索数据和内部链接     |
 | `npm run preview`        | 本地预览构建结果                         |
 
-构建结果位于 `dist/`。合并到 `master` 后，GitHub Actions 分别构建并部署 GitHub Pages（`/myblog/`）与个人服务器（域名根目录）；PR 只验证、不部署。首次设置见 [部署说明](docs/部署说明.md)。
+构建结果位于 `dist/`。合并到 `master` 后，GitHub Actions 分别更新 GitHub Pages（`/myblog/`）与个人服务器（域名根目录）；Pages 沿用 `gh-pages` 分支发布，PR 只验证、不部署。配置见 [部署说明](docs/部署说明.md)。
 
 ## 技术栈
 
