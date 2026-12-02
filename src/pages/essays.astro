@@ -1,0 +1,7 @@
+---
+import Shell from '../layouts/Shell.astro';
+import { getVault } from '../lib/vault.mjs';
+import { recordDate, dateText } from '../lib/utils.mjs';
+const notes = getVault().notes.filter((note) => note.kind === 'essay').sort((a,b) => recordDate(b).localeCompare(recordDate(a)));
+---
+<Shell title="随笔"><main id="main" class="essay-main"><header class="page-heading"><p class="eyebrow">THOUGHTS, UNHURRIED</p><h1>随笔</h1><p>一些慢慢展开的想法。关于看见，也关于成为。</p></header>{notes.map((note) => <article class="essay-list-card"><span class="note-date">{dateText(recordDate(note))} · {note.readingMinutes} 分钟</span><h2><a href={note.href}>{note.title}</a></h2><p>{note.summary}</p><div class="note-tags">{note.tags.map((tag) => <span>#{tag}</span>)}{note.data.demo && <span class="demo-label">演示随笔</span>}</div></article>)}</main></Shell>

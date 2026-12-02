@@ -1,0 +1,115 @@
+.local-graph-card {
+  --radius-lg: var(--radius);
+  --border-subtle: var(--border);
+  --bg-elevated: var(--card);
+  --text-faint: var(--muted-foreground);
+  --text-muted: var(--muted-foreground);
+  --border-strong: var(--border);
+  --graph-accent: var(--link-ink);
+  --graph-out: var(--chart-2, #527a9c);
+  --graph-in: var(--chart-1, #5c8c66);
+}
+
+/* 1-Hop Local Graph Card */
+.local-graph-card {
+  margin-top: 1.5rem;
+  padding: 0.9rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-2xs);
+}
+
+.local-graph-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  margin-bottom: 0.45rem;
+}
+
+.local-graph-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+.lg-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.lg-dot.is-out {
+  background: var(--graph-out);
+}
+.lg-dot.is-in {
+  background: var(--graph-in);
+}
+
+.local-graph-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lg-edge {
+  stroke: var(--border-strong);
+  stroke-width: 1.25;
+}
+.lg-edge.is-both {
+  stroke: var(--graph-accent);
+  stroke-opacity: 0.6;
+}
+
+.lg-center circle {
+  fill: var(--graph-accent);
+}
+.lg-center .lg-halo {
+  fill: var(--graph-accent);
+  opacity: 0.16;
+}
+
+.lg-node circle {
+  transition: transform 0.15s ease, r 0.15s ease;
+}
+.lg-node.is-out circle {
+  fill: var(--graph-out);
+}
+.lg-node.is-in circle {
+  fill: var(--graph-in);
+}
+.lg-node.is-both circle {
+  fill: var(--graph-accent);
+}
+.lg-node text {
+  font-size: 9.2px;
+  fill: var(--text-muted);
+  transition: fill 0.15s ease;
+}
+.lg-node:hover circle,
+.lg-node:focus-visible circle {
+  r: 8;
+}
+.lg-node:hover text,
+.lg-node:focus-visible text {
+  fill: var(--foreground);
+  font-weight: 600;
+}
+
+.local-graph-caption {
+  margin-top: 0.4rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--border-subtle);
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-muted);
+  min-height: 2.1em;
+}
+.local-graph-card .toc-heading {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--foreground);
+}

@@ -1,0 +1,7 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { getVault } from '../../lib/vault.mjs';
+import { renderBase, builtInLibrary } from '../../lib/base-view.mjs';
+const vault = getVault(); const html = renderBase(builtInLibrary('movie'), vault);
+---
+<Shell title="影视"><main id="main" class="collection-main"><header class="page-heading"><p class="eyebrow">STORIES ON THE SCREEN</p><h1>影视</h1><p>有些故事在银幕上结束，有些会在生活里继续。</p></header><div set:html={html}/>{vault.notes.some((note) => note.kind === 'movie' && note.data.demo) && <p class="sample-caption">带「演示条目」标记的影视仅用于展示，不代表实际观看记录。</p>}</main></Shell>

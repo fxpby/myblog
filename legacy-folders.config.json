@@ -1,0 +1,175 @@
+{
+  "ai": {
+    "label": "AI ✨",
+    "position": 11
+  },
+  "ai/n8n": {
+    "label": "n8n",
+    "position": 1,
+    "collapsed": true
+  },
+  "coding": {
+    "label": "编程",
+    "position": 1
+  },
+  "coding/algorithm": {
+    "label": "算法",
+    "position": 10
+  },
+  "coding/algorithm/search-algorithm": {
+    "label": "搜索算法",
+    "position": 2
+  },
+  "coding/algorithm/sorting-algorithm": {
+    "label": "排序算法",
+    "position": 1
+  },
+  "coding/browser": {
+    "label": "浏览器",
+    "position": 7
+  },
+  "coding/css": {
+    "label": "CSS",
+    "position": 2
+  },
+  "coding/data-structures": {
+    "label": "数据结构",
+    "position": 9
+  },
+  "coding/design-pattern": {
+    "label": "设计模式",
+    "position": 7
+  },
+  "coding/framework": {
+    "label": "前端框架",
+    "position": 5
+  },
+  "coding/framework/react": {
+    "label": "React",
+    "position": 2
+  },
+  "coding/framework/supabase": {
+    "label": "supabase",
+    "position": 3
+  },
+  "coding/framework/vue": {
+    "label": "Vue",
+    "position": 1
+  },
+  "coding/front-end-engineering": {
+    "label": "前端工程化",
+    "position": 6
+  },
+  "coding/front-end-engineering/deploy": {
+    "label": "部署",
+    "position": 6
+  },
+  "coding/front-end-engineering/release-strategy": {
+    "label": "发布策略",
+    "position": 4
+  },
+  "coding/html": {
+    "label": "HTML",
+    "position": 1
+  },
+  "coding/javascript": {
+    "label": "JavaScript",
+    "position": 3
+  },
+  "coding/network": {
+    "label": "计算机网络",
+    "position": 8
+  },
+  "coding/typescript": {
+    "label": "TypeScript",
+    "position": 4
+  },
+  "coding/typescript/advance": {
+    "label": "进阶",
+    "position": 2
+  },
+  "coding/typescript/basic": {
+    "label": "基础",
+    "position": 1
+  },
+  "coding/typescript/type-challenge": {
+    "label": "类型体操",
+    "position": 3
+  },
+  "dishes": {
+    "label": "菜谱",
+    "position": 8
+  },
+  "dishes/soup": {
+    "label": "汤",
+    "position": 1
+  },
+  "functional-medicine": {
+    "label": "功能医学",
+    "position": 7
+  },
+  "functional-medicine/endocrine-system-and-hormones": {
+    "label": "内分泌系统与激素",
+    "position": 1
+  },
+  "music-theory": {
+    "label": "基础乐理",
+    "position": 6
+  },
+  "nutrition-science": {
+    "label": "营养科学",
+    "position": 5
+  },
+  "nutrition-science/anti-aging": {
+    "label": "抗衰老",
+    "position": 5
+  },
+  "nutrition-science/fat-loss": {
+    "label": "科学减脂",
+    "position": 4
+  },
+  "nutrition-science/functional-nutrients": {
+    "label": "功能营养素",
+    "position": 2
+  },
+  "nutrition-science/medical-basic": {
+    "label": "医学常识",
+    "position": 3
+  },
+  "nutrition-science/vitamin": {
+    "label": "维生素",
+    "position": 2
+  },
+  "photography": {
+    "label": "摄影",
+    "position": 10
+  },
+  "photography/iPhone-photography-guide": {
+    "label": "《iPhone手机摄影指南》",
+    "position": 1
+  },
+  "reading": {
+    "label": "读书",
+    "position": 9
+  },
+  "workout": {
+    "label": "workout",
+    "position": 2
+  },
+  "workout/nsca-cscs": {
+    "label": "NSCA CSCS",
+    "position": 4
+  },
+  "workout/physical-therapy": {
+    "label": "物理治疗",
+    "position": 5
+  },
+  "workout/rebuilding-milo": {
+    "label": "《肌骨重建》",
+    "position": 3
+  },
+  "workout/training-program": {
+    "label": "周期训练设计",
+    "position": 1
+  }
+}

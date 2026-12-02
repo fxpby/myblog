@@ -1,0 +1,5 @@
+{
+  "includeDirs": ["Knowledge", "Essays", "Status", "Atlas", "Efforts", "Collections"],
+  "excludeDirs": ["Private", "Templates"],
+  "assetDirs": ["x/Attachments"]
+}

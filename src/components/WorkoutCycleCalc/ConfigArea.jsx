@@ -1,34 +1,39 @@
 import React, { useState, useEffect, useCallback } from "react";
-import {
-  Button,
-  Box,
-  Flex,
-  Stack,
-  NumberInput,
-  NumberInputField,
-  NumberInputStepper,
-  NumberIncrementStepper,
-  NumberDecrementStepper,
-  FormControl,
-  FormLabel,
-  FormErrorMessage,
-  FormHelperText,
-  Radio,
-  RadioGroup,
-  HStack,
-  VStack,
-} from "@chakra-ui/react";
 import { defaultRule } from "./constant";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
+import { Separator } from "@/components/ui/separator";
+
+function NumberField({ value, min, max, step = 1, onChange, className = "" }) {
+  return (
+    <Input
+      type="number"
+      min={min}
+      max={max}
+      step={step}
+      value={Number.isNaN(value) || value === undefined ? "" : value}
+      onChange={(e) => {
+        const raw = e.target.value;
+        const parsed = raw === "" ? 0 : Number(raw);
+        if (!Number.isNaN(parsed)) {
+          onChange(parsed);
+        }
+      }}
+      className={`h-8 font-mono text-xs tabular-nums ${className}`}
+    />
+  );
+}
 
 export default function ConfigArea(props) {
   const {
     oneRM,
     setOneRM,
-    cycle,
-    setCycle,
-    renderTableData,
     unit,
     setUnit,
+    renderTableData,
     cycleCount,
     setCycleCount,
     progressiveOverloadWeekCount,
@@ -56,93 +61,67 @@ export default function ConfigArea(props) {
   const [rules, setRules] = useState({
     oneRM: {
       value: 0,
-      rule: (val) => {
-        return typeof val === "number" && !isNaN(val);
-      },
+      rule: (val) => typeof val === "number" && !isNaN(val),
       setter: setOneRM,
     },
     unit: {
       value: "kg",
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setUnit,
     },
     cycleCount: {
       value: 2,
-      rule: (val) => {
-        return typeof val === "number" && !isNaN(val);
-      },
+      rule: (val) => typeof val === "number" && !isNaN(val),
       setter: setCycleCount,
     },
     progressiveOverloadWeekCount: {
       value: 0,
-      rule: (val) => {
-        return typeof val === "number" && !isNaN(val);
-      },
+      rule: (val) => typeof val === "number" && !isNaN(val),
       setter: setProgressiveOverloadWeekCount,
     },
     deloadWeekCount: {
       value: 0,
-      rule: (val) => {
-        return typeof val === "number" && !isNaN(val);
-      },
+      rule: (val) => typeof val === "number" && !isNaN(val),
       setter: setDeloadWeekCount,
     },
     isdeloadWeekBreak: {
       value: false,
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setIsdeloadWeekBreak,
     },
     group: {
       value: [],
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setGroup,
     },
     count: {
       value: [],
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setCount,
     },
     buffer: {
       value: 0,
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setBuffer,
     },
     lightTrainingDegree: {
       value: 0,
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setLightTrainingDegree,
     },
     overloadIncreaseDegree: {
       value: [],
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setOverloadIncreaseDegree,
     },
     deloadDegree: {
       value: [],
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setDeloadDegree,
     },
     cycleConnection: {
       value: [],
-      rule: (val) => {
-        return true;
-      },
+      rule: () => true,
       setter: setCycleConnection,
     },
   });
@@ -150,68 +129,47 @@ export default function ConfigArea(props) {
   const verifyRuleHandler = (key) => {
     const func = rules[key]?.rule;
     const value = rules[key]?.value;
-    console.log("value: ", value);
     return func(value);
   };
 
   const initConfigData = () => {
-    setRules((prev) => {
-      return {
-        ...prev,
-        oneRM: {
-          ...prev.oneRM,
-          value: defaultRule.oneRM,
-        },
-        unit: {
-          ...prev.unit,
-          value: defaultRule.unit,
-        },
-        cycleCount: {
-          ...prev.cycleCount,
-          value: defaultRule.cycleCount,
-        },
-        progressiveOverloadWeekCount: {
-          ...prev.progressiveOverloadWeekCount,
-          value: defaultRule.progressiveOverloadWeekCount,
-        },
-        deloadWeekCount: {
-          ...prev.deloadWeekCount,
-          value: defaultRule.deloadWeekCount,
-        },
-        isdeloadWeekBreak: {
-          ...prev.isdeloadWeekBreak,
-          value: defaultRule.isdeloadWeekBreak,
-        },
-        group: {
-          ...prev.group,
-          value: structuredClone(defaultRule.group),
-        },
-        count: {
-          ...prev.count,
-          value: structuredClone(defaultRule.count),
-        },
-        buffer: {
-          ...prev.buffer,
-          value: defaultRule.buffer,
-        },
-        lightTrainingDegree: {
-          ...prev.lightTrainingDegree,
-          value: structuredClone(defaultRule.lightTrainingDegree),
-        },
-        overloadIncreaseDegree: {
-          ...prev.overloadIncreaseDegree,
-          value: structuredClone(defaultRule.overloadIncreaseDegree),
-        },
-        deloadDegree: {
-          ...prev.deloadDegree,
-          value: structuredClone(defaultRule.deloadDegree),
-        },
-        cycleConnection: {
-          ...prev.cycleConnection,
-          value: structuredClone(defaultRule.cycleConnection),
-        },
-      };
-    });
+    setRules((prev) => ({
+      ...prev,
+      oneRM: { ...prev.oneRM, value: defaultRule.oneRM },
+      unit: { ...prev.unit, value: defaultRule.unit },
+      cycleCount: { ...prev.cycleCount, value: defaultRule.cycleCount },
+      progressiveOverloadWeekCount: {
+        ...prev.progressiveOverloadWeekCount,
+        value: defaultRule.progressiveOverloadWeekCount,
+      },
+      deloadWeekCount: {
+        ...prev.deloadWeekCount,
+        value: defaultRule.deloadWeekCount,
+      },
+      isdeloadWeekBreak: {
+        ...prev.isdeloadWeekBreak,
+        value: defaultRule.isdeloadWeekBreak,
+      },
+      group: { ...prev.group, value: structuredClone(defaultRule.group) },
+      count: { ...prev.count, value: structuredClone(defaultRule.count) },
+      buffer: { ...prev.buffer, value: defaultRule.buffer },
+      lightTrainingDegree: {
+        ...prev.lightTrainingDegree,
+        value: structuredClone(defaultRule.lightTrainingDegree),
+      },
+      overloadIncreaseDegree: {
+        ...prev.overloadIncreaseDegree,
+        value: structuredClone(defaultRule.overloadIncreaseDegree),
+      },
+      deloadDegree: {
+        ...prev.deloadDegree,
+        value: structuredClone(defaultRule.deloadDegree),
+      },
+      cycleConnection: {
+        ...prev.cycleConnection,
+        value: structuredClone(defaultRule.cycleConnection),
+      },
+    }));
   };
 
   const initialize = () => {
@@ -242,816 +200,555 @@ export default function ConfigArea(props) {
   ]);
 
   const handler = () => {
-    console.log("rules: ", rules);
     Object.keys(rules).forEach((configName) => {
       if (verifyRuleHandler(configName)) {
         rules[configName]?.setter(rules[configName]?.value);
       }
     });
-    // setOneRM(rules.oneRM.value)
   };
 
   const deloadWeekIndex = useCallback(() => {
     const overLoadCount = rules.progressiveOverloadWeekCount.value;
     return new Array(rules.deloadWeekCount.value)
       .fill()
-      ?.map((x, i) => overLoadCount + i);
+      ?.map((_, i) => overLoadCount + i);
   }, [rules.progressiveOverloadWeekCount.value, rules.deloadWeekCount.value]);
 
   const getWeekLabel = (index) => {
-    const isDeloadWeek = deloadWeekIndex()?.includes(index);
-    const currentDeloadWeekIdx = deloadWeekIndex().findIndex(
-      (x) => x === index
-    );
-    const deloadStart = deloadWeekIndex()[0];
+    const indices = deloadWeekIndex();
+    const isDeloadWeek = indices?.includes(index);
+    const currentDeloadWeekIdx = indices.findIndex((x) => x === index);
+    const deloadStart = indices[0];
 
     if (rules.isdeloadWeekBreak.value) {
       return isDeloadWeek
         ? `W-${deloadStart + 1}.${currentDeloadWeekIdx + 1}`
         : `W-${index + 1}`;
-    } else {
-      return `W-${index + 1}`;
     }
+    return `W-${index + 1}`;
   };
 
+  const totalWeeks =
+    rules.progressiveOverloadWeekCount.value + rules.deloadWeekCount.value;
+
   return (
-    <VStack spacing="24px" align="normal">
-      <Box p="24px" display="flex" flexDirection="column" gap="20px">
-        <HStack spacing="20px" justifyContent="space-between">
-          {/* <RadioGroup onChange={setCycle} value={cycle}>
-          请选择中周期阶段：
-          <Stack direction="row">
-            <Radio value="mxs-1">mxs-1</Radio>
-            <Radio value="mxs-2">mxs-2</Radio>
-          </Stack>
-        </RadioGroup> */}
-          <RadioGroup
-            onChange={(val) =>
-              setRules((prev) => {
-                return {
+    <Card className="py-5">
+      <CardHeader className="px-6 flex flex-row flex-wrap items-center justify-between gap-4">
+        <CardTitle className="text-base">参数配置</CardTitle>
+        <div className="flex flex-wrap items-center gap-4">
+          <div className="flex items-center gap-3">
+            <span className="text-xs font-medium text-muted-foreground">重量单位</span>
+            <RadioGroup
+              value={rules.unit.value}
+              onValueChange={(val) =>
+                setRules((prev) => ({
                   ...prev,
-                  unit: {
-                    ...prev.unit,
-                    value: val,
-                  },
-                };
-              })
-            }
-            value={rules.unit.value}
-          >
-            请选择重量单位：
-            <Stack direction="row">
-              <Radio value="kg">kg</Radio>
-              <Radio value="lb">lb</Radio>
-            </Stack>
-          </RadioGroup>
-          <Button onClick={() => initialize()}>恢复默认数据</Button>
-        </HStack>
-        <HStack spacing="20px">
-          <Box w="20%">
-            <FormControl>
-              <FormLabel>请输入目标动作 1RM 的重量</FormLabel>
-              <NumberInput
-                defaultValue={0}
-                value={rules.oneRM.value}
-                min={0}
-                max={500}
-                onChange={(valueAsString, valueAsNumber) =>
-                  setRules((prev) => {
-                    return {
-                      ...prev,
-                      oneRM: {
-                        ...prev.oneRM,
-                        value: valueAsNumber,
-                      },
-                    };
-                  })
-                }
-              >
-                <NumberInputField />
-                <NumberInputStepper>
-                  <NumberIncrementStepper />
-                  <NumberDecrementStepper />
-                </NumberInputStepper>
-              </NumberInput>
-            </FormControl>
-          </Box>
-          <Box w="20%">
-            <FormControl>
-              <FormLabel>请输入中周期循环次数</FormLabel>
-              <NumberInput
-                defaultValue={1}
-                value={rules.cycleCount.value}
-                min={1}
-                max={10}
-                onChange={(valueAsString, valueAsNumber) =>
-                  setRules((prev) => {
-                    const newGroupValue = prev.group.value.slice(); // 创建一个副本以避免直接修改原数组
-                    const newCountValue = prev.count.value.slice(); // 创建一个副本以避免直接修改原数组
-                    const newLightTrainingDegree =
-                      prev.lightTrainingDegree.value.slice(); // 创建一个副本以避免直接修改原数组
-                    const newCycleConnection =
-                      prev.cycleConnection.value.slice(); // 创建一个副本以避免直接修改原数组
-                    const newOverloadIncreaseDegree =
-                      prev.overloadIncreaseDegree.value.slice(); // 创建一个副本以避免直接修改原数组
+                  unit: { ...prev.unit, value: val },
+                }))
+              }
+              className="flex items-center gap-4"
+            >
+              <div className="flex items-center gap-1.5">
+                <RadioGroupItem value="kg" id="unit-kg" />
+                <Label htmlFor="unit-kg" className="text-xs cursor-pointer">kg</Label>
+              </div>
+              <div className="flex items-center gap-1.5">
+                <RadioGroupItem value="lb" id="unit-lb" />
+                <Label htmlFor="unit-lb" className="text-xs cursor-pointer">lb</Label>
+              </div>
+            </RadioGroup>
+          </div>
+          <Button variant="outline" size="sm" onClick={() => initialize()}>
+            恢复默认数据
+          </Button>
+        </div>
+      </CardHeader>
 
-                    const newDeloadDegree = prev.deloadDegree.value.slice(); // 创建一个副本以避免直接修改原数组
+      <CardContent className="px-6 space-y-6">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="space-y-1.5">
+            <Label className="text-xs">目标动作 1RM 重量</Label>
+            <NumberField
+              min={0}
+              max={500}
+              value={rules.oneRM.value}
+              onChange={(val) =>
+                setRules((prev) => ({
+                  ...prev,
+                  oneRM: { ...prev.oneRM, value: val },
+                }))
+              }
+            />
+          </div>
 
-                    const diff = valueAsNumber - rules.cycleCount.value;
+          <div className="space-y-1.5">
+            <Label className="text-xs">中周期循环次数</Label>
+            <NumberField
+              min={1}
+              max={10}
+              value={rules.cycleCount.value}
+              onChange={(val) =>
+                setRules((prev) => {
+                  const nextCycles = Math.max(1, Math.min(10, Math.round(val)));
+                  const newGroupValue = prev.group.value.slice();
+                  const newCountValue = prev.count.value.slice();
+                  const newLightTrainingDegree = prev.lightTrainingDegree.value.slice();
+                  const newCycleConnection = prev.cycleConnection.value.slice();
+                  const newOverloadIncreaseDegree = prev.overloadIncreaseDegree.value.slice();
+                  const newDeloadDegree = prev.deloadDegree.value.slice();
+                  const diff = nextCycles - rules.cycleCount.value;
 
-                    if (diff > 0) {
-                      for (let i = 0; i < diff; i++) {
-                        newGroupValue.push(
-                          new Array(
-                            rules.progressiveOverloadWeekCount.value +
-                              rules.deloadWeekCount.value
-                          ).fill(3)
-                        );
-                        newCountValue.push(
-                          new Array(
-                            rules.progressiveOverloadWeekCount.value +
-                              rules.deloadWeekCount.value
-                          ).fill(3)
-                        );
-                        newLightTrainingDegree.push(0.7);
-                        newCycleConnection.push(0.02);
-                        newOverloadIncreaseDegree.push(
-                          new Array(
-                            rules.progressiveOverloadWeekCount.value
-                          ).fill(0.02)
-                        );
-                        newDeloadDegree.push(
-                          new Array(rules.deloadWeekCount.value).fill(0.02)
-                        );
-                      }
-                    } else if (diff < 0) {
-                      newGroupValue.splice(valueAsNumber); // 截断数组至新长度
-                      newCountValue.splice(valueAsNumber); // 截断数组至新长度
-                      newLightTrainingDegree.splice(valueAsNumber);
-                      newCycleConnection.splice(valueAsNumber);
-                      newOverloadIncreaseDegree.splice(valueAsNumber);
-                      newDeloadDegree.splice(valueAsNumber);
+                  if (diff > 0) {
+                    for (let i = 0; i < diff; i++) {
+                      newGroupValue.push(
+                        new Array(
+                          rules.progressiveOverloadWeekCount.value +
+                            rules.deloadWeekCount.value
+                        ).fill(3)
+                      );
+                      newCountValue.push(
+                        new Array(
+                          rules.progressiveOverloadWeekCount.value +
+                            rules.deloadWeekCount.value
+                        ).fill(3)
+                      );
+                      newLightTrainingDegree.push(0.7);
+                      newCycleConnection.push(0.02);
+                      newOverloadIncreaseDegree.push(
+                        new Array(rules.progressiveOverloadWeekCount.value).fill(0.02)
+                      );
+                      newDeloadDegree.push(
+                        new Array(rules.deloadWeekCount.value).fill(0.02)
+                      );
                     }
-                    return {
-                      ...prev,
-                      cycleCount: {
-                        ...prev.cycleCount,
-                        value: valueAsNumber,
-                      },
-                      group: {
-                        ...prev.group,
-                        value: newGroupValue,
-                      },
-                      count: {
-                        ...prev.count,
-                        value: newCountValue,
-                      },
-                      lightTrainingDegree: {
-                        ...prev.lightTrainingDegree,
-                        value: newLightTrainingDegree,
-                      },
-                      cycleConnection: {
-                        ...prev.cycleConnection,
-                        value: newCycleConnection,
-                      },
-                      overloadIncreaseDegree: {
-                        ...prev.overloadIncreaseDegree,
-                        value: newOverloadIncreaseDegree,
-                      },
-                      deloadDegree: {
-                        ...prev.deloadDegree,
-                        value: newDeloadDegree,
-                      },
-                    };
-                  })
-                }
-              >
-                <NumberInputField />
-                <NumberInputStepper>
-                  <NumberIncrementStepper />
-                  <NumberDecrementStepper />
-                </NumberInputStepper>
-              </NumberInput>
-            </FormControl>
-          </Box>
-          <Box w="20%">
-            <FormControl>
-              <FormLabel>请输入中周期渐进超负荷周数</FormLabel>
-              <NumberInput
-                defaultValue={0}
-                value={rules.progressiveOverloadWeekCount.value}
-                min={1}
-                max={500}
-                onChange={(valueAsString, valueAsNumber) =>
-                  setRules((prev) => {
-                    let newGroupValue = prev.group.value.slice(); // 创建一个副本以避免直接修改原数组
-                    let newCountValue = prev.count.value.slice(); // 创建一个副本以避免直接修改原数组
-                    let newOverloadIncreaseDegree =
-                      prev.overloadIncreaseDegree.value.slice(); // 创建一个副本以避免直接修改原数组
-
-                    const diff =
-                      valueAsNumber - rules.progressiveOverloadWeekCount.value;
-
-                    if (diff > 0) {
-                      for (let i = 0; i < diff; i += 1) {
-                        const _g = newGroupValue[i];
-                        const _c = newCountValue[i];
-
-                        const prev_g = _g.slice(
-                          0,
-                          rules.progressiveOverloadWeekCount.value
-                        );
-                        const behind_g = _g.slice(
-                          rules.progressiveOverloadWeekCount.value,
-                          _g.length
-                        );
-                        const prev_c = _c.slice(
-                          0,
-                          rules.progressiveOverloadWeekCount.value
-                        );
-                        const behind_c = _c.slice(
-                          rules.progressiveOverloadWeekCount.value,
-                          _c.length
-                        );
-
-                        newGroupValue = newGroupValue.map(() => {
-                          return [...prev_g, 1, ...behind_g];
-                        });
-                        newCountValue = newCountValue.map(() => {
-                          return [...prev_c, 1, ...behind_c];
-                        });
-                      }
-                      newOverloadIncreaseDegree.forEach((item) => {
-                        item.push(0.02);
-                        return item;
-                      });
-                    } else if (diff < 0) {
-                      for (let i = 0; i < Math.abs(diff); i += 1) {
-                        const _g = newGroupValue[i];
-                        const _c = newCountValue[i];
-                        const prev_g = _g.slice(
-                          0,
-                          rules.progressiveOverloadWeekCount.value + diff
-                        );
-                        const behind_g = _g.slice(
-                          rules.progressiveOverloadWeekCount.value,
-                          _g.length
-                        );
-                        const prev_c = _c.slice(
-                          0,
-                          rules.progressiveOverloadWeekCount.value + diff
-                        );
-                        const behind_c = _c.slice(
-                          rules.progressiveOverloadWeekCount.value,
-                          _c.length
-                        );
-                        newGroupValue = newGroupValue.map(() => {
-                          return [...prev_g, ...behind_g];
-                        });
-                        newCountValue = newCountValue.map(() => {
-                          return [...prev_c, ...behind_c];
-                        });
-                      }
-
-                      newOverloadIncreaseDegree.forEach((item) => {
-                        item.splice(valueAsNumber);
-                      });
-                    }
-
-                    return {
-                      ...prev,
-                      progressiveOverloadWeekCount: {
-                        ...prev.progressiveOverloadWeekCount,
-                        value: valueAsNumber,
-                      },
-                      group: {
-                        ...prev.group,
-                        value: newGroupValue,
-                      },
-                      count: {
-                        ...prev.count,
-                        value: newCountValue,
-                      },
-                      overloadIncreaseDegree: {
-                        ...prev.overloadIncreaseDegree,
-                        value: newOverloadIncreaseDegree,
-                      },
-                    };
-                  })
-                }
-              >
-                <NumberInputField />
-                <NumberInputStepper>
-                  <NumberIncrementStepper />
-                  <NumberDecrementStepper />
-                </NumberInputStepper>
-              </NumberInput>
-            </FormControl>
-          </Box>
-
-          <Box w="20%">
-            <FormControl>
-              <FormLabel>请输入中周期减载周数</FormLabel>
-              <NumberInput
-                defaultValue={0}
-                value={rules.deloadWeekCount.value}
-                min={1}
-                max={500}
-                onChange={(valueAsString, valueAsNumber) =>
-                  setRules((prev) => {
-                    let newGroupValue = prev.group.value.slice(); // 创建一个副本以避免直接修改原数组
-                    let newCountValue = prev.count.value.slice(); // 创建一个副本以避免直接修改原数组
-                    let newDeloadDegree = prev.deloadDegree.value.slice();
-                    const diff = valueAsNumber - rules.deloadWeekCount.value;
-
-                    if (diff > 0) {
-                      for (let i = 0; i < diff; i += 1) {
-                        const _g = newGroupValue[i];
-                        const _c = newCountValue[i];
-
-                        const prev_g = _g.slice(
-                          0,
-                          rules.progressiveOverloadWeekCount.value
-                        );
-                        const behind_g = _g.slice(
-                          rules.progressiveOverloadWeekCount.value,
-                          _g.length
-                        );
-                        const prev_c = _c.slice(
-                          0,
-                          rules.progressiveOverloadWeekCount.value
-                        );
-                        const behind_c = _c.slice(
-                          rules.progressiveOverloadWeekCount.value,
-                          _c.length
-                        );
-
-                        newGroupValue = newGroupValue.map(() => {
-                          return [...prev_g, ...behind_g, 1];
-                        });
-                        newCountValue = newCountValue.map(() => {
-                          return [...prev_c, ...behind_c, 1];
-                        });
-                      }
-                      newDeloadDegree.forEach((item) => {
-                        item.push(0.1);
-                        return item;
-                      });
-                    } else if (diff < 0) {
-                      for (let i = 0; i < Math.abs(diff); i += 1) {
-                        const _g = newGroupValue[i];
-                        const _c = newCountValue[i];
-                        const prev_g = _g.slice(
-                          0,
-                          rules.progressiveOverloadWeekCount.value
-                        );
-                        const behind_g = _g.slice(
-                          rules.progressiveOverloadWeekCount.value,
-                          _g.length + diff
-                        );
-                        const prev_c = _c.slice(
-                          0,
-                          rules.progressiveOverloadWeekCount.value
-                        );
-                        const behind_c = _c.slice(
-                          rules.progressiveOverloadWeekCount.value,
-                          _c.length + diff
-                        );
-                        newGroupValue = newGroupValue.map(() => {
-                          return [...prev_g, ...behind_g];
-                        });
-                        newCountValue = newCountValue.map(() => {
-                          return [...prev_c, ...behind_c];
-                        });
-                      }
-
-                      newDeloadDegree.forEach((item) => {
-                        item.splice(valueAsNumber);
-                      });
-                    }
-                    return {
-                      ...prev,
-                      deloadWeekCount: {
-                        ...prev.deloadWeekCount,
-                        value: valueAsNumber,
-                      },
-                      group: {
-                        ...prev.group,
-                        value: newGroupValue,
-                      },
-                      count: {
-                        ...prev.count,
-                        value: newCountValue,
-                      },
-                      deloadDegree: {
-                        ...prev.deloadDegree,
-                        value: newDeloadDegree,
-                      },
-                    };
-                  })
-                }
-              >
-                <NumberInputField />
-                <NumberInputStepper>
-                  <NumberIncrementStepper />
-                  <NumberDecrementStepper />
-                </NumberInputStepper>
-              </NumberInput>
-            </FormControl>
-          </Box>
-          <Box w="20%">
-            <FormControl display="flex" flexDirection="column">
-              <FormLabel>请输入中周期缓冲区比率</FormLabel>
-              <VStack align="normal">
-                <NumberInput
-                  precision={2}
-                  step={0.01}
-                  defaultValue={0}
-                  value={rules.buffer.value}
-                  min={0}
-                  max={500}
-                  onChange={(valueAsString, valueAsNumber) =>
-                    setRules((prev) => {
-                      return {
-                        ...prev,
-                        buffer: {
-                          ...prev.buffer,
-                          value: valueAsNumber,
-                        },
-                      };
-                    })
+                  } else if (diff < 0) {
+                    newGroupValue.splice(nextCycles);
+                    newCountValue.splice(nextCycles);
+                    newLightTrainingDegree.splice(nextCycles);
+                    newCycleConnection.splice(nextCycles);
+                    newOverloadIncreaseDegree.splice(nextCycles);
+                    newDeloadDegree.splice(nextCycles);
                   }
-                >
-                  <NumberInputField />
-                  <NumberInputStepper>
-                    <NumberIncrementStepper />
-                    <NumberDecrementStepper />
-                  </NumberInputStepper>
-                </NumberInput>
-              </VStack>
-            </FormControl>
-          </Box>
-        </HStack>
-        <HStack spacing="20px">
-          <Box>
-            <FormControl>
-              <FormLabel>请输入中周期目标动作组数</FormLabel>
-              {new Array(rules.cycleCount.value).fill().map((c, cIdx) => (
-                <Flex justify="space-between" gap="8px" key={cIdx}>
-                  {rules.progressiveOverloadWeekCount.value +
-                    rules.deloadWeekCount.value >
-                  0
-                    ? new Array(
-                        rules.progressiveOverloadWeekCount.value +
-                          rules.deloadWeekCount.value
-                      )
-                        .fill()
-                        .map((x, i) => (
-                          <VStack key={i} align="normal" minW="120px" spacing={0}>
-                            <span style={{ whiteSpace: 'nowrap' }}>
-                              {`循环${cIdx + 1}`}-{getWeekLabel(i)}
-                            </span>
-                            <NumberInput
-                              defaultValue={0}
-                              value={
-                                rules.group.value[cIdx]
-                                  ? rules.group.value[cIdx][i]
-                                  : 0
-                              }
-                              min={1}
-                              max={500}
-                              onChange={(valueAsString, valueAsNumber) =>
-                                setRules((prev) => {
-                                  return {
-                                    ...prev,
-                                    group: {
-                                      ...prev.group,
-                                      value: prev.group.value.map((x, xi) => {
-                                        if (xi === cIdx) {
-                                          return x.map((g, gi) => {
-                                            if (gi === i) {
-                                              g = valueAsNumber;
-                                            }
-                                            return g;
-                                          });
-                                        } else {
-                                          return x;
-                                        }
-                                      }),
-                                    },
-                                  };
-                                })
-                              }
-                            >
-                              <NumberInputField />
-                              <NumberInputStepper>
-                                <NumberIncrementStepper />
-                                <NumberDecrementStepper />
-                              </NumberInputStepper>
-                            </NumberInput>
-                          </VStack>
-                        ))
-                    : "请在上方输入中周期超负荷/减载周数"}
-                </Flex>
-              ))}
+                  return {
+                    ...prev,
+                    cycleCount: { ...prev.cycleCount, value: nextCycles },
+                    group: { ...prev.group, value: newGroupValue },
+                    count: { ...prev.count, value: newCountValue },
+                    lightTrainingDegree: {
+                      ...prev.lightTrainingDegree,
+                      value: newLightTrainingDegree,
+                    },
+                    cycleConnection: {
+                      ...prev.cycleConnection,
+                      value: newCycleConnection,
+                    },
+                    overloadIncreaseDegree: {
+                      ...prev.overloadIncreaseDegree,
+                      value: newOverloadIncreaseDegree,
+                    },
+                    deloadDegree: {
+                      ...prev.deloadDegree,
+                      value: newDeloadDegree,
+                    },
+                  };
+                })
+              }
+            />
+          </div>
 
-              {/* {
-              Array.from({ length: rules.progressiveOverloadWeekCount.value +
-                rules.isdeloadWeekBreak }, () => new Array(n).fill(false))
-            } */}
-            </FormControl>
-          </Box>
-        </HStack>
-        <HStack spacing="20px">
-          <Box>
-            <FormControl>
-              <FormLabel>请输入中周期目标动作次数</FormLabel>
-              {new Array(rules.cycleCount.value).fill().map((c, cIdx) => (
-                <Flex key={cIdx} justify="space-between" gap="8px">
-                  {rules.progressiveOverloadWeekCount.value +
-                    rules.deloadWeekCount.value >
-                  0
-                    ? new Array(
-                        rules.progressiveOverloadWeekCount.value +
-                          rules.deloadWeekCount.value
-                      )
-                        .fill()
-                        .map((x, i) => (
-                          <VStack key={i} align="normal" minW="120px" spacing={0}>
-                            <span style={{ whiteSpace: 'nowrap' }}>
-                              {`循环${cIdx + 1}`}-{getWeekLabel(i)}
-                            </span>
+          <div className="space-y-1.5">
+            <Label className="text-xs">渐进超负荷周数</Label>
+            <NumberField
+              min={1}
+              max={500}
+              value={rules.progressiveOverloadWeekCount.value}
+              onChange={(val) =>
+                setRules((prev) => {
+                  const nextWeeks = Math.max(1, Math.round(val));
+                  let newGroupValue = prev.group.value.slice();
+                  let newCountValue = prev.count.value.slice();
+                  const newOverloadIncreaseDegree = prev.overloadIncreaseDegree.value.slice();
+                  const diff = nextWeeks - rules.progressiveOverloadWeekCount.value;
 
-                            <NumberInput
-                              defaultValue={0}
-                              value={
-                                rules.count.value[cIdx]
-                                  ? rules.count.value[cIdx][i]
-                                  : 0
-                              }
-                              min={1}
-                              max={500}
-                              onChange={(valueAsString, valueAsNumber) =>
-                                setRules((prev) => {
-                                  return {
-                                    ...prev,
-                                    count: {
-                                      ...prev.count,
-                                      value: prev.count.value.map((x, xi) => {
-                                        if (xi === cIdx) {
-                                          return x.map((g, gi) => {
-                                            if (gi === i) {
-                                              g = valueAsNumber;
-                                            }
-                                            return g;
-                                          });
-                                        } else {
-                                          return x;
-                                        }
-                                      }),
-                                    },
-                                  };
-                                })
-                              }
-                            >
-                              <NumberInputField />
-                              <NumberInputStepper>
-                                <NumberIncrementStepper />
-                                <NumberDecrementStepper />
-                              </NumberInputStepper>
-                            </NumberInput>
-                          </VStack>
-                        ))
-                    : "请在上方输入中周期超负荷/减载周数"}
-                </Flex>
-              ))}
-            </FormControl>
-          </Box>
-        </HStack>
-        <HStack spacing="20px">
-          <Box>
-            <FormControl>
-              <FormLabel>减载周是否分段</FormLabel>
-              <RadioGroup
-                onChange={(val) =>
-                  setRules((prev) => {
-                    return {
-                      ...prev,
-                      isdeloadWeekBreak: {
-                        ...prev.isdeloadWeekBreak,
-                        value: val === "1",
-                      },
-                    };
-                  })
-                }
-                value={rules.isdeloadWeekBreak.value === true ? "1" : "0"}
-              >
-                若分段代表减载周数为 1 周，生成分段减载周 W-X.1 W-X.2 ...
-                <Stack direction="row">
-                  <Radio value="1">是</Radio>
-                  <Radio value="0">否</Radio>
-                </Stack>
-              </RadioGroup>
-            </FormControl>
-          </Box>
-        </HStack>
-        <HStack spacing="20px">
-          <FormControl>
-            <FormLabel>请输入中周期渐进超负荷强度递增比率</FormLabel>
-            {new Array(rules.cycleCount.value).fill().map((c, cIdx) => (
-              <Flex gap="8px" key={cIdx}>
+                  if (diff > 0) {
+                    for (let i = 0; i < diff; i += 1) {
+                      const _g = newGroupValue[0] || [];
+                      const _c = newCountValue[0] || [];
+                      const prev_g = _g.slice(0, rules.progressiveOverloadWeekCount.value);
+                      const behind_g = _g.slice(rules.progressiveOverloadWeekCount.value);
+                      const prev_c = _c.slice(0, rules.progressiveOverloadWeekCount.value);
+                      const behind_c = _c.slice(rules.progressiveOverloadWeekCount.value);
+                      newGroupValue = newGroupValue.map(() => [...prev_g, 1, ...behind_g]);
+                      newCountValue = newCountValue.map(() => [...prev_c, 1, ...behind_c]);
+                    }
+                    newOverloadIncreaseDegree.forEach((item) => item.push(0.02));
+                  } else if (diff < 0) {
+                    for (let i = 0; i < Math.abs(diff); i += 1) {
+                      const _g = newGroupValue[0] || [];
+                      const _c = newCountValue[0] || [];
+                      const prev_g = _g.slice(0, rules.progressiveOverloadWeekCount.value + diff);
+                      const behind_g = _g.slice(rules.progressiveOverloadWeekCount.value);
+                      const prev_c = _c.slice(0, rules.progressiveOverloadWeekCount.value + diff);
+                      const behind_c = _c.slice(rules.progressiveOverloadWeekCount.value);
+                      newGroupValue = newGroupValue.map(() => [...prev_g, ...behind_g]);
+                      newCountValue = newCountValue.map(() => [...prev_c, ...behind_c]);
+                    }
+                    newOverloadIncreaseDegree.forEach((item) => item.splice(nextWeeks));
+                  }
+
+                  return {
+                    ...prev,
+                    progressiveOverloadWeekCount: {
+                      ...prev.progressiveOverloadWeekCount,
+                      value: nextWeeks,
+                    },
+                    group: { ...prev.group, value: newGroupValue },
+                    count: { ...prev.count, value: newCountValue },
+                    overloadIncreaseDegree: {
+                      ...prev.overloadIncreaseDegree,
+                      value: newOverloadIncreaseDegree,
+                    },
+                  };
+                })
+              }
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <Label className="text-xs">减载周数</Label>
+            <NumberField
+              min={1}
+              max={500}
+              value={rules.deloadWeekCount.value}
+              onChange={(val) =>
+                setRules((prev) => {
+                  const nextDeload = Math.max(1, Math.round(val));
+                  let newGroupValue = prev.group.value.slice();
+                  let newCountValue = prev.count.value.slice();
+                  const newDeloadDegree = prev.deloadDegree.value.slice();
+                  const diff = nextDeload - rules.deloadWeekCount.value;
+
+                  if (diff > 0) {
+                    for (let i = 0; i < diff; i += 1) {
+                      const _g = newGroupValue[0] || [];
+                      const _c = newCountValue[0] || [];
+                      const prev_g = _g.slice(0, rules.progressiveOverloadWeekCount.value);
+                      const behind_g = _g.slice(rules.progressiveOverloadWeekCount.value);
+                      const prev_c = _c.slice(0, rules.progressiveOverloadWeekCount.value);
+                      const behind_c = _c.slice(rules.progressiveOverloadWeekCount.value);
+                      newGroupValue = newGroupValue.map(() => [...prev_g, ...behind_g, 1]);
+                      newCountValue = newCountValue.map(() => [...prev_c, ...behind_c, 1]);
+                    }
+                    newDeloadDegree.forEach((item) => item.push(0.1));
+                  } else if (diff < 0) {
+                    for (let i = 0; i < Math.abs(diff); i += 1) {
+                      const _g = newGroupValue[0] || [];
+                      const _c = newCountValue[0] || [];
+                      const prev_g = _g.slice(0, rules.progressiveOverloadWeekCount.value);
+                      const behind_g = _g.slice(
+                        rules.progressiveOverloadWeekCount.value,
+                        _g.length + diff
+                      );
+                      const prev_c = _c.slice(0, rules.progressiveOverloadWeekCount.value);
+                      const behind_c = _c.slice(
+                        rules.progressiveOverloadWeekCount.value,
+                        _c.length + diff
+                      );
+                      newGroupValue = newGroupValue.map(() => [...prev_g, ...behind_g]);
+                      newCountValue = newCountValue.map(() => [...prev_c, ...behind_c]);
+                    }
+                    newDeloadDegree.forEach((item) => item.splice(nextDeload));
+                  }
+                  return {
+                    ...prev,
+                    deloadWeekCount: {
+                      ...prev.deloadWeekCount,
+                      value: nextDeload,
+                    },
+                    group: { ...prev.group, value: newGroupValue },
+                    count: { ...prev.count, value: newCountValue },
+                    deloadDegree: { ...prev.deloadDegree, value: newDeloadDegree },
+                  };
+                })
+              }
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <Label className="text-xs">缓冲区比率</Label>
+            <NumberField
+              min={0}
+              max={500}
+              step={0.01}
+              value={rules.buffer.value}
+              onChange={(val) =>
+                setRules((prev) => ({
+                  ...prev,
+                  buffer: { ...prev.buffer, value: val },
+                }))
+              }
+            />
+          </div>
+        </div>
+
+        <Separator />
+
+        <div className="space-y-4">
+          <div className="space-y-2">
+            <Label className="text-xs font-semibold">目标动作组数</Label>
+            {new Array(rules.cycleCount.value).fill().map((_, cIdx) => (
+              <div key={cIdx} className="grid gap-2 sm:grid-cols-4 md:grid-cols-6">
+                {totalWeeks > 0
+                  ? new Array(totalWeeks).fill().map((__, i) => (
+                      <div key={i} className="space-y-1">
+                        <span className="text-[11px] text-muted-foreground block">
+                          {`循环${cIdx + 1}-${getWeekLabel(i)}`}
+                        </span>
+                        <NumberField
+                          min={1}
+                          max={500}
+                          value={
+                            rules.group.value[cIdx] ? rules.group.value[cIdx][i] : 0
+                          }
+                          onChange={(val) =>
+                            setRules((prev) => ({
+                              ...prev,
+                              group: {
+                                ...prev.group,
+                                value: prev.group.value.map((x, xi) =>
+                                  xi === cIdx
+                                    ? x.map((g, gi) => (gi === i ? val : g))
+                                    : x
+                                ),
+                              },
+                            }))
+                          }
+                        />
+                      </div>
+                    ))
+                  : "请在上方输入周数"}
+              </div>
+            ))}
+          </div>
+
+          <div className="space-y-2">
+            <Label className="text-xs font-semibold">目标动作次数</Label>
+            {new Array(rules.cycleCount.value).fill().map((_, cIdx) => (
+              <div key={cIdx} className="grid gap-2 sm:grid-cols-4 md:grid-cols-6">
+                {totalWeeks > 0
+                  ? new Array(totalWeeks).fill().map((__, i) => (
+                      <div key={i} className="space-y-1">
+                        <span className="text-[11px] text-muted-foreground block">
+                          {`循环${cIdx + 1}-${getWeekLabel(i)}`}
+                        </span>
+                        <NumberField
+                          min={1}
+                          max={500}
+                          value={
+                            rules.count.value[cIdx] ? rules.count.value[cIdx][i] : 0
+                          }
+                          onChange={(val) =>
+                            setRules((prev) => ({
+                              ...prev,
+                              count: {
+                                ...prev.count,
+                                value: prev.count.value.map((x, xi) =>
+                                  xi === cIdx
+                                    ? x.map((g, gi) => (gi === i ? val : g))
+                                    : x
+                                ),
+                              },
+                            }))
+                          }
+                        />
+                      </div>
+                    ))
+                  : "请在上方输入周数"}
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <Separator />
+
+        <div className="space-y-2">
+          <Label className="text-xs font-semibold">减载周是否分段</Label>
+          <p className="text-xs text-muted-foreground">
+            若分段代表减载周数为 1 周，生成分段减载周 W-X.1、W-X.2 ...
+          </p>
+          <RadioGroup
+            value={rules.isdeloadWeekBreak.value === true ? "1" : "0"}
+            onValueChange={(val) =>
+              setRules((prev) => ({
+                ...prev,
+                isdeloadWeekBreak: {
+                  ...prev.isdeloadWeekBreak,
+                  value: val === "1",
+                },
+              }))
+            }
+            className="flex items-center gap-6 pt-1"
+          >
+            <div className="flex items-center gap-2">
+              <RadioGroupItem value="1" id="break-yes" />
+              <Label htmlFor="break-yes" className="text-xs cursor-pointer">是</Label>
+            </div>
+            <div className="flex items-center gap-2">
+              <RadioGroupItem value="0" id="break-no" />
+              <Label htmlFor="break-no" className="text-xs cursor-pointer">否</Label>
+            </div>
+          </RadioGroup>
+        </div>
+
+        <Separator />
+
+        <div className="grid gap-6 md:grid-cols-2">
+          <div className="space-y-2">
+            <Label className="text-xs font-semibold">渐进超负荷强度递增比率</Label>
+            {new Array(rules.cycleCount.value).fill().map((_, cIdx) => (
+              <div key={cIdx} className="grid gap-2 grid-cols-2 sm:grid-cols-4">
                 {rules.progressiveOverloadWeekCount.value > 0
                   ? new Array(rules.progressiveOverloadWeekCount.value)
                       .fill()
-                      .map((x, i) => (
-                        <VStack key={i} align="normal" minW="120px">
-                          <span style={{ whiteSpace: 'nowrap' }}>
-                            {`循环${cIdx + 1}`}-{getWeekLabel(i)}
+                      .map((__, i) => (
+                        <div key={i} className="space-y-1">
+                          <span className="text-[11px] text-muted-foreground block">
+                            {`循环${cIdx + 1}-${getWeekLabel(i)}`}
                           </span>
-                          <NumberInput
-                            precision={2}
+                          <NumberField
                             step={0.01}
-                            defaultValue={0}
-                            value={rules.overloadIncreaseDegree?.value[cIdx][i]}
                             min={0}
                             max={500}
-                            onChange={(valueAsString, valueAsNumber) =>
-                              setRules((prev) => {
-                                return {
-                                  ...prev,
-                                  overloadIncreaseDegree: {
-                                    ...prev.overloadIncreaseDegree,
-                                    value:
-                                      prev.overloadIncreaseDegree.value.map(
-                                        (g, idx) => {
-                                          if (idx === cIdx) {
-                                            g[i] = valueAsNumber;
-                                          }
-                                          return g;
-                                        }
-                                      ),
-                                  },
-                                };
-                              })
+                            value={rules.overloadIncreaseDegree?.value[cIdx]?.[i]}
+                            onChange={(val) =>
+                              setRules((prev) => ({
+                                ...prev,
+                                overloadIncreaseDegree: {
+                                  ...prev.overloadIncreaseDegree,
+                                  value: prev.overloadIncreaseDegree.value.map(
+                                    (g, idx) =>
+                                      idx === cIdx
+                                        ? g.map((v, vi) => (vi === i ? val : v))
+                                        : g
+                                  ),
+                                },
+                              }))
                             }
-                          >
-                            <NumberInputField />
-                            <NumberInputStepper>
-                              <NumberIncrementStepper />
-                              <NumberDecrementStepper />
-                            </NumberInputStepper>
-                          </NumberInput>
-                        </VStack>
+                          />
+                        </div>
                       ))
-                  : "请在上方输入中周期超负荷周数"}
-              </Flex>
+                  : "请在上方输入超负荷周数"}
+              </div>
             ))}
-          </FormControl>
-          <FormControl>
-            <FormLabel>请输入中周期减载递减比率</FormLabel>
-            {new Array(rules.cycleCount.value).fill().map((c, cIdx) => (
-              <Flex gap="8px" key={cIdx}>
-                {rules.deloadWeekCount.value > 0
-                  ? new Array(rules.deloadWeekCount.value)
-                      .fill()
-                      .map((x, i) => (
-                        <VStack key={i} align="normal" minW="120px" spacing={0}>
-                          <span style={{ whiteSpace: 'nowrap' }}>
-                            {`循环${cIdx + 1}`}-
-                            {getWeekLabel(
-                              i + rules.progressiveOverloadWeekCount.value
-                            )}
-                          </span>
-                          <NumberInput
-                            precision={2}
-                            step={0.01}
-                            defaultValue={0}
-                            value={rules.deloadDegree.value[cIdx][i]}
-                            min={-100}
-                            max={500}
-                            onChange={(valueAsString, valueAsNumber) =>
-                              setRules((prev) => {
-                                return {
-                                  ...prev,
-                                  deloadDegree: {
-                                    ...prev.deloadDegree,
-                                    value: prev.deloadDegree.value.map(
-                                      (g, idx) => {
-                                        if (idx === cIdx) {
-                                          g[i] = valueAsNumber;
-                                        }
-                                        return g;
-                                      }
-                                    ),
-                                  },
-                                };
-                              })
-                            }
-                          >
-                            <NumberInputField />
-                            <NumberInputStepper>
-                              <NumberIncrementStepper />
-                              <NumberDecrementStepper />
-                            </NumberInputStepper>
-                          </NumberInput>
-                        </VStack>
-                      ))
-                  : "请在上方输入中周期超负荷周数"}
-              </Flex>
-            ))}
-          </FormControl>
-        </HStack>
-        <HStack spacing="20px">
-          <Flex w="50%" gap="20px">
-            <FormControl>
-              <FormLabel>请输入中周期轻训强度比率</FormLabel>
-              {new Array(rules.cycleCount.value).fill().map((c, cIdx) => (
-                <VStack key={cIdx} align="normal">
-                  <span>{`循环${cIdx + 1}`}</span>
-                  <NumberInput
-                    precision={2}
-                    step={0.01}
-                    defaultValue={0}
-                    value={rules.lightTrainingDegree.value[cIdx]}
-                    min={0}
-                    max={500}
-                    onChange={(valueAsString, valueAsNumber) =>
-                      setRules((prev) => {
-                        return {
-                          ...prev,
-                          lightTrainingDegree: {
-                            ...prev.lightTrainingDegree,
-                            value: prev.lightTrainingDegree.value.map(
-                              (l, idx) => {
-                                if (idx === cIdx) {
-                                  l = valueAsNumber;
-                                }
-                                return l;
-                              }
-                            ),
-                          },
-                        };
-                      })
-                    }
-                  >
-                    <NumberInputField />
-                    <NumberInputStepper>
-                      <NumberIncrementStepper />
-                      <NumberDecrementStepper />
-                    </NumberInputStepper>
-                  </NumberInput>
-                </VStack>
-              ))}
-            </FormControl>
+          </div>
 
-            <FormControl display="flex" flexDirection="column">
-              <FormLabel>请输入循环衔接渐进超负荷比率</FormLabel>
-              {new Array(rules.cycleCount.value - 1).fill().map((c, cIdx) => (
-                <VStack key={cIdx} align="normal">
-                  <span>{`循环${cIdx + 1}-循环${cIdx + 2}`}</span>
-                  <NumberInput
-                    precision={2}
+          <div className="space-y-2">
+            <Label className="text-xs font-semibold">减载递减比率</Label>
+            {new Array(rules.cycleCount.value).fill().map((_, cIdx) => (
+              <div key={cIdx} className="grid gap-2 grid-cols-2 sm:grid-cols-4">
+                {rules.deloadWeekCount.value > 0
+                  ? new Array(rules.deloadWeekCount.value).fill().map((__, i) => (
+                      <div key={i} className="space-y-1">
+                        <span className="text-[11px] text-muted-foreground block">
+                          {`循环${cIdx + 1}-${getWeekLabel(
+                            i + rules.progressiveOverloadWeekCount.value
+                          )}`}
+                        </span>
+                        <NumberField
+                          step={0.01}
+                          min={-100}
+                          max={500}
+                          value={rules.deloadDegree.value[cIdx]?.[i]}
+                          onChange={(val) =>
+                            setRules((prev) => ({
+                              ...prev,
+                              deloadDegree: {
+                                ...prev.deloadDegree,
+                                value: prev.deloadDegree.value.map((g, idx) =>
+                                  idx === cIdx
+                                    ? g.map((v, vi) => (vi === i ? val : v))
+                                    : g
+                                ),
+                              },
+                            }))
+                          }
+                        />
+                      </div>
+                    ))
+                  : "请在上方输入减载周数"}
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-2">
+          <div className="space-y-2">
+            <Label className="text-xs font-semibold">轻训强度比率</Label>
+            <div className="grid gap-2 grid-cols-2 sm:grid-cols-4">
+              {new Array(rules.cycleCount.value).fill().map((_, cIdx) => (
+                <div key={cIdx} className="space-y-1">
+                  <span className="text-[11px] text-muted-foreground block">
+                    {`循环${cIdx + 1}`}
+                  </span>
+                  <NumberField
                     step={0.01}
-                    defaultValue={0}
-                    value={rules.cycleConnection.value[cIdx]}
                     min={0}
                     max={500}
-                    onChange={(valueAsString, valueAsNumber) =>
-                      setRules((prev) => {
-                        return {
+                    value={rules.lightTrainingDegree.value[cIdx]}
+                    onChange={(val) =>
+                      setRules((prev) => ({
+                        ...prev,
+                        lightTrainingDegree: {
+                          ...prev.lightTrainingDegree,
+                          value: prev.lightTrainingDegree.value.map((l, idx) =>
+                            idx === cIdx ? val : l
+                          ),
+                        },
+                      }))
+                    }
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-2">
+            <Label className="text-xs font-semibold">循环衔接渐进超负荷比率</Label>
+            <div className="grid gap-2 grid-cols-2 sm:grid-cols-4">
+              {new Array(Math.max(0, rules.cycleCount.value - 1))
+                .fill()
+                .map((_, cIdx) => (
+                  <div key={cIdx} className="space-y-1">
+                    <span className="text-[11px] text-muted-foreground block">
+                      {`循环${cIdx + 1}-循环${cIdx + 2}`}
+                    </span>
+                    <NumberField
+                      step={0.01}
+                      min={0}
+                      max={500}
+                      value={rules.cycleConnection.value[cIdx]}
+                      onChange={(val) =>
+                        setRules((prev) => ({
                           ...prev,
                           cycleConnection: {
                             ...prev.cycleConnection,
-                            value: prev.cycleConnection.value.map((g, idx) => {
-                              if (idx === cIdx) {
-                                g = valueAsNumber;
-                              }
-                              return g;
-                            }),
+                            value: prev.cycleConnection.value.map((g, idx) =>
+                              idx === cIdx ? val : g
+                            ),
                           },
-                        };
-                      })
-                    }
-                  >
-                    <NumberInputField />
-                    <NumberInputStepper>
-                      <NumberIncrementStepper />
-                      <NumberDecrementStepper />
-                    </NumberInputStepper>
-                  </NumberInput>
-                </VStack>
-              ))}
-            </FormControl>
-          </Flex>
-        </HStack>
-        <Button colorScheme="green" onClick={handler}>
-          Go!
-        </Button>
-      </Box>
+                        }))
+                      }
+                    />
+                  </div>
+                ))}
+            </div>
+          </div>
+        </div>
 
-      {/* <FormControl isInvalid={!verifyRuleHandler('oneRM')}>
-        <FormLabel>Week1 组数/次数</FormLabel>
-      </FormControl> */}
-    </VStack>
+        <div className="flex justify-end pt-2">
+          <Button onClick={handler}>计算训练计划 (Go!)</Button>
+        </div>
+      </CardContent>
+    </Card>
   );
 }

@@ -1,0 +1,16 @@
+{
+  "includeDirs": [
+    "Atlas/Bases/简单食堂.base",
+    "Atlas/Bases/Books in progress.base"
+  ],
+  "excludeDirs": [
+    "_Migration",
+    "Private",
+    "x/Templates",
+    "x/Hidden Templates",
+    "x/Excalidraw"
+  ],
+  "assetDirs": [
+    "x/Attachments"
+  ]
+}

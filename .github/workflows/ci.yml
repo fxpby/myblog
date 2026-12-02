@@ -1,6 +1,4 @@
-# GitHub Pages deployment workflow for Astro
-
-name: Deploy to GitHub Pages
+name: Build and deploy GitHub Pages
 
 on:
   push:
@@ -9,46 +7,49 @@ on:
     branches: [master]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  VAULT_DIR: content
+  OSS_UPLOAD: '0'
+  SITE_URL: https://fxpby.github.io
+  BASE_PATH: /myblog/
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
         with:
-          node-version: "20"
-          cache: "npm"
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Build
-        env:
-          DEPLOY_SERVER: deploygithub
-          BLOG_POST250416: ${{ secrets.BLOG_POST250416 }}
-          BLOG_POST250502: ${{ secrets.BLOG_POST250502 }}
-          BLOG_POST250507: ${{ secrets.BLOG_POST250507 }}
-          BLOG_POST250513: ${{ secrets.BLOG_POST250513 }}
-          BLOG_POST250519: ${{ secrets.BLOG_POST250519 }}
-          BLOG_POST250520: ${{ secrets.BLOG_POST250520 }}
-          BLOG_POST250521: ${{ secrets.BLOG_POST250521 }}
-          BLOG_POST250522: ${{ secrets.BLOG_POST250522 }}
-          BLOG_POST250525: ${{ secrets.BLOG_POST250525 }}
-          BLOG_POST250529: ${{ secrets.BLOG_POST250529 }}
-          BLOG_POST250604: ${{ secrets.BLOG_POST250604 }}
-          BLOG_POST250727: ${{ secrets.BLOG_POST250727 }}
-          BLOG_POST250801: ${{ secrets.BLOG_POST250801 }}
-          BLOG_POST250806: ${{ secrets.BLOG_POST250806 }}
-          BLOG_POST250824: ${{ secrets.BLOG_POST250824 }}
-          BLOG_POST250919: ${{ secrets.BLOG_POST250919 }}
-        run: npm run build-github
-
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v4
-        if: github.ref == 'refs/heads/master'
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npm run check:output
+      - uses: actions/upload-pages-artifact@v4
+        if: github.event_name != 'pull_request'
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Deploy GitHub Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

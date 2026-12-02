@@ -1,0 +1,11 @@
+---
+import Shell from '../layouts/Shell.astro';
+import { getVault } from '../lib/vault.mjs';
+import { renderMarkdown } from '../lib/markdown.mjs';
+import { recordDate } from '../lib/utils.mjs';
+const vault = getVault(); const notes = vault.notes.filter((note) => note.kind === 'status').sort((a,b) => recordDate(b).localeCompare(recordDate(a)));
+const groups = new Map();
+for (const note of notes) { const when=recordDate(note); const key = when.slice(0,7) || '日期未记录'; groups.set(key, [...(groups.get(key) || []), { ...note, when, html: await renderMarkdown(note.body, note, vault) }]); }
+function timestamp(value) { const date = new Date(value); return Number.isNaN(date.getTime()) ? '日期未记录' : new Intl.DateTimeFormat('zh-CN', { month: 'long', day: 'numeric', hour:'2-digit', minute:'2-digit', timeZone:'Asia/Shanghai' }).format(date); }
+---
+<Shell title="动态"><main id="main" class="status-main"><header class="page-heading"><p class="eyebrow">LITTLE MOMENTS, KEPT</p><h1>动态</h1><p>不用写成长篇。此刻的想法，也值得被记住。</p></header><div class="status-timeline">{[...groups].map(([month, rows]) => <section class="month-group"><h2>{month.length === 7 ? `${Number(month.slice(5))} 月` : month}<span>{month.slice(0,4)}</span></h2>{rows.map((note) => <article class="status-item"><span class="timeline-dot"></span><a class="status-date" href={note.href}>{timestamp(note.when)}</a><div class="status-card"><h3><a href={note.href}>{note.title}</a></h3><div class="prose status-body" set:html={note.html}/><button type="button" class="status-expand" data-status-expand aria-expanded="false" hidden>展开全文</button>{note.data.demo && <span class="demo-label">演示动态</span>}</div></article>)}</section>)}</div></main></Shell>

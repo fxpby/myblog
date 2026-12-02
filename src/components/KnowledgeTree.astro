@@ -1,0 +1,8 @@
+---
+import { escape as e } from '../lib/utils.mjs';
+const { topic, current = '' } = Astro.props;
+function render(folder) {
+  return folder.children.map((child) => `<details ${child.notes.some((note)=>note.path===current) || [...topic.folders.values()].some((desc)=>desc.path.startsWith(child.path+'/')&&desc.notes.some((note)=>note.path===current)) ? 'open' : ''}><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="${e(child.href)}">${e(child.title)}</a><span class="tree-count">${child.totalNotes}</span></summary><div class="tree-children">${render(child)}</div></details>`).join('') + folder.notes.map((note)=>`<a class="tree-note ${note.path===current?'is-current':''}" href="${e(note.href)}" ${note.path===current?'aria-current="page"':''}><span>·</span>${e(note.title)}</a>`).join('');
+}
+---
+<nav class="note-tree" aria-label={`${topic.title}专栏目录`} set:html={render(topic.root)}/>

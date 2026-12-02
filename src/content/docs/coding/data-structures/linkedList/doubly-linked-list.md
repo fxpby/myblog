@@ -1,4 +1,0 @@
----
-title: "doubly linked list"
----
-

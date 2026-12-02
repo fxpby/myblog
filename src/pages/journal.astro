@@ -1,0 +1,10 @@
+---
+import Shell from '../layouts/Shell.astro';
+import { getVault } from '../lib/vault.mjs';
+import { journalEntries } from '../lib/navigation.mjs';
+import { kindLabels } from '../lib/utils.mjs';
+const entries=journalEntries(getVault());
+const years=[...new Set(entries.map((item)=>item.year))];
+const filters=[['all','全部'],['status','片段'],['essay','文章'],['daily','公开日记'],['monthly','月度回顾'],['yearly','年度回顾']];
+---
+<Shell title="记录"><main id="main" class="status-main"><header class="page-heading"><p class="eyebrow">LIFE, IN DIFFERENT SCALES</p><h1>记录</h1><p>一天的一点发现，一个月的回望，一年的变化。只留下愿意公开的部分。</p></header><section data-journal><div class="journal-filters" role="group" aria-label="记录类型">{filters.map(([kind,label])=><button data-journal-kind={kind} aria-pressed={kind==='all'}>{label}<span>{kind==='all'?entries.length:entries.filter((item)=>item.note.kind===kind).length}</span></button>)}</div><div class="status-timeline">{years.map((year)=><section class="month-group" data-journal-group><h2>{year}</h2>{entries.filter((item)=>item.year===year).map((item)=><article class="status-item" data-journal-item data-kind={item.note.kind}><span class="timeline-dot"></span><div class="journal-meta"><span>{item.label}</span><span class="tag">{kindLabels[item.note.kind]}</span></div><div class="status-card"><h3><a href={item.note.href}>{item.note.title}</a></h3><p class="journal-excerpt">{item.note.summary}</p><a class="journal-read" href={item.note.href}>阅读记录</a>{item.note.data.demo&&<span class="demo-label">演示记录</span>}</div></article>)}</section>)}</div><div class="empty-state" data-journal-empty hidden>这类公开记录暂时还是空白。</div></section><p class="sample-caption">“片段”和“文章”暂时兼容原有动态、随笔。Calendar 的日／月／年记录保持独立，栏目命名仍可调整。</p></main></Shell>
