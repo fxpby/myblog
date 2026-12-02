@@ -1,0 +1,45 @@
+name: Deploy to personal server
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: personal-server-production
+  cancel-in-progress: false
+
+env:
+  VAULT_DIR: content
+  OSS_UPLOAD: '0'
+  SITE_URL: https://serendipityhaven.com
+  BASE_PATH: /
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npm run check:output
+      - name: Upload static site to existing server
+        if: github.ref == 'refs/heads/master'
+        uses: easingthemes/ssh-deploy@v6.0.1
+        with:
+          SSH_PRIVATE_KEY: ${{ secrets.PRIVATE_KEY }}
+          REMOTE_HOST: '150.158.100.135'
+          REMOTE_USER: root
+          REMOTE_PORT: '22'
+          SOURCE: dist/
+          TARGET: /home/webapps/myblog/
+          ARGS: '-rltz --delete-delay --chmod=D755,F644'
+          EXCLUDE: '/.well-known/'

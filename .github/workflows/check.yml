@@ -1,14 +1,21 @@
 name: Validate local rebuild
+permissions:
+  contents: read
 on:
   workflow_dispatch:
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      VAULT_DIR: content
+      OSS_UPLOAD: '0'
+      SITE_URL: https://serendipityhaven.com
+      BASE_PATH: /
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: "24"
           cache: npm
       - run: npm ci
       - run: npm test

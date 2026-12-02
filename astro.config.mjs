@@ -7,6 +7,7 @@ import { prepareAssets } from './src/lib/vault.mjs';
 
 export default defineConfig({
   site: site.url,
+  base: site.base,
   output: 'static',
   trailingSlash: 'always',
   integrations: [react()],

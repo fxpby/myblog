@@ -116,7 +116,7 @@ npm run precommit -- --no-upload
 | `npm run check:output`   | 检查构建后的页面、搜索数据和内部链接     |
 | `npm run preview`        | 本地预览构建结果                         |
 
-构建结果位于 `dist/`，可交给静态站点托管服务。仓库目前提供手动触发的 GitHub Actions 验证流程，推送不会自动部署。
+构建结果位于 `dist/`。合并到 `master` 后，GitHub Actions 分别构建并部署 GitHub Pages（`/myblog/`）与个人服务器（域名根目录）；PR 只验证、不部署。首次设置见 [部署说明](docs/部署说明.md)。
 
 ## 技术栈
 
@@ -152,6 +152,7 @@ myblog/
 - [写作指南](vault-kit/写作指南.md)：目录、笔记类型与模板使用。
 - [简单食堂](vault-kit/食堂指南.md)：餐食和饮品的属性、照片与集合视图。
 - [提交前检查](docs/提交前检查.md)：同步脚本、构建验证和 Git 提交范围。
+- [部署说明](docs/部署说明.md)：GitHub Pages、个人服务器、域名与路径配置。
 - [图片优化与 OSS](docs/图片优化与OSS.md)：压缩参数、对象映射与图片撤回。
 - [创建日期回填](docs/创建日期回填说明.md)：从旧博客 Git 历史恢复笔记时间的规则与记录。
 - [旧博客迁移](docs/迁移说明.md)：历史内容、旧网址与兼容处理。

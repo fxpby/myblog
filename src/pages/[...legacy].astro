@@ -1,9 +1,11 @@
 ---
 import { getVault } from '../lib/vault.mjs';
+import { site } from '../../site.config.mjs';
+import { withBase } from '../lib/paths.mjs';
 export function getStaticPaths() {
   return getVault().notes.filter(note=>note.data.legacy_path).map(note=>({
     params:{legacy:note.data.legacy_path},props:{href:note.href},
   }));
 }
-return Astro.redirect(Astro.props.href,301);
+return Astro.redirect(withBase(Astro.props.href, site.base),301);
 ---

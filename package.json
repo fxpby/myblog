@@ -40,6 +40,7 @@
     "mermaid": "11.12.2",
     "react": "19.2.3",
     "react-dom": "19.2.3",
+    "parse5": "8.1.1",
     "rehype-katex": "7.0.1",
     "rehype-stringify": "10.0.1",
     "remark-gfm": "4.0.1",

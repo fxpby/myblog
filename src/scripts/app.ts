@@ -1,5 +1,7 @@
 const escape = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]!));
 import { bindLocalGraphs } from './local-graph';
+import { withBase } from '../lib/paths.mjs';
+const basePath = import.meta.env.BASE_URL;
 bindLocalGraphs();
 const navMenus = [...document.querySelectorAll<HTMLElement>('[data-nav-menu]')];
 for (const menu of navMenus) {
@@ -144,7 +146,7 @@ if ('IntersectionObserver' in window) {
 
 type SearchRecord = { id: string; title: string; href: string; summary: string; kind: string; tags: string[]; keywords: string[] };
 let recordsPromise: Promise<SearchRecord[]>;
-const records = () => recordsPromise ||= fetch('/search.json').then((response) => { if (!response.ok) throw new Error('搜索索引不可用'); return response.json(); });
+const records = () => recordsPromise ||= fetch(withBase('/search.json', basePath)).then((response) => { if (!response.ok) throw new Error('搜索索引不可用'); return response.json(); });
 const dialog = document.getElementById('search-dialog') as HTMLDialogElement;
 const searchInput = document.getElementById('global-search') as HTMLInputElement;
 const searchKind = document.getElementById('search-kind') as HTMLSelectElement;
@@ -165,8 +167,8 @@ async function search() {
     const all = await records(); let found: SearchRecord[] = [];
     if (!import.meta.env.DEV) {
       try {
-        const moduleUrl = '/pagefind/pagefind.js';
-        pagefindPromise ||= import(/* @vite-ignore */ moduleUrl);
+        const moduleUrl = withBase('/pagefind/pagefind.js', basePath);
+        pagefindPromise ||= import(/* @vite-ignore */ moduleUrl).then(async (module) => { await module.options({ baseUrl: basePath }); return module; });
         const pagefind = await pagefindPromise;
         const matches = await pagefind.search(query,kind === 'all' ? {} : { filters: { kind } });
         const data = await Promise.all(matches.results.slice(0,18).map((match: any) => match.data()));

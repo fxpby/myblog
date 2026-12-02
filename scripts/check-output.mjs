@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { getVault } from '../src/lib/vault.mjs';
+import { site } from '../site.config.mjs';
+import { withBase, withoutBase } from '../src/lib/paths.mjs';
 const root=path.resolve('dist');
 const files=[];
 function walk(dir){ for(const item of fs.readdirSync(dir,{withFileTypes:true})){ const file=path.join(dir,item.name);if(item.isDirectory())walk(file);else files.push(file); } }
@@ -15,7 +17,9 @@ for(const file of html){
     const value=match[1].replaceAll('&amp;','&');if(!value.startsWith('/')||value.startsWith('//'))continue;
     const url=new URL(value,'http://localhost');
     let destination;
-    try{destination=path.join(root,decodeURIComponent(url.pathname));}catch{errors.push(`${file}: invalid URL`);continue;}
+    const localPath=withoutBase(url.pathname,site.base);
+    if(site.base!=='/' && localPath===url.pathname){errors.push(`${path.relative(root,file)}: URL outside BASE_PATH ${value}`);continue;}
+    try{destination=path.join(root,decodeURIComponent(localPath));}catch{errors.push(`${file}: invalid URL`);continue;}
     if(fs.existsSync(destination)&&fs.statSync(destination).isDirectory())destination=path.join(destination,'index.html');
     if(!fs.existsSync(destination)){errors.push(`${path.relative(root,file)}: ${value}`);continue;}
     if(url.hash&&destination.endsWith('.html')){
@@ -34,6 +38,7 @@ const search=JSON.parse(fs.readFileSync(path.join(root,'search.json'),'utf8'));
 assert.equal(search.length,getVault().notes.length);
 assert.equal(JSON.stringify(search).includes('只有本地知道'),false);
 assert.ok(search.every((record)=>record.id && !Object.hasOwn(record,'path')));
+assert.deepEqual(search.map(record=>record.href).sort(),getVault().notes.map(note=>withBase(note.href,site.base)).sort(),'搜索结果必须使用当前部署路径');
 const guide=getVault().notes.find((note)=>note.title==='浏览器专栏导览');
 if(guide){
   const file=path.join(root,decodeURIComponent(guide.href),'index.html');

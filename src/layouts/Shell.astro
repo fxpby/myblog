@@ -2,6 +2,7 @@
 import { site } from '../../site.config.mjs';
 import Icon from '../components/Icon.astro';
 import ThemeSwitcher from '../components/ThemeSwitcher.tsx';
+import { withBase, withoutBase } from '../lib/paths.mjs';
 import { getVault } from '../lib/vault.mjs';
 import { primaryNavigation } from '../../navigation.config.mjs';
 import '../styles/local-graph.css';
@@ -10,7 +11,8 @@ import '../styles/navigation.css';
 import 'katex/dist/katex.min.css';
 
 const { title, description = site.description, wide = false, pageClass = '' } = Astro.props;
-const current = Astro.url.pathname;
+const current = withoutBase(Astro.url.pathname, site.base);
+const homeUrl = new URL(withBase('/', site.base), site.url).href;
 const year = new Date().getFullYear();
 const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, '');
 const nav = primaryNavigation(getVault());
@@ -94,7 +96,7 @@ const active = (item: { href: string; items: { href: string }[] }) =>
     <div class:list={['page-shell', { 'page-wide': wide }]}><slot/></div>
     <footer class="site-footer">
       <div class="footer-main">
-        <p class="footer-copyright">Copyright © {year} {site.title} <a href={site.url}>serendipityhaven.com</a><span class="footer-note">慢慢记录，自有回声。</span></p>
+        <p class="footer-copyright">Copyright © {year} {site.title} <a href={homeUrl}>serendipityhaven.com</a><span class="footer-note">慢慢记录，自有回声。</span></p>
         <nav class="footer-links" aria-label="页脚导航">
           <a href={`${baseUrl}/collections/`}>全部集合</a>
           <a href={`${baseUrl}/rss.xml`}>RSS</a>
