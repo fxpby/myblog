@@ -14,6 +14,7 @@
     "inspect": "node scripts/prepare.mjs --inspect",
     "start": "npm run dev",
     "check:output": "node scripts/check-output.mjs",
+    "check:deployment": "node scripts/check-deployment.mjs",
     "export:content": "node scripts/export-content.mjs",
     "check:content": "node scripts/check-content.mjs",
     "precommit": "node scripts/precommit.mjs",

@@ -43,3 +43,6 @@ jobs:
           TARGET: /home/webapps/myblog/
           ARGS: '-rltz --delete-delay --chmod=D755,F644'
           EXCLUDE: '/.well-known/'
+      - name: Verify live homepage and note routes
+        if: github.ref == 'refs/heads/master'
+        run: npm run check:deployment
