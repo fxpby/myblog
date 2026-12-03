@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="zh-CN" data-color-theme="vercel"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="1. 背景 现代人谁没有记录文字的习惯呢，那么笔记类应用就是人手必备的存在了 市面上笔记类应用那么多，选择哪个合适呢，这个结果肯定是因人而异的，每个人的使用偏好不同 笔者属于又菜又爱玩的那种，之前浅浅尝试过语雀、notion、trilium、appflowy、memos 等等，折"><meta name="theme-color" content="#fcfcfc"><title>obsidian 同步方案 · 邂逅大大小小陆</title><link rel="icon" href="/myblog/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="邂逅大大小小陆" href="/myblog/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Merriweather:wght@400;700&amp;family=Montserrat:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap"><script>
+      try {
+        var validThemes = ['vercel', 'sunset-horizon', 'supabase', 'zen'];
+        var colorTheme = localStorage.getItem('site-color-theme') || 'vercel';
+        if (validThemes.indexOf(colorTheme) === -1) colorTheme = 'vercel';
+        var mode = localStorage.getItem('site-color-mode') || 'system';
+        var isDark = mode === 'dark' || (mode !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.colorTheme = colorTheme;
+        document.documentElement.classList.toggle('dark', isDark);
+        document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+      } catch {
+        document.documentElement.dataset.colorTheme = 'vercel';
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script><link rel="stylesheet" href="/myblog/_astro/_slug_.Cu5CulOF.css"></head> <body class="reader-page wide-page"> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header"> <div class="header-inner"> <a href="/myblog/" class="brand" aria-label="邂逅大大小小陆首页"> <span class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-9-1-16 2-16 9a7 7 0 0 0 7 7c7 0 10-7 9-16ZM4 20 15 9"></path></svg></span> <span>邂逅大大小小陆<small>数字花园</small></span> </a> <nav class="desktop-nav" aria-label="主导航"> <div class="nav-menu" data-nav-menu=""> <a href="/myblog/knowledge/">知识库</a> <button type="button" class="nav-expand" data-nav-toggle="" aria-expanded="false" aria-label="展开知识库栏目"> <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"> <path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </button> <div class="nav-panel" data-nav-panel="" hidden=""> <a href="/myblog/knowledge/programming/">编程</a><a href="/myblog/knowledge/ai/">AI</a><a href="/myblog/knowledge/training/">锻炼</a><a href="/myblog/knowledge/nutrition/">营养科学</a><a href="/myblog/knowledge/music/">基础乐理</a><a href="/myblog/knowledge/tools/">工具</a> </div> </div><div class="nav-menu" data-nav-menu=""> <a href="/myblog/library/books/">书影音</a> <button type="button" class="nav-expand" data-nav-toggle="" aria-expanded="false" aria-label="展开书影音栏目"> <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"> <path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </button> <div class="nav-panel" data-nav-panel="" hidden=""> <a href="/myblog/library/books/">书架</a><a href="/myblog/library/movies/">影视</a> </div> </div><div class="nav-menu" data-nav-menu=""> <a href="/myblog/collections/">生活</a> <button type="button" class="nav-expand" data-nav-toggle="" aria-expanded="false" aria-label="展开生活栏目"> <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"> <path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </button> <div class="nav-panel" data-nav-panel="" hidden=""> <a href="/myblog/collections/kitchen/">简单食堂</a><a href="/myblog/collections/">全部集合</a> </div> </div><div class="nav-menu" data-nav-menu=""> <a href="/myblog/journal/">记录</a> <button type="button" class="nav-expand" data-nav-toggle="" aria-expanded="false" aria-label="展开记录栏目"> <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"> <path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </button> <div class="nav-panel" data-nav-panel="" hidden=""> <a href="/myblog/journal/">时间线</a><a href="/myblog/essays/">随笔</a><a href="/myblog/status/">动态</a><a href="/myblog/journal/?kind=monthly">月度回顾</a><a href="/myblog/journal/?kind=yearly">年度回顾</a> </div> </div> </nav> <div class="header-actions"> <button type="button" class="search-trigger" data-open-search="" aria-label="搜索全站"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm5-1 5 5"></path></svg> <span>搜索</span> <kbd>⌘K</kbd> </button> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="2OF7T" prefix="r1" component-url="/myblog/_astro/ThemeSwitcher.DATM21Cy.js" component-export="default" renderer-url="/myblog/_astro/client.GkUisnFz.js" props="{}" ssr="" client="load" opts="{&quot;name&quot;:&quot;ThemeSwitcher&quot;,&quot;value&quot;:true}" await-children=""><button data-slot="dropdown-menu-trigger" class="inline-flex items-center justify-center whitespace-nowrap transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] active:scale-[0.98] cursor-pointer border hover:text-accent-foreground has-[&gt;svg]:px-2.5 h-8 gap-2 rounded-full border-border/75 bg-background/80 px-3 text-xs font-medium shadow-none hover:bg-accent/70" aria-label="切换主题与明暗模式" data-theme-switcher="true" type="button" id="radix-_r1R_0_" aria-haspopup="menu" aria-expanded="false" data-state="closed"><span class="flex items-center gap-1" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette size-3.5 text-muted-foreground" aria-hidden="true"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"></path><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle></svg></span><span class="hidden sm:inline max-w-[96px] truncate">主题</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-3.5 text-muted-foreground opacity-70" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><!--astro:end--></astro-island> <button type="button" class="icon-button mobile-menu" data-menu-toggle="" aria-label="展开导航" aria-expanded="false"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </button> </div> </div> <nav class="mobile-nav" data-mobile-nav="" aria-label="移动端导航" hidden=""> <div class="mobile-nav-group"> <a href="/myblog/knowledge/">知识库</a> <div><a href="/myblog/knowledge/programming/">编程</a><a href="/myblog/knowledge/ai/">AI</a><a href="/myblog/knowledge/training/">锻炼</a><a href="/myblog/knowledge/nutrition/">营养科学</a><a href="/myblog/knowledge/music/">基础乐理</a><a href="/myblog/knowledge/tools/">工具</a></div> </div><div class="mobile-nav-group"> <a href="/myblog/library/books/">书影音</a> <div><a href="/myblog/library/books/">书架</a><a href="/myblog/library/movies/">影视</a></div> </div><div class="mobile-nav-group"> <a href="/myblog/collections/">生活</a> <div><a href="/myblog/collections/kitchen/">简单食堂</a><a href="/myblog/collections/">全部集合</a></div> </div><div class="mobile-nav-group"> <a href="/myblog/journal/">记录</a> <div><a href="/myblog/journal/">时间线</a><a href="/myblog/essays/">随笔</a><a href="/myblog/status/">动态</a><a href="/myblog/journal/?kind=monthly">月度回顾</a><a href="/myblog/journal/?kind=yearly">年度回顾</a></div> </div> </nav> </header> <div class="page-shell page-wide"> <main id="main" class="reader-layout"> <aside class="file-sidebar" data-file-tree=""><div class="sidebar-heading"><a href="/myblog/knowledge/tools/"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5V3Zm9 0v5h5M8 12h8M8 16h6"></path></svg>工具</a><span>1</span></div><nav class="note-tree" aria-label="工具专栏目录"><details open=""><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="/myblog/knowledge/tools/obsidian/">Obsidian</a><span class="tree-count">1</span></summary><div class="tree-children"><a class="tree-note is-current" href="/myblog/notes/tools/obsidian/obsidian%E5%90%8C%E6%AD%A5%E6%96%B9%E6%A1%88/" aria-current="page"><span>·</span>obsidian 同步方案</a></div></details></nav><a class="context-switch" href="/myblog/knowledge/">浏览其他知识主题</a></aside> <div class="reader-content"> <button class="file-toggle text-button" data-file-toggle="" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>浏览当前栏目</button> <nav class="breadcrumbs" aria-label="当前位置"><a href="/myblog/knowledge/">知识库</a><span>/</span><a href="/myblog/knowledge/tools/">工具</a><span>/</span><a href="/myblog/knowledge/tools/obsidian/">Obsidian</a></nav> <article data-pagefind-body="" data-pagefind-filter="kind:note"> <header class="article-header"><div class="article-tags"><span class="content-kind">知识笔记</span></div><h1 data-pagefind-meta="title">obsidian 同步方案</h1><div class="article-meta"><span>2025.09.22</span><span>5 分钟阅读</span></div></header> <div class="prose"><h2 id="1-背景">1. 背景</h2>
+<p>现代人谁没有记录文字的习惯呢，那么笔记类应用就是人手必备的存在了</p>
+<p>市面上笔记类应用那么多，选择哪个合适呢，这个结果肯定是因人而异的，每个人的使用偏好不同</p>
+<p>笔者属于又菜又爱玩的那种，之前浅浅尝试过语雀、notion、trilium、appflowy、memos 等等，折腾尝试也是个快乐的过程，当然最重要的还是笔记内容本身吧...</p>
+<p>自己对这类应用的最基本要求有三（四）点</p>
+<ol>
+<li>数据私有</li>
+<li>版本控制</li>
+<li>多端使用（Mac&amp;Windows&amp;iOS&amp;Android）</li>
+<li>尽量别花钱了...（服务器/硬件/OSS 不算，指订阅）</li>
+</ol>
+<p>obsidian 这个黑曜石很热门，一直没用过，这就想试试了，看了些教程说明试用后，面临的第一个问题就是<code>数据同步</code>，于是开始了调研踩坑致郁之路...记录一下</p>
+<h2 id="2-主流同步方案对比">2. 主流同步方案对比</h2>
+<h3 id="21-方案一官方同步">2.1 方案一：官方同步</h3>
+<h4 id="211-同步原理">2.1.1 同步原理</h4>
+<p>各端笔记通过官方服务器，转发给其他设备</p>
+<h4 id="212-常见实现方式">2.1.2 常见实现方式</h4>
+<p>官方同步</p>
+<h4 id="213-优点">2.1.3 优点</h4>
+<ul>
+<li>稳定</li>
+<li>简单</li>
+<li>版本控制</li>
+</ul>
+<h4 id="214-缺点">2.1.4 缺点</h4>
+<p>收费（5 美元/月）</p>
+<h4 id="215-小结">2.1.5 小结</h4>
+<p>无上手难度，安全稳定无坑无问题，土豪请随意</p>
+<h3 id="22-方案二云盘同步">2.2 方案二：云盘同步</h3>
+<h4 id="221-同步原理">2.2.1 同步原理</h4>
+<ul>
+<li>各端笔记在第三方插件的配合下，上传到云盘</li>
+<li>其他设备从云盘下载并更新本地文件</li>
+</ul>
+<h4 id="222-常见实现方式">2.2.2 常见实现方式</h4>
+<ul>
+<li>坚果云</li>
+<li>onedrive</li>
+<li>iCloud</li>
+</ul>
+<h4 id="223-优点">2.2.3 优点</h4>
+<ul>
+<li>免费</li>
+<li>版本控制</li>
+</ul>
+<h4 id="224-缺点">2.2.4 缺点</h4>
+<ul>
+<li>上传下载流量限制（可能会导致文件数据异常）</li>
+<li>存储容量限制</li>
+</ul>
+<h4 id="225-小结">2.2.5 小结</h4>
+<p>云盘这个有免费的倒是，但是有看到很多帖子提到上传下载流量限制会导致数据出问题的</p>
+<p>数据永远最重要，这个问题个人主观觉得还是蛮致命的吧，看个人考虑了，笔者不采纳</p>
+<h3 id="23-方案三-自建存储">2.3 方案三： 自建存储</h3>
+<h4 id="231-同步原理">2.3.1 同步原理</h4>
+<ul>
+<li>各端笔记在第三方插件的配合下，上传到私有储存空间</li>
+<li>其他设备从私有空间下载并更新本地文件</li>
+</ul>
+<h4 id="232-常见实现方式">2.3.2 常见实现方式</h4>
+<ul>
+<li>本地 NAS</li>
+<li>云 OSS</li>
+</ul>
+<h4 id="233-优点">2.3.3 优点</h4>
+<ul>
+<li>零成本</li>
+<li>低成本</li>
+</ul>
+<h4 id="234-缺点">2.3.4 缺点</h4>
+<ul>
+<li>硬件 or 买服务</li>
+<li>有学习成本</li>
+</ul>
+<h4 id="235-小结">2.3.5 小结</h4>
+<p>适合 NAS 玩家和程序员</p>
+<p>笔者莫得 NAS</p>
+<p>手头有在用的云 OSS 服务，这样的话考虑到流量，需要所有图片转图床链接，看起来是 OK 的，但仍需考虑版本控制场景，产生额外心智负担，git 的话手机端不方便，故暂不考虑</p>
+<h3 id="24-方案四代码托管平台">2.4 方案四：代码托管平台</h3>
+<h4 id="241-同步原理">2.4.1 同步原理</h4>
+<ul>
+<li>各端笔记在第三方插件的配合下，将文件差异推送到托管平台</li>
+<li>其他设备从托管平台拉取文件差异后，更新本地文件</li>
+</ul>
+<h4 id="242-常见实现方式">2.4.2 常见实现方式</h4>
+<ul>
+<li>github</li>
+<li>gitee</li>
+</ul>
+<h4 id="243-优点">2.4.3 优点</h4>
+<ul>
+<li>免费</li>
+<li>版本控制</li>
+</ul>
+<h4 id="244-缺点">2.4.4 缺点</h4>
+<ul>
+<li>存储容量限制</li>
+</ul>
+<h4 id="245-小结">2.4.5 小结</h4>
+<p>适合程序员</p>
+<p>这个方式，其实就是变相把 GitHub 当网盘使了，但是有了最好的版本控制。不过这个版本控制是手动的，移动设备也是不方便，整体看还是不优雅的</p>
+<h3 id="25-方案五点对点同步">2.5 方案五：点对点同步</h3>
+<h4 id="251-同步原理">2.5.1 同步原理</h4>
+<ul>
+<li>各端笔记在同步软件的配合下将笔记文件直接转发给局域网内经过认证的设备</li>
+</ul>
+<h4 id="252-常见实现方式">2.5.2 常见实现方式</h4>
+<ul>
+<li>Syncthing</li>
+<li>remotely-save</li>
+<li>self-hosted liveSync</li>
+</ul>
+<h4 id="253-优点">2.5.3 优点</h4>
+<ul>
+<li>免费</li>
+<li>无流量容量限制</li>
+<li>版本控制</li>
+</ul>
+<h4 id="254-缺点">2.5.4 缺点</h4>
+<ul>
+<li>公网同步问题</li>
+<li>iOS 支持不好</li>
+</ul>
+<h4 id="255-小结">2.5.5 小结</h4>
+<p>笔者是 iOS 用户，所以先把不支持 iOS 的都排除掉，搜到了个 <code>self-hosted liveSync</code> 插件，然后就开始了轻微致郁的踩坑部署之旅</p>
+<p>这个插件网上教程很少，官网文档结合能查到的教程折腾蛮久最终是部署好了。</p>
+<p>但是使用上多设备数据同步是有问题的，无奈了，浅浅记录一下部署流程吧，按照这个走肯定能部署成功的</p>
+<h2 id="3-self-hosted-livesync-部署流程">3. <code>self-hosted liveSync</code> 部署流程</h2>
+<h3 id="31-部署-couchdb-数据库">3.1 部署 CouchDB 数据库</h3>
+<p>docker-compose 配置:</p>
+<div class="code-wrap"><div class="code-toolbar"><span>yml</span><button type="button" data-copy-code="">复制</button></div><pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">services</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">  couchdb</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">    image</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">couchdb:latest</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">    container_name</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">couchdb-for-ols</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">    user</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">5984:5984</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">    environment</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">COUCHDB_USER=user_name</span><span style="color:#6A737D;--shiki-dark:#6A737D"> # 账号</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">COUCHDB_PASSWORD=passport</span><span style="color:#6A737D;--shiki-dark:#6A737D"> # 密码</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">    volumes</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">./couchdb-data:/opt/couchdb/data</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">./couchdb-etc:/opt/couchdb/etc/local.d</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">    ports</span><span style="color:#24292E;--shiki-dark:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#24292E;--shiki-dark:#E1E4E8">      - </span><span style="color:#032F62;--shiki-dark:#9ECBFF">5984:5984</span></span>
+<span class="line"><span style="color:#22863A;--shiki-dark:#85E89D">    restart</span><span style="color:#24292E;--shiki-dark:#E1E4E8">: </span><span style="color:#032F62;--shiki-dark:#9ECBFF">unless-stopped</span></span></code></pre></div>
+<p>然后有很重要的一步，就是创建挂载目录修改权限，否则 couchDB 无法读写</p>
+<div class="code-wrap"><div class="code-toolbar"><span>bash</span><button type="button" data-copy-code="">复制</button></div><pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">mkdir</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -p</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ./couchdb-data</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ./couchdb-etc</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">sudo</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> chown</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -R</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> 5984:5984</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ./couchdb-data</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> ./couchdb-etc</span></span></code></pre></div>
+<p>拉取运行容器</p>
+<div class="code-wrap"><div class="code-toolbar"><span>bash</span><button type="button" data-copy-code="">复制</button></div><pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">docker-compose</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> up</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -d</span></span></code></pre></div>
+<p>执行完成后就可以通过 <code>http://ip:5984/_utils</code> 访问数据库了</p>
+<h3 id="32-初始化数据库">3.2 初始化数据库</h3>
+<p>官方的一键脚本</p>
+<div class="code-wrap"><div class="code-toolbar"><span>bash</span><button type="button" data-copy-code="">复制</button></div><pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># 添加环境变量</span></span>
+<span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> hostname</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">localhost:5984</span></span>
+<span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># 之前 docker-compose.yml 配置里设置的账号密码</span></span>
+<span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> username</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">user_name</span></span>
+<span class="line"><span style="color:#D73A49;--shiki-dark:#F97583">export</span><span style="color:#24292E;--shiki-dark:#E1E4E8"> password</span><span style="color:#D73A49;--shiki-dark:#F97583">=</span><span style="color:#24292E;--shiki-dark:#E1E4E8">passport</span></span>
+<span class="line"><span style="color:#6A737D;--shiki-dark:#6A737D"># 执行脚本</span></span>
+<span class="line"><span style="color:#6F42C1;--shiki-dark:#B392F0">curl</span><span style="color:#005CC5;--shiki-dark:#79B8FF"> -s</span><span style="color:#032F62;--shiki-dark:#9ECBFF"> https://raw.githubusercontent.com/vrtmrz/obsidian-livesync/main/utils/couchdb/couchdb-init.sh</span><span style="color:#D73A49;--shiki-dark:#F97583"> |</span><span style="color:#6F42C1;--shiki-dark:#B392F0"> bash</span></span></code></pre></div>
+<p>结果如下时，初始化完成</p>
+<div class="code-wrap"><div class="code-toolbar"><span>txt</span><button type="button" data-copy-code="">复制</button></div><pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>-- Configuring CouchDB by REST APIs... --&gt;</span></span>
+<span class="line"><span>{"ok":true}</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>""</span></span>
+<span class="line"><span>&lt;-- Configuring CouchDB by REST APIs Done!</span></span></code></pre></div>
+<ul>
+<li>进入 <a href="http://ip:5894/%5C_utils">http://ip:5894/\_utils</a> 并输入账号密码登入</li>
+<li>进入 <code>Databases</code>，点击<code>Create Database</code>创建一个数据库，名称随便起，比如<code>obsidian-notes</code></li>
+<li><code>Partitioning</code>分区选择第一个<code>Non-partitioned</code></li>
+</ul>
+<h3 id="33-配置-nginx-反向代理">3.3 配置 nginx 反向代理</h3>
+<p>移动端需要 SSL 证书，仅局域网电脑端可以跳过此步骤</p>
+<p>nginx 配置如下：</p>
+<div class="code-wrap"><div class="code-toolbar"><span>conf</span><button type="button" data-copy-code="">复制</button></div><pre class="shiki shiki-themes github-light github-dark" style="background-color:#fff;--shiki-dark-bg:#24292e;color:#24292e;--shiki-dark:#e1e4e8" tabindex="0"><code><span class="line"><span>server {</span></span>
+<span class="line"><span>    listen 80;</span></span>
+<span class="line"><span>    server_name 反代域名;</span></span>
+<span class="line"><span>    return 301 https://$host$request_uri;</span></span>
+<span class="line"><span>}</span></span>
+<span class="line"><span>server {</span></span>
+<span class="line"><span>    listen 443 ssl http2;</span></span>
+<span class="line"><span>    server_name 反代域名;</span></span>
+<span class="line"><span>    ssl_certificate 证书路径;</span></span>
+<span class="line"><span>    ssl_certificate_key 密钥路径;</span></span>
+<span class="line"><span>    location / {</span></span>
+<span class="line"><span>        proxy_pass http://127.0.0.1:5984;</span></span>
+<span class="line"><span>        proxy_redirect off;</span></span>
+<span class="line"><span>        proxy_buffering off;</span></span>
+<span class="line"><span>        proxy_set_header Host $host;</span></span>
+<span class="line"><span>        proxy_set_header X-Real-IP $remote_addr;</span></span>
+<span class="line"><span>        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;</span></span>
+<span class="line"><span>        proxy_set_header X-Forwarded-Proto $scheme;</span></span>
+<span class="line"><span>    }</span></span>
+<span class="line"><span>    client_max_body_size 0;</span></span>
+<span class="line"><span>}</span></span></code></pre></div>
+<h3 id="34-obsidian-客户端-self-hosted-livesync-插件设置">3.4 Obsidian 客户端 Self-hosted Livesync 插件设置</h3>
+<ol>
+<li>社区下载 <code>Self-hosted Livesync</code> 插件并启用，可切换一下中文语言</li>
+<li>点击卫星按钮进入远程配置</li>
+</ol>
+<ul>
+<li>远程类型：<code>CouchDB</code></li>
+<li>服务器 URI：<code>https://反代的域名</code>（使用移动端同步）或 <code>http://ip:5984</code>（只在局域网内使用且仅使用电脑端同步）</li>
+<li>用户名：<code>CouchDB</code> 账号</li>
+<li>密码：<code>CouchDB</code> 密码</li>
+<li>数据库名称：创建的 <code>CouchDB</code> 数据库名称如 <code>obsidian-notes</code></li>
+<li>点击测试数据库连接，出现 <code>Connect to</code> 数据库名称，则连接成功</li>
+<li>再点击 <code>check</code> 检查按钮，全是绿勾则成功，有错误就选择 <code>fix</code> 修正</li>
+<li><code>Property Encryption</code> 设置密码，开启端对端加密</li>
+<li>切换到同步设置，选择同步模式 <code>LiveSync</code>，即实时同步</li>
+</ul>
+<p>至此配置完成，不过就算这样也建议使用 <code>git</code> 来控制维护版本，而不是完全依赖 <code>livesync</code>，毕竟数据第一位</p>
+<h2 id="4-方案总结一览">4. 方案总结一览</h2>
+<table>
+<thead>
+<tr>
+<th>方案名称</th>
+<th>同步原理</th>
+<th>常见实现方式</th>
+<th>优点</th>
+<th>缺点</th>
+<th>上手难度</th>
+<th>适合群体</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>官方同步</td>
+<td>各端笔记通过官方服务器，转发给其他设备</td>
+<td>官方同步</td>
+<td>稳定/ 简单/ 版本控制</td>
+<td>收费（5 美元/月）</td>
+<td>⭐</td>
+<td>有钱用户</td>
+<td>无上手难度，安全稳定无坑无问题，土豪请随意</td>
+</tr>
+<tr>
+<td>云盘同步</td>
+<td>各端笔记在第三方插件的配合下，上传到云盘/其他设备从云盘下载并更新本地文件</td>
+<td>坚果云/ OneDrive/ iCloud</td>
+<td>免费/ 版本控制</td>
+<td>上传下载流量限制/ 存储容量限制</td>
+<td>⭐⭐</td>
+<td>网盘用户 / 苹果用户</td>
+<td>上传下载流量限制可能会导致数据异常</td>
+</tr>
+<tr>
+<td>自建存储</td>
+<td>各端笔记在第三方插件的配合下，上传到私有储存空间/其他设备从私有空间下载并更新本地文件</td>
+<td>本地 NAS/ 云 OSS</td>
+<td>零成本/ 低成本</td>
+<td>需购买 / 租用硬件/ 有学习成本</td>
+<td>⭐⭐⭐⭐</td>
+<td>NAS 用户 / 程序员</td>
+<td>适合 NAS 玩家和程序员；若使用云 OSS 服务，需将图片转图床链接；版本控制有额外心智负担虑</td>
+</tr>
+<tr>
+<td>代码托管平台</td>
+<td>各端笔记在第三方插件的配合下，将文件差异推送到托管平台/ 其他设备从托管平台拉取文件差异后更新本地文件</td>
+<td>GitHub/ Gitee</td>
+<td>免费/ 版本控制</td>
+<td>存储容量限制</td>
+<td>⭐⭐⭐</td>
+<td>程序员</td>
+<td>适合程序员；变相把 GitHub 当网盘使，git 操作移动设备不方便</td>
+</tr>
+<tr>
+<td>点对点同步</td>
+<td>各端笔记在同步软件的配合下将笔记文件直接转发给局域网内经过认证的设备</td>
+<td>Syncthing/remotely-save/ self-hosted liveSync</td>
+<td>免费/无流量容量限制/ 版本控制</td>
+<td>公网同步问题/ iOS 支持不好</td>
+<td>⭐⭐⭐⭐</td>
+<td>程序员 / 普通用户</td>
+<td>插件工具多，需结合个人设备使用场景</td>
+</tr>
+</tbody>
+</table></div> </article> <section class="connections" data-pagefind-ignore=""><div class="section-heading"><h2>沿着联系继续阅读</h2><span>0 条反向链接</span></div><div class="connection-columns"><div><h3>引用本文</h3><p class="muted">还没有公开笔记引用这里。</p></div><div><h3>本文提到</h3><p class="muted">暂时没有其他关联。</p></div></div></section>  </div> <aside class="reading-rail"><nav class="toc" aria-label="本页大纲"><div class="rail-title">本页大纲</div><a href="#1-背景" style="--toc-depth:0">1. 背景</a><a href="#2-主流同步方案对比" style="--toc-depth:0">2. 主流同步方案对比</a><a href="#21-方案一官方同步" style="--toc-depth:1">2.1 方案一：官方同步</a><a href="#211-同步原理" style="--toc-depth:2">2.1.1 同步原理</a><a href="#212-常见实现方式" style="--toc-depth:2">2.1.2 常见实现方式</a><a href="#213-优点" style="--toc-depth:2">2.1.3 优点</a><a href="#214-缺点" style="--toc-depth:2">2.1.4 缺点</a><a href="#215-小结" style="--toc-depth:2">2.1.5 小结</a><a href="#22-方案二云盘同步" style="--toc-depth:1">2.2 方案二：云盘同步</a><a href="#221-同步原理" style="--toc-depth:2">2.2.1 同步原理</a><a href="#222-常见实现方式" style="--toc-depth:2">2.2.2 常见实现方式</a><a href="#223-优点" style="--toc-depth:2">2.2.3 优点</a><a href="#224-缺点" style="--toc-depth:2">2.2.4 缺点</a><a href="#225-小结" style="--toc-depth:2">2.2.5 小结</a><a href="#23-方案三-自建存储" style="--toc-depth:1">2.3 方案三： 自建存储</a><a href="#231-同步原理" style="--toc-depth:2">2.3.1 同步原理</a><a href="#232-常见实现方式" style="--toc-depth:2">2.3.2 常见实现方式</a><a href="#233-优点" style="--toc-depth:2">2.3.3 优点</a><a href="#234-缺点" style="--toc-depth:2">2.3.4 缺点</a><a href="#235-小结" style="--toc-depth:2">2.3.5 小结</a><a href="#24-方案四代码托管平台" style="--toc-depth:1">2.4 方案四：代码托管平台</a><a href="#241-同步原理" style="--toc-depth:2">2.4.1 同步原理</a><a href="#242-常见实现方式" style="--toc-depth:2">2.4.2 常见实现方式</a><a href="#243-优点" style="--toc-depth:2">2.4.3 优点</a><a href="#244-缺点" style="--toc-depth:2">2.4.4 缺点</a><a href="#245-小结" style="--toc-depth:2">2.4.5 小结</a><a href="#25-方案五点对点同步" style="--toc-depth:1">2.5 方案五：点对点同步</a><a href="#251-同步原理" style="--toc-depth:2">2.5.1 同步原理</a><a href="#252-常见实现方式" style="--toc-depth:2">2.5.2 常见实现方式</a><a href="#253-优点" style="--toc-depth:2">2.5.3 优点</a><a href="#254-缺点" style="--toc-depth:2">2.5.4 缺点</a><a href="#255-小结" style="--toc-depth:2">2.5.5 小结</a><a href="#3-self-hosted-livesync-部署流程" style="--toc-depth:0">3. self-hosted liveSync 部署流程</a><a href="#31-部署-couchdb-数据库" style="--toc-depth:1">3.1 部署 CouchDB 数据库</a><a href="#32-初始化数据库" style="--toc-depth:1">3.2 初始化数据库</a><a href="#33-配置-nginx-反向代理" style="--toc-depth:1">3.3 配置 nginx 反向代理</a><a href="#34-obsidian-客户端-self-hosted-livesync-插件设置" style="--toc-depth:1">3.4 Obsidian 客户端 Self-hosted Livesync 插件设置</a><a href="#4-方案总结一览" style="--toc-depth:0">4. 方案总结一览</a></nav><a class="rail-back" href="#main">回到页首</a></aside> </main> </div> <footer class="site-footer"> <div class="footer-main"> <p class="footer-copyright">Copyright © 2026 邂逅大大小小陆 <a href="https://fxpby.github.io/myblog/">serendipityhaven.com</a><span class="footer-note">慢慢记录，自有回声。</span></p> <nav class="footer-links" aria-label="页脚导航"> <a href="/myblog/collections/">全部集合</a> <a href="/myblog/rss.xml">RSS</a> <a href="/myblog/notes/">全部记录</a> </nav> </div> <div class="footer-records" aria-label="备案与联系"> <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">津ICP备2021008930号-2</a> <a class="footer-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=12011602300553" target="_blank" rel="noopener noreferrer"> <img src="/myblog/img/beian.png" width="16" height="16" alt="公安备案" loading="lazy"> <span>津公网安备12011602300553号</span> </a> <a href="mailto:1037345919@qq.com">举报投诉 1037345919@qq.com</a> </div> </footer> <dialog id="search-dialog" aria-label="搜索笔记"> <div class="search-dialog-head"> <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm5-1 5 5"></path></svg> <input id="global-search" placeholder="搜索笔记、书籍和生活碎片…" aria-label="搜索关键词" autocomplete="off"> <button type="button" class="icon-button" data-close-search="" aria-label="关闭搜索"> <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"></path></svg> </button> </div> <div class="search-options"> <span>在花园里找一找</span> <select id="search-kind" aria-label="按内容类型筛选"> <option value="all">所有内容</option> <option value="note">知识笔记</option> <option value="book">书籍</option> <option value="movie">影视</option> <option value="meal">餐食</option> <option value="drink">饮品</option> <option value="essay">随笔</option> <option value="status">动态</option> <option value="daily">公开日记</option> <option value="monthly">月度回顾</option> <option value="yearly">年度回顾</option> </select> </div> <div id="search-results" aria-live="polite"> <p class="search-hint">输入关键词开始搜索。按 Esc 关闭。</p> </div> <div class="search-footer"> <span>↑ ↓ 浏览 · Enter 打开</span> <span>只搜索已公开内容</span> </div> </dialog> <div class="note-popover" id="note-popover" role="tooltip" hidden=""></div> <script type="module" src="/myblog/_astro/Shell.astro_astro_type_script_index_0_lang.B0yDI-Zz.js"></script>  </body></html>

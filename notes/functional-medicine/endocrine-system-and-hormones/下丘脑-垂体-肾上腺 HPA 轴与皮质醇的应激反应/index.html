@@ -1,0 +1,394 @@
+<!DOCTYPE html><html lang="zh-CN" data-color-theme="vercel"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="肾上腺内分泌 肾上腺皮质激素属于类固醇激素，又称为甾体激素，按照生理作用分为三种： 糖皮质激素 17-羟肾上腺皮质醇，简称皮质醇 商品名是氢化可的松 主要作用是调节糖、蛋白质和脂肪的代谢，从而影响全身，尤其是肝、肌肉、心、脑等重要脏器 盐皮质激素 以醛固酮为代表，主要作用于钾、钠"><meta name="theme-color" content="#fcfcfc"><title>下丘脑-垂体-肾上腺 HPA 轴与皮质醇的应激反应 · 邂逅大大小小陆</title><link rel="icon" href="/myblog/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="邂逅大大小小陆" href="/myblog/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Merriweather:wght@400;700&amp;family=Montserrat:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap"><script>
+      try {
+        var validThemes = ['vercel', 'sunset-horizon', 'supabase', 'zen'];
+        var colorTheme = localStorage.getItem('site-color-theme') || 'vercel';
+        if (validThemes.indexOf(colorTheme) === -1) colorTheme = 'vercel';
+        var mode = localStorage.getItem('site-color-mode') || 'system';
+        var isDark = mode === 'dark' || (mode !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.colorTheme = colorTheme;
+        document.documentElement.classList.toggle('dark', isDark);
+        document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+      } catch {
+        document.documentElement.dataset.colorTheme = 'vercel';
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script><link rel="stylesheet" href="/myblog/_astro/_slug_.Cu5CulOF.css"></head> <body class="reader-page wide-page"> <a class="skip-link" href="#main">跳到正文</a> <header class="site-header"> <div class="header-inner"> <a href="/myblog/" class="brand" aria-label="邂逅大大小小陆首页"> <span class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4c-9-1-16 2-16 9a7 7 0 0 0 7 7c7 0 10-7 9-16ZM4 20 15 9"></path></svg></span> <span>邂逅大大小小陆<small>数字花园</small></span> </a> <nav class="desktop-nav" aria-label="主导航"> <div class="nav-menu" data-nav-menu=""> <a href="/myblog/knowledge/">知识库</a> <button type="button" class="nav-expand" data-nav-toggle="" aria-expanded="false" aria-label="展开知识库栏目"> <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"> <path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </button> <div class="nav-panel" data-nav-panel="" hidden=""> <a href="/myblog/knowledge/programming/">编程</a><a href="/myblog/knowledge/ai/">AI</a><a href="/myblog/knowledge/training/">锻炼</a><a href="/myblog/knowledge/nutrition/">营养科学</a><a href="/myblog/knowledge/music/">基础乐理</a><a href="/myblog/knowledge/tools/">工具</a> </div> </div><div class="nav-menu" data-nav-menu=""> <a href="/myblog/library/books/">书影音</a> <button type="button" class="nav-expand" data-nav-toggle="" aria-expanded="false" aria-label="展开书影音栏目"> <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"> <path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </button> <div class="nav-panel" data-nav-panel="" hidden=""> <a href="/myblog/library/books/">书架</a><a href="/myblog/library/movies/">影视</a> </div> </div><div class="nav-menu" data-nav-menu=""> <a href="/myblog/collections/">生活</a> <button type="button" class="nav-expand" data-nav-toggle="" aria-expanded="false" aria-label="展开生活栏目"> <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"> <path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </button> <div class="nav-panel" data-nav-panel="" hidden=""> <a href="/myblog/collections/kitchen/">简单食堂</a><a href="/myblog/collections/">全部集合</a> </div> </div><div class="nav-menu" data-nav-menu=""> <a href="/myblog/journal/">记录</a> <button type="button" class="nav-expand" data-nav-toggle="" aria-expanded="false" aria-label="展开记录栏目"> <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"> <path d="m1 1 4 4 4-4" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path> </svg> </button> <div class="nav-panel" data-nav-panel="" hidden=""> <a href="/myblog/journal/">时间线</a><a href="/myblog/essays/">随笔</a><a href="/myblog/status/">动态</a><a href="/myblog/journal/?kind=monthly">月度回顾</a><a href="/myblog/journal/?kind=yearly">年度回顾</a> </div> </div> </nav> <div class="header-actions"> <button type="button" class="search-trigger" data-open-search="" aria-label="搜索全站"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm5-1 5 5"></path></svg> <span>搜索</span> <kbd>⌘K</kbd> </button> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var g=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var d=(i,o,a)=>g(i,typeof o!="symbol"?o+"":o,a);{let i={0:t=>m(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>1/0*t},o=t=>{let[l,e]=t;return l in i?i[l](e):void 0},a=t=>t.map(o),m=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([l,e])=>[l,o(e)]));class y extends HTMLElement{constructor(){super(...arguments);d(this,"Component");d(this,"hydrator");d(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},h=this.querySelectorAll("template[data-astro-template]");for(let r of h){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let p;try{p=this.hasAttribute("props")?m(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let u;await this.hydrator(this)(this.Component,p,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});d(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[h,{default:p}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),u=this.getAttribute("component-export")||"default";if(!u.includes("."))this.Component=h[u];else{this.Component=h;for(let f of u.split("."))this.Component=this.Component[f]}return this.hydrator=p,this.hydrate},e,this)}catch(n){console.error(`[astro-island] Error hydrating ${this.getAttribute("component-url")}`,n)}}attributeChangedCallback(){this.hydrate()}}d(y,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",y)}})();</script><astro-island uid="2OF7T" prefix="r1" component-url="/myblog/_astro/ThemeSwitcher.DATM21Cy.js" component-export="default" renderer-url="/myblog/_astro/client.GkUisnFz.js" props="{}" ssr="" client="load" opts="{&quot;name&quot;:&quot;ThemeSwitcher&quot;,&quot;value&quot;:true}" await-children=""><button data-slot="dropdown-menu-trigger" class="inline-flex items-center justify-center whitespace-nowrap transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] active:scale-[0.98] cursor-pointer border hover:text-accent-foreground has-[&gt;svg]:px-2.5 h-8 gap-2 rounded-full border-border/75 bg-background/80 px-3 text-xs font-medium shadow-none hover:bg-accent/70" aria-label="切换主题与明暗模式" data-theme-switcher="true" type="button" id="radix-_r1R_0_" aria-haspopup="menu" aria-expanded="false" data-state="closed"><span class="flex items-center gap-1" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-palette size-3.5 text-muted-foreground" aria-hidden="true"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"></path><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle></svg></span><span class="hidden sm:inline max-w-[96px] truncate">主题</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-3.5 text-muted-foreground opacity-70" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><!--astro:end--></astro-island> <button type="button" class="icon-button mobile-menu" data-menu-toggle="" aria-label="展开导航" aria-expanded="false"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg> </button> </div> </div> <nav class="mobile-nav" data-mobile-nav="" aria-label="移动端导航" hidden=""> <div class="mobile-nav-group"> <a href="/myblog/knowledge/">知识库</a> <div><a href="/myblog/knowledge/programming/">编程</a><a href="/myblog/knowledge/ai/">AI</a><a href="/myblog/knowledge/training/">锻炼</a><a href="/myblog/knowledge/nutrition/">营养科学</a><a href="/myblog/knowledge/music/">基础乐理</a><a href="/myblog/knowledge/tools/">工具</a></div> </div><div class="mobile-nav-group"> <a href="/myblog/library/books/">书影音</a> <div><a href="/myblog/library/books/">书架</a><a href="/myblog/library/movies/">影视</a></div> </div><div class="mobile-nav-group"> <a href="/myblog/collections/">生活</a> <div><a href="/myblog/collections/kitchen/">简单食堂</a><a href="/myblog/collections/">全部集合</a></div> </div><div class="mobile-nav-group"> <a href="/myblog/journal/">记录</a> <div><a href="/myblog/journal/">时间线</a><a href="/myblog/essays/">随笔</a><a href="/myblog/status/">动态</a><a href="/myblog/journal/?kind=monthly">月度回顾</a><a href="/myblog/journal/?kind=yearly">年度回顾</a></div> </div> </nav> </header> <div class="page-shell page-wide"> <main id="main" class="reader-layout"> <aside class="file-sidebar" data-file-tree=""><div class="sidebar-heading"><a href="/myblog/knowledge/nutrition/"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5V3Zm9 0v5h5M8 12h8M8 16h6"></path></svg>营养科学</a><span>21</span></div><nav class="note-tree" aria-label="营养科学专栏目录"><details open=""><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="/myblog/knowledge/nutrition/endocrine-system-and-hormones/">内分泌系统与激素</a><span class="tree-count">1</span></summary><div class="tree-children"><a class="tree-note is-current" href="/myblog/notes/functional-medicine/endocrine-system-and-hormones/%E4%B8%8B%E4%B8%98%E8%84%91-%E5%9E%82%E4%BD%93-%E8%82%BE%E4%B8%8A%E8%85%BA%20HPA%20%E8%BD%B4%E4%B8%8E%E7%9A%AE%E8%B4%A8%E9%86%87%E7%9A%84%E5%BA%94%E6%BF%80%E5%8F%8D%E5%BA%94/" aria-current="page"><span>·</span>下丘脑-垂体-肾上腺 HPA 轴与皮质醇的应激反应</a></div></details><details><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="/myblog/knowledge/nutrition/functional-nutrients/">功能营养素</a><span class="tree-count">1</span></summary><div class="tree-children"><a class="tree-note " href="/myblog/notes/nutrition-science/functional-nutrients/omega-3/"><span>·</span>Omega 3 及 食物油相关</a></div></details><details><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="/myblog/knowledge/nutrition/vitamin/">维生素</a><span class="tree-count">14</span></summary><div class="tree-children"><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-a/"><span>·</span>维生素 A</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b-intro/"><span>·</span>B 族维生素</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b1/"><span>·</span>维生素 B1</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b2/"><span>·</span>维生素 B2</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b3/"><span>·</span>维生素 B3</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b5/"><span>·</span>维生素 B5</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b6/"><span>·</span>维生素 B6</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b7/"><span>·</span>维生素 B7</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b9/"><span>·</span>维生素 B9</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-b12/"><span>·</span>维生素 B12</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-c/"><span>·</span>维生素 C</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-d/"><span>·</span>维生素 D</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-e/"><span>·</span>维生素 E</a><a class="tree-note " href="/myblog/notes/nutrition-science/vitamin/vitamin-k/"><span>·</span>维生素 K</a></div></details><details><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="/myblog/knowledge/nutrition/medical-basic/">医学常识</a><span class="tree-count">2</span></summary><div class="tree-children"><a class="tree-note " href="/myblog/notes/nutrition-science/medical-basic/home-medication/"><span>·</span>家庭备药</a><details><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="/myblog/knowledge/nutrition/medical-basic/thyroid/">thyroid</a><span class="tree-count">1</span></summary><div class="tree-children"><a class="tree-note " href="/myblog/notes/nutrition-science/medical-basic/thyroid/thyroid/"><span>·</span>甲状腺激素（thyroid hormones）</a></div></details></div></details><details><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="/myblog/knowledge/nutrition/fat-loss/">科学减脂</a><span class="tree-count">2</span></summary><div class="tree-children"><a class="tree-note " href="/myblog/notes/nutrition-science/fat-loss/carb-cycling/"><span>·</span>碳循环饮食法</a><a class="tree-note " href="/myblog/notes/nutrition-science/fat-loss/intermittent-fasting/"><span>·</span>断食饮食法</a></div></details><details><summary><span class="folder-chevron">›</span><a class="tree-folder-link" href="/myblog/knowledge/nutrition/anti-aging/">抗衰老</a><span class="tree-count">1</span></summary><div class="tree-children"><a class="tree-note " href="/myblog/notes/nutrition-science/anti-aging/nad/"><span>·</span>NAD+</a></div></details></nav><a class="context-switch" href="/myblog/knowledge/">浏览其他知识主题</a></aside> <div class="reader-content"> <button class="file-toggle text-button" data-file-toggle="" aria-expanded="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>浏览当前栏目</button> <nav class="breadcrumbs" aria-label="当前位置"><a href="/myblog/knowledge/">知识库</a><span>/</span><a href="/myblog/knowledge/nutrition/">营养科学</a><span>/</span><a href="/myblog/knowledge/nutrition/endocrine-system-and-hormones/">内分泌系统与激素</a></nav> <article data-pagefind-body="" data-pagefind-filter="kind:note"> <header class="article-header"><div class="article-tags"><span class="content-kind">知识笔记</span></div><h1 data-pagefind-meta="title">下丘脑-垂体-肾上腺 HPA 轴与皮质醇的应激反应</h1><div class="article-meta"><span>2025.09.22</span><span>9 分钟阅读</span></div></header> <div class="prose"><h2 id="肾上腺内分泌">肾上腺内分泌</h2>
+<p>肾上腺皮质激素属于类固醇激素，又称为甾体激素，按照生理作用分为三种：</p>
+<h3 id="糖皮质激素">糖皮质激素</h3>
+<p>17-羟肾上腺皮质醇，简称皮质醇</p>
+<p>商品名是氢化可的松</p>
+<p>主要作用是调节糖、蛋白质和脂肪的代谢，从而影响全身，尤其是肝、肌肉、心、脑等重要脏器</p>
+<h3 id="盐皮质激素">盐皮质激素</h3>
+<p>以醛固酮为代表，主要作用于钾、钠、氯及水代谢。</p>
+<h3 id="性激素类肾上腺皮质激素">性激素类肾上腺皮质激素</h3>
+<p>肾上腺皮质分泌的性激素主要是一些弱的雄激素，以脱氢表雄酮为代表，其中极小部分在肾上腺可转化成活性很强的雄激素睾酮，也可转化成部分雌激素。</p>
+<h2 id="肾上腺皮质激素的合成转运及降解">肾上腺皮质激素的合成、转运及降解</h2>
+<h3 id="生物合成">生物合成</h3>
+<p>胆固醇是主要前体，经一系列酶促反应在不同皮质带（球状带、束状带、网状带）分别生成盐皮质激素（醛固酮）、糖皮质激素（皮质醇）和性激素（DHEA、睾酮）。</p>
+<h3 id="转运">转运</h3>
+<p>皮质激素主要通过血浆蛋白结合形式运输，游离部分具有生物活性（如皮质醇仅 1%~3%游离）。</p>
+<h3 id="降解与排泄">降解与排泄</h3>
+<p>肝脏是主要降解场所，通过还原、结合（如葡糖醛酸化）等反应转化为水溶性代谢物，最终由肾脏排出。</p>
+<h2 id="下丘脑-垂体-肾上腺轴-hpa-轴">下丘脑-垂体-肾上腺轴 HPA 轴</h2>
+<h3 id="hpa-轴层级调控">HPA 轴层级调控</h3>
+<p>下丘脑（CRH）→ 垂体（ACTH）→ 肾上腺（皮质醇、DHEA）形成负反馈循环。</p>
+<h3 id="核心激素功能">核心激素功能</h3>
+<ul>
+<li>CRH：促肾上腺皮质激素释放激素，刺激 ACTH 分泌，并影响交感神经活性。</li>
+<li>ACTH：促肾上腺皮质激素，促进皮质醇合成，维持肾上腺皮质结构，具有昼夜节律和应激反应。</li>
+<li>GC：皮质醇，调节糖、脂肪、蛋白质代谢，影响应激反应，长期过量导致库欣综合征。</li>
+<li>DHEA：脱氢表雄酮，作为性激素前体，随年龄下降，拮抗皮质醇部分负面效应。</li>
+</ul>
+<h3 id="病理与临床意义">病理与临床意义</h3>
+<ul>
+<li>外源性 GC 长期使用可抑制 HPA 轴，突然停药引发肾上腺危象。</li>
+<li>HPA 轴失衡与代谢异常、免疫失调及衰老相关疾病密切相关。</li>
+</ul>
+<h2 id="应激反应">应激反应</h2>
+<h3 id="应激反应的分类">应激反应的分类</h3>
+<h4 id="1-生理性应激良性应激">1. 生理性应激（良性应激）</h4>
+<ul>
+<li>对<strong>轻度或短暂的内外刺激</strong>作出的反应。</li>
+<li>有助于调动潜能，不显著影响机体功能，甚至有助于<strong>战斗或逃跑</strong>行为。</li>
+<li>例如：体育竞赛、饥饿、考试等。</li>
+</ul>
+<h4 id="2-病理性应激恶性应激">2. 病理性应激（恶性应激）</h4>
+<ul>
+<li>因<strong>应激原强烈且持续</strong>，超出了机体适应能力，导致内环境失衡。</li>
+<li>可引起<strong>功能紊乱、代谢异常、组织损伤甚至死亡</strong>。</li>
+<li>常见于：长期工作压力、慢性心理打击、严重疾病等。</li>
+</ul>
+<h4 id="3-按来源分类">3. 按来源分类</h4>
+<ul>
+<li><strong>心理应激</strong>：如丧亲、恐惧、焦虑、愤怒等情绪。</li>
+<li><strong>生理应激</strong>：如疼痛、外伤、感染、低血糖等。</li>
+<li><strong>环境应激</strong>：如高温、低温、噪声、污染、光线等。</li>
+<li><strong>营养应激</strong>：如饥饿、营养不均衡。</li>
+<li><strong>氧化应激</strong>：如自由基异常活跃引起细胞损伤。</li>
+<li><strong>肾上腺应激</strong>：与肾上腺系统的异常反应有关。</li>
+</ul>
+<h3 id="应激反应的神经内分泌机制">应激反应的神经内分泌机制</h3>
+<blockquote>
+<p>应激反应主要通过<strong>蓝斑-交感-肾上腺髓质系统</strong>和**下丘脑-垂体-肾上腺皮质轴（HPA 轴）**进行调节。</p>
+</blockquote>
+<h4 id="1-蓝斑-交感-肾上腺髓质系统">1. 蓝斑-交感-肾上腺髓质系统</h4>
+<ul>
+<li>
+<p>是机体对<strong>急性应激</strong>反应的<strong>快速系统</strong>。</p>
+</li>
+<li>
+<p>激活后会导致：</p>
+<ul>
+<li><strong>中枢效应</strong>：引起兴奋、警觉、紧张、焦虑等情绪。</li>
+<li><strong>外周效应</strong>：
+<ul>
+<li>心血管系统：心率增快、心肌收缩力增强，血液重新分配。</li>
+<li>呼吸系统：支气管扩张，增加通气量。</li>
+<li>代谢系统：糖原分解、脂肪动员、血糖升高，能量供给增加。</li>
+<li>促进多种激素（如 ACTH、甲状腺激素等）的分泌。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>可能的不利影响</strong>：</p>
+<ul>
+<li>腹腔器官缺血</li>
+<li>能量物质大量消耗</li>
+<li>心血管应激性损伤（如心肌缺血、血栓、心律失常）</li>
+<li>血压升高</li>
+</ul>
+</li>
+</ul>
+<h4 id="2-下丘脑-垂体-肾上腺轴hpa-轴">2. 下丘脑-垂体-肾上腺轴（HPA 轴）</h4>
+<ul>
+<li>
+<p>是应激反应中的<strong>慢速、长效调节系统</strong>。</p>
+</li>
+<li>
+<p>应激时，<strong>下丘脑释放 CRH</strong>，促使垂体分泌 ACTH，进而导致肾上腺皮质分泌<strong>皮质醇</strong>。</p>
+</li>
+<li>
+<p>皮质醇是<strong>重要的压力激素</strong>，具有以下作用：</p>
+<ul>
+<li>促进糖异生、升高血糖</li>
+<li>抑制胰岛素作用，维持高血糖状态</li>
+<li>稳定细胞膜，减少炎症介质的释放</li>
+<li>具有抗炎、抗过敏、抗感染作用</li>
+<li>调节免疫反应、影响性激素分泌、甲状腺功能等</li>
+</ul>
+</li>
+<li>
+<p><strong>不利影响</strong>：</p>
+<ul>
+<li>持续高水平皮质醇可抑制免疫功能，使机体易感染</li>
+<li>导致性功能减退、月经失调、泌乳减少</li>
+<li>抑制甲状腺功能与生长激素分泌</li>
+<li>引发抑郁、食欲减退、自杀倾向等心理问题</li>
+</ul>
+</li>
+</ul>
+<h4 id="其他激素变化">其他激素变化</h4>
+<ul>
+<li><strong>升高的激素</strong>：β-内啡肽、抗利尿激素（ADH）、醛固酮、胰高血糖素、催乳素</li>
+<li><strong>降低的激素</strong>：胰岛素、TRH、TSH、GH、LH、FSH</li>
+<li>例如：生长激素在<strong>急性应激</strong>时增加，但<strong>慢性应激</strong>时会减少</li>
+</ul>
+<h3 id="应激引起的系统功能变化">应激引起的系统功能变化</h3>
+<h4 id="1-代谢变化">1. 代谢变化</h4>
+<ul>
+<li><strong>特点</strong>：分解代谢增强、合成代谢减弱，代谢率升高</li>
+<li><strong>表现</strong>：
+<ul>
+<li>糖原分解增强 → 血糖升高（可出现<strong>应激性糖尿</strong>）</li>
+<li>脂肪分解增加 → 血液中游离脂肪酸和酮体增加</li>
+<li>蛋白质分解增强 → 出现<strong>负氮平衡</strong></li>
+</ul>
+</li>
+<li><strong>不利影响</strong>：能源消耗大、消瘦、免疫力下降、伤口愈合缓慢等</li>
+</ul>
+<h4 id="2-心血管系统">2. 心血管系统</h4>
+<ul>
+<li><strong>变化</strong>：心率增快、心肌收缩力增强、外周阻力升高</li>
+<li><strong>影响</strong>：
+<ul>
+<li>保证心、脑等重要器官供血</li>
+<li>但长期应激可导致心肌缺血、心律失常、甚至猝死</li>
+</ul>
+</li>
+</ul>
+<h4 id="3-消化系统">3. 消化系统</h4>
+<ul>
+<li><strong>变化</strong>：食欲减退、胃肠黏膜受损、肠道蠕动异常</li>
+<li><strong>表现</strong>：
+<ul>
+<li>胃肠血管收缩 → <strong>应激性溃疡</strong></li>
+<li>结肠蠕动加快 → 营养吸收不良</li>
+</ul>
+</li>
+<li><strong>长期影响</strong>：可能导致肠易激综合征、克罗恩病、肠漏综合征等</li>
+</ul>
+<h4 id="4-免疫系统">4. 免疫系统</h4>
+<ul>
+<li><strong>急性应激</strong>：非特异性免疫增强，如中性粒细胞增多、吞噬活性增强</li>
+<li><strong>慢性应激</strong>：免疫功能被抑制，易感染、自身免疫疾病发生率升高</li>
+</ul>
+<h4 id="5-血液系统">5. 血液系统</h4>
+<ul>
+<li><strong>急性应激</strong>：血液凝固性增强、血小板聚集性升高、红细胞沉降率加快</li>
+<li><strong>慢性应激</strong>：可能出现<strong>低血色素性贫血</strong>，补铁无效</li>
+</ul>
+<h4 id="6-泌尿生殖系统">6. 泌尿生殖系统</h4>
+<ul>
+<li><strong>急性应激</strong>：尿量减少、尿比重升高、尿钠降低</li>
+<li><strong>机制</strong>：交感神经兴奋、肾素-血管紧张素系统激活、醛固酮与抗利尿激素分泌增加</li>
+<li><strong>持续应激</strong>：可能导致肾小管坏死</li>
+</ul>
+<h2 id="皮质醇慢性应激反应研究">皮质醇慢性应激反应研究</h2>
+<p>略略略</p>
+<h2 id="tha-轴功能失衡的干预方案">THA 轴功能失衡的干预方案</h2>
+<h3 id="hpa-轴功能异常的发展过程">HPA 轴功能异常的发展过程</h3>
+<ul>
+<li><strong>HPA 轴功能异常</strong>的整个过程是一个<strong>由失衡到衰退</strong>的<strong>连续性变化</strong>，而不是一个明确的“时间点”。</li>
+<li>从 HPA 轴活性升高到活性减退，是一个<strong>渐进过程</strong>，因此功能医学从<strong>整体出发</strong>来评估和干预。</li>
+</ul>
+<h3 id="应激源的识别与分析">应激源的识别与分析</h3>
+<h4 id="主要应激源">主要应激源</h4>
+<ol>
+<li><strong>压力</strong>（生理或心理）</li>
+<li><strong>持续性创伤或创伤后状态</strong></li>
+<li><strong>慢性炎症/感染</strong></li>
+<li><strong>营养缺乏</strong></li>
+<li><strong>低血糖</strong></li>
+<li><strong>食物过敏或食物不耐受</strong></li>
+<li><strong>菌群失调/肠漏综合征</strong></li>
+<li><strong>毒素过量</strong></li>
+</ol>
+<h3 id="干预策略">干预策略</h3>
+<h4 id="1-调整生活方式">1. 调整生活方式</h4>
+<ul>
+<li><strong>识别并消除</strong>对个体健康状态有影响的生活方式因素。</li>
+<li>个性化评估，调整日常行为模式以降低应激水平。</li>
+</ul>
+<h4 id="2-诱导放松与情绪调整">2. 诱导放松与情绪调整</h4>
+<ul>
+<li><strong>放松疗法</strong>是调节 HPA 轴活性的重要方法。</li>
+<li>方法包括：
+<ul>
+<li>生物反馈</li>
+<li>自主神经训练</li>
+<li>瑜伽</li>
+<li>冥想</li>
+<li>能量医学</li>
+</ul>
+</li>
+<li>放松可<strong>减轻交感神经激活</strong>，降低如心率加快、外周血管收缩及高血压等指标。</li>
+<li>交感神经受 CRH（促肾上腺皮质激素释放激素）调控，放松可<strong>降低 CRH 活性</strong>，进一步降低皮质醇水平，改善生理与心理状态。</li>
+</ul>
+<h4 id="3-适度锻炼">3. 适度锻炼</h4>
+<ul>
+<li>增加细胞对激素（如皮质醇、胰岛素、甲状腺激素）的<strong>敏感性</strong>。</li>
+<li>帮助机体<strong>适应压力</strong>，提高应激反应的<strong>调节能力</strong>。</li>
+</ul>
+<h4 id="4-调整饮食">4. 调整饮食</h4>
+<ul>
+<li><strong>推荐饮食策略</strong>：
+<ul>
+<li><strong>排除饮食法</strong>（Elimination Diet）：排除潜在致敏或不耐受食物，减少炎症反应。</li>
+<li><strong>低糖饮食</strong>：降低血糖负荷，每餐建议摄入非精制碳水化合物、高质量蛋白质和不饱和脂肪、丰富的植物化合物。</li>
+<li><strong>规律饮食</strong>：少食多餐，避免过量进食时间对节律造成干扰。</li>
+<li><strong>避免刺激性食物</strong>：如咖啡因、精制糖、巧克力等，这些可能加剧应激反应。</li>
+</ul>
+</li>
+</ul>
+<h3 id="肾上腺基础的营养支持">肾上腺基础的营养支持</h3>
+<h4 id="1-复合维生素-b">1. 复合维生素 B</h4>
+<ul>
+<li><strong>作用</strong>：激素合成的辅因子，调节神经递质释放。</li>
+<li><strong>推荐剂量</strong>：
+<ul>
+<li>维生素 B5（泛酸）：1000–1500 mg/天</li>
+<li>维生素 B6（吡哆醇）：50–100 mg/天</li>
+<li>生物素：1000 mcg/天</li>
+<li>叶酸：400–800 mcg/天</li>
+</ul>
+</li>
+<li><strong>目的</strong>：补充长期压力导致的 B 族维生素流失。</li>
+</ul>
+<h4 id="2-维生素-c-和抗氧化复合配方">2. 维生素 C 和抗氧化复合配方</h4>
+<ul>
+<li><strong>作用</strong>：帮助清除自由基，减少应激引起的氧化损伤。</li>
+<li><strong>推荐剂量</strong>：1–2 g 维生素 C/天，配合抗氧化剂使用。</li>
+</ul>
+<h4 id="3-镁">3. 镁</h4>
+<ul>
+<li><strong>作用</strong>：调节神经兴奋性，减少应激反应。</li>
+<li><strong>注意</strong>：低镁和高钙会加剧应激激素的释放，影响镁的再吸收。</li>
+<li><strong>推荐剂量</strong>：400–600 mg/天</li>
+</ul>
+<h4 id="4-磷脂酰丝氨酸phosphatidylserine-ps">4. 磷脂酰丝氨酸（Phosphatidylserine, PS）</h4>
+<ul>
+<li><strong>作用</strong>：
+<ul>
+<li>能够穿透血脑屏障，直接影响大脑功能。</li>
+<li>降低紧张状态下皮质醇水平。</li>
+<li>提高大脑中影响情绪的神经递质（如乙酰胆碱、多巴胺）水平。</li>
+</ul>
+</li>
+<li><strong>推荐剂量</strong>：600–800 mg/天</li>
+<li><strong>使用建议</strong>：若晚上皮质醇偏高，可在<strong>睡前</strong>服用。</li>
+</ul>
+<h3 id="植物化合物营养素">植物化合物营养素</h3>
+<h4 id="1-治疗肾上腺活性亢进的植物营养素">1. 治疗肾上腺活性亢进的植物营养素</h4>
+<ul>
+<li>
+<p><strong>红景天</strong>（Rhodiola rosea）</p>
+<ul>
+<li>作用：抗疲劳、改善注意力、降低觉醒时皮质醇反应。</li>
+<li>推荐配方：3% 肉桂醇甙和 1% 红景天苷</li>
+<li>推荐剂量：200–600 mg/天</li>
+</ul>
+</li>
+<li>
+<p><strong>金丝桃</strong>（Hypericum perforatum）</p>
+<ul>
+<li>作用：缓解兴奋、疲劳和抑郁。</li>
+<li>适用于 HPA 轴过度激活的患者（高 ACTH / 高皮质醇）。</li>
+<li>推荐剂量：金丝桃提取物（类黄酮成分）200–600 mg/天</li>
+<li><strong>效果</strong>：两周后显著降低血浆 ACTH 和皮质酮水平。</li>
+</ul>
+</li>
+</ul>
+<h4 id="2-治疗肾上腺功能减退的植物营养素">2. 治疗肾上腺功能减退的植物营养素</h4>
+<ul>
+<li>
+<p><strong>人参</strong>（Panax ginseng）</p>
+<ul>
+<li>作用：改善焦虑，调节 HPA 轴反馈循环，提高肾上腺功能。</li>
+<li>适合长期应激导致肾上腺疲劳的患者。</li>
+<li>推荐剂量：100–200 mg，每日两次</li>
+<li><strong>效果</strong>：在实验中能够明显提升体力、改善皮质素水平。</li>
+</ul>
+</li>
+<li>
+<p><strong>甘草</strong>（Glycyrrhiza glabra）</p>
+<ul>
+<li>作用：抑制皮质醇转化为主（皮质酮），从而<strong>延长皮质醇在体内的停留时间</strong>。</li>
+<li>推荐配方：25% 标准化甘草酸制剂</li>
+<li>推荐剂量：600–800 mg/天</li>
+<li><strong>注意</strong>：甘草有升压作用，<strong>不适合高血压患者</strong>。</li>
+</ul>
+</li>
+</ul>
+<h4 id="3-激素疗法">3. 激素疗法</h4>
+<ul>
+<li><strong>适用情况</strong>：当患者出现低皮质醇和/或低 DHEA（脱氢表雄酮）时。</li>
+<li><strong>药物</strong>：DHEA（脱氢表雄酮）补充剂。</li>
+<li><strong>推荐剂量</strong>：
+<ul>
+<li>女性：5–25 mg，每日两次</li>
+<li>男性：10–50 mg，每日两次</li>
+</ul>
+</li>
+<li><strong>效果</strong>：
+<ul>
+<li>提高血清雄激素水平至正常范围</li>
+<li>改善性功能、情绪、自信、疲劳</li>
+</ul>
+</li>
+<li><strong>注意事项</strong>：
+<ul>
+<li>必须在<strong>功能医学专业医生</strong>指导下使用</li>
+<li>需先检测 <strong>DHEA 和 DHEA-S 水平</strong>，并监测其他激素（如睾酮、雌二醇）</li>
+<li>副作用：
+<ul>
+<li>女性可能出现痤疮、多毛</li>
+<li>男性可能表现出好斗、易怒</li>
+<li>对雄激素过多的女性应<strong>谨慎使用</strong></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h3 id="干预方案总结">干预方案总结</h3>
+<table>
+<thead>
+<tr>
+<th><strong>干预方向</strong></th>
+<th><strong>方法</strong></th>
+<th><strong>作用</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>应激源识别</strong></td>
+<td>排除饮食、检测慢性炎症等</td>
+<td>从根源控制应激反应</td>
+</tr>
+<tr>
+<td><strong>生活方式调整</strong></td>
+<td>改善作息、规律饮食、适度运动</td>
+<td>提高机体适应性，减少外源性压力</td>
+</tr>
+<tr>
+<td><strong>情绪调节</strong></td>
+<td>放松疗法、冥想、情绪管理</td>
+<td>降低交感神经激活，减少 HPA 轴兴奋性及皮质醇分泌</td>
+</tr>
+<tr>
+<td><strong>营养支持</strong></td>
+<td>维生素 B、C、镁、PS、红景天等</td>
+<td>提供神经、内分泌系统所需的营养基质，减轻应激造成的代谢与生理负担</td>
+</tr>
+<tr>
+<td><strong>植物营养素</strong></td>
+<td>金丝桃、人参、甘草</td>
+<td>调节 HPA 轴活性，改善肾上腺功能异常</td>
+</tr>
+<tr>
+<td><strong>激素疗法</strong></td>
+<td>DHEA 补充剂</td>
+<td>在严重肾上腺功能不足时提供外源性支持，需专业检测和规范使用</td>
+</tr>
+</tbody>
+</table></div> </article> <section class="connections" data-pagefind-ignore=""><div class="section-heading"><h2>沿着联系继续阅读</h2><span>0 条反向链接</span></div><div class="connection-columns"><div><h3>引用本文</h3><p class="muted">还没有公开笔记引用这里。</p></div><div><h3>本文提到</h3><p class="muted">暂时没有其他关联。</p></div></div></section>  </div> <aside class="reading-rail"><nav class="toc" aria-label="本页大纲"><div class="rail-title">本页大纲</div><a href="#肾上腺内分泌" style="--toc-depth:0">肾上腺内分泌</a><a href="#糖皮质激素" style="--toc-depth:1">糖皮质激素</a><a href="#盐皮质激素" style="--toc-depth:1">盐皮质激素</a><a href="#性激素类肾上腺皮质激素" style="--toc-depth:1">性激素类肾上腺皮质激素</a><a href="#肾上腺皮质激素的合成转运及降解" style="--toc-depth:0">肾上腺皮质激素的合成、转运及降解</a><a href="#生物合成" style="--toc-depth:1">生物合成</a><a href="#转运" style="--toc-depth:1">转运</a><a href="#降解与排泄" style="--toc-depth:1">降解与排泄</a><a href="#下丘脑-垂体-肾上腺轴-hpa-轴" style="--toc-depth:0">下丘脑-垂体-肾上腺轴 HPA 轴</a><a href="#hpa-轴层级调控" style="--toc-depth:1">HPA 轴层级调控</a><a href="#核心激素功能" style="--toc-depth:1">核心激素功能</a><a href="#病理与临床意义" style="--toc-depth:1">病理与临床意义</a><a href="#应激反应" style="--toc-depth:0">应激反应</a><a href="#应激反应的分类" style="--toc-depth:1">应激反应的分类</a><a href="#1-生理性应激良性应激" style="--toc-depth:2">1. 生理性应激（良性应激）</a><a href="#2-病理性应激恶性应激" style="--toc-depth:2">2. 病理性应激（恶性应激）</a><a href="#3-按来源分类" style="--toc-depth:2">3. 按来源分类</a><a href="#应激反应的神经内分泌机制" style="--toc-depth:1">应激反应的神经内分泌机制</a><a href="#1-蓝斑-交感-肾上腺髓质系统" style="--toc-depth:2">1. 蓝斑-交感-肾上腺髓质系统</a><a href="#2-下丘脑-垂体-肾上腺轴hpa-轴" style="--toc-depth:2">2. 下丘脑-垂体-肾上腺轴（HPA 轴）</a><a href="#其他激素变化" style="--toc-depth:2">其他激素变化</a><a href="#应激引起的系统功能变化" style="--toc-depth:1">应激引起的系统功能变化</a><a href="#1-代谢变化" style="--toc-depth:2">1. 代谢变化</a><a href="#2-心血管系统" style="--toc-depth:2">2. 心血管系统</a><a href="#3-消化系统" style="--toc-depth:2">3. 消化系统</a><a href="#4-免疫系统" style="--toc-depth:2">4. 免疫系统</a><a href="#5-血液系统" style="--toc-depth:2">5. 血液系统</a><a href="#6-泌尿生殖系统" style="--toc-depth:2">6. 泌尿生殖系统</a><a href="#皮质醇慢性应激反应研究" style="--toc-depth:0">皮质醇慢性应激反应研究</a><a href="#tha-轴功能失衡的干预方案" style="--toc-depth:0">THA 轴功能失衡的干预方案</a><a href="#hpa-轴功能异常的发展过程" style="--toc-depth:1">HPA 轴功能异常的发展过程</a><a href="#应激源的识别与分析" style="--toc-depth:1">应激源的识别与分析</a><a href="#主要应激源" style="--toc-depth:2">主要应激源</a><a href="#干预策略" style="--toc-depth:1">干预策略</a><a href="#1-调整生活方式" style="--toc-depth:2">1. 调整生活方式</a><a href="#2-诱导放松与情绪调整" style="--toc-depth:2">2. 诱导放松与情绪调整</a><a href="#3-适度锻炼" style="--toc-depth:2">3. 适度锻炼</a><a href="#4-调整饮食" style="--toc-depth:2">4. 调整饮食</a><a href="#肾上腺基础的营养支持" style="--toc-depth:1">肾上腺基础的营养支持</a><a href="#1-复合维生素-b" style="--toc-depth:2">1. 复合维生素 B</a><a href="#2-维生素-c-和抗氧化复合配方" style="--toc-depth:2">2. 维生素 C 和抗氧化复合配方</a><a href="#3-镁" style="--toc-depth:2">3. 镁</a><a href="#4-磷脂酰丝氨酸phosphatidylserine-ps" style="--toc-depth:2">4. 磷脂酰丝氨酸（Phosphatidylserine, PS）</a><a href="#植物化合物营养素" style="--toc-depth:1">植物化合物营养素</a><a href="#1-治疗肾上腺活性亢进的植物营养素" style="--toc-depth:2">1. 治疗肾上腺活性亢进的植物营养素</a><a href="#2-治疗肾上腺功能减退的植物营养素" style="--toc-depth:2">2. 治疗肾上腺功能减退的植物营养素</a><a href="#3-激素疗法" style="--toc-depth:2">3. 激素疗法</a><a href="#干预方案总结" style="--toc-depth:1">干预方案总结</a></nav><a class="rail-back" href="#main">回到页首</a></aside> </main> </div> <footer class="site-footer"> <div class="footer-main"> <p class="footer-copyright">Copyright © 2026 邂逅大大小小陆 <a href="https://fxpby.github.io/myblog/">serendipityhaven.com</a><span class="footer-note">慢慢记录，自有回声。</span></p> <nav class="footer-links" aria-label="页脚导航"> <a href="/myblog/collections/">全部集合</a> <a href="/myblog/rss.xml">RSS</a> <a href="/myblog/notes/">全部记录</a> </nav> </div> <div class="footer-records" aria-label="备案与联系"> <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">津ICP备2021008930号-2</a> <a class="footer-police" href="https://beian.mps.gov.cn/#/query/webSearch?code=12011602300553" target="_blank" rel="noopener noreferrer"> <img src="/myblog/img/beian.png" width="16" height="16" alt="公安备案" loading="lazy"> <span>津公网安备12011602300553号</span> </a> <a href="mailto:1037345919@qq.com">举报投诉 1037345919@qq.com</a> </div> </footer> <dialog id="search-dialog" aria-label="搜索笔记"> <div class="search-dialog-head"> <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13Zm5-1 5 5"></path></svg> <input id="global-search" placeholder="搜索笔记、书籍和生活碎片…" aria-label="搜索关键词" autocomplete="off"> <button type="button" class="icon-button" data-close-search="" aria-label="关闭搜索"> <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"></path></svg> </button> </div> <div class="search-options"> <span>在花园里找一找</span> <select id="search-kind" aria-label="按内容类型筛选"> <option value="all">所有内容</option> <option value="note">知识笔记</option> <option value="book">书籍</option> <option value="movie">影视</option> <option value="meal">餐食</option> <option value="drink">饮品</option> <option value="essay">随笔</option> <option value="status">动态</option> <option value="daily">公开日记</option> <option value="monthly">月度回顾</option> <option value="yearly">年度回顾</option> </select> </div> <div id="search-results" aria-live="polite"> <p class="search-hint">输入关键词开始搜索。按 Esc 关闭。</p> </div> <div class="search-footer"> <span>↑ ↓ 浏览 · Enter 打开</span> <span>只搜索已公开内容</span> </div> </dialog> <div class="note-popover" id="note-popover" role="tooltip" hidden=""></div> <script type="module" src="/myblog/_astro/Shell.astro_astro_type_script_index_0_lang.B0yDI-Zz.js"></script>  </body></html>
