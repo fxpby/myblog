@@ -1,0 +1,14 @@
+---
+import Icon from './Icon.astro';
+const { pager } = Astro.props;
+---
+{(pager.previous || pager.next) && <nav class="article-pager" aria-label={`${pager.scope}：上一篇与下一篇`} data-reading-pager data-pagefind-ignore>
+  {pager.previous && <a class="article-pager-link is-prev" href={pager.previous.href} rel="prev" aria-label={`上一篇：${pager.previous.title}`}>
+    <span class="article-pager-direction"><Icon name="arrow-left" size={16}/>上一篇</span>
+    <span class="article-pager-title">{pager.previous.title}</span>
+  </a>}
+  {pager.next && <a class="article-pager-link is-next" href={pager.next.href} rel="next" aria-label={`下一篇：${pager.next.title}`}>
+    <span class="article-pager-direction">下一篇<Icon name="arrow-right" size={16}/></span>
+    <span class="article-pager-title">{pager.next.title}</span>
+  </a>}
+</nav>}

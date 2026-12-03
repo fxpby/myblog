@@ -1,7 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import { parse } from 'parse5';
 import { getVault } from '../src/lib/vault.mjs';
+import { readingPager } from '../src/lib/reading-navigation.mjs';
 import { site } from '../site.config.mjs';
 import { withBase, withoutBase } from '../src/lib/paths.mjs';
 const root=path.resolve('dist');
@@ -49,4 +51,21 @@ if(guide){
   assert.ok(source.includes('data-lg-title="任务队列（演示）"'));
 }
 assert.ok(fs.existsSync(path.join(root,'pagefind','pagefind.js')));
-console.log(`Output checked: ${html.length} HTML pages, ${search.length} public search records, internal links and privacy sentinels passed.`);
+const vault=getVault();
+for(const note of vault.notes){
+  const source=fs.readFileSync(path.join(root,decodeURIComponent(note.href),'index.html'),'utf8');
+  const links=[];let pagerIgnored=false;
+  function visit(node,inPager=false){
+    const attrs=Object.fromEntries((node.attrs||[]).map(attr=>[attr.name,attr.value]));
+    const currentPager=inPager || Object.hasOwn(attrs,'data-reading-pager');
+    if(Object.hasOwn(attrs,'data-reading-pager'))pagerIgnored=Object.hasOwn(attrs,'data-pagefind-ignore');
+    if(currentPager && node.tagName==='a')links.push({rel:attrs.rel,href:attrs.href});
+    for(const child of node.childNodes||[])visit(child,currentPager);
+  }
+  visit(parse(source));
+  const pager=readingPager(note,vault);
+  const expected=[['prev',pager.previous],['next',pager.next]].filter(([,target])=>target).map(([rel,target])=>({rel,href:withBase(target.href,site.base)}));
+  assert.deepEqual(links,expected,`${note.path}：上一篇/下一篇与公开专栏顺序不一致`);
+  if(expected.length)assert.ok(pagerIgnored,'相邻文章标题不应进入当前文章的搜索正文');
+}
+console.log(`Output checked: ${html.length} HTML pages, ${search.length} public search records, reading navigation, internal links and privacy sentinels passed.`);

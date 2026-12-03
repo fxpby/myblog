@@ -1,8 +1,35 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import { parse } from 'parse5';
+import { parse as parseYaml } from 'yaml';
 import { normalizeBase, withBase, withoutBase } from '../src/lib/paths.mjs';
 import { htmlWithBase } from '../src/lib/html-base.mjs';
+
+test('Pages publishes the validated artifact to gh-pages with write access limited to the master deployment job', () => {
+  const workflow = parseYaml(fs.readFileSync(new URL('../.github/workflows/ci.yml', import.meta.url), 'utf8'));
+  assert.equal(workflow.permissions.contents, 'read');
+  assert.equal(workflow.env.BASE_PATH, '/myblog/');
+  assert.equal(workflow.env.VAULT_DIR, 'content');
+  assert.equal(workflow.env.OSS_UPLOAD, '0');
+  const { build, deploy } = workflow.jobs;
+  assert.equal(deploy.needs, 'build');
+  assert.match(deploy.if, /github.ref == 'refs\/heads\/master'/);
+  assert.match(deploy.if, /github.event_name != 'pull_request'/);
+  assert.deepEqual(deploy.permissions, { contents: 'write' });
+  assert.equal(deploy.environment, undefined);
+  const upload = build.steps.find((step) => step.uses?.startsWith('actions/upload-artifact@'));
+  const download = deploy.steps.find((step) => step.uses?.startsWith('actions/download-artifact@'));
+  assert.equal(upload.with.name, download.with.name);
+  assert.equal(upload.with.path, 'dist');
+  assert.equal(download.with.path, 'dist');
+  const publish = deploy.steps.find((step) => step.uses === 'peaceiris/actions-gh-pages@v4');
+  assert.equal(publish.with.publish_branch, 'gh-pages');
+  assert.equal(publish.with.publish_dir, './dist');
+  assert.equal(publish.with.enable_jekyll, false);
+  assert.equal(publish.with.github_token, '${{ secrets.GITHUB_TOKEN }}');
+  assert.equal([...build.steps, ...deploy.steps].some((step) => /^actions\/(deploy-pages|configure-pages|upload-pages-artifact)@/.test(step.uses || '')), false);
+});
 
 test('deployment bases respect path boundaries and never prefix external or fragment URLs', () => {
   assert.equal(normalizeBase('/myblog'), '/myblog/');

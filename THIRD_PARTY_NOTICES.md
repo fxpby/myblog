@@ -1,5 +1,16 @@
 # Third-party notices
 
+## my-brain scoped reading navigation
+
+The scoped column selection and previous/next reading sequence are adapted from
+[my-brain ArticleLayout](https://github.com/hpliStartAgain/my-brain/blob/2ca3c544d5ac6b16c0d45f2e9cd6441c433b2b44/src/layouts/ArticleLayout.astro)
+at commit `2ca3c544d5ac6b16c0d45f2e9cd6441c433b2b44`.
+
+Implementation: `src/lib/reading-navigation.mjs` and `src/components/ArticlePager.astro`.
+Changes: website topic boundaries, explicit note order, public-only peers, collection
+and journal contexts, responsive styling and GitHub Pages base paths. The upstream
+MIT notice reproduced below also applies to this adaptation.
+
 ## my-brain local relationship graph
 
 The graph component, styling, and caption interaction are adapted from https://github.com/hpliStartAgain/my-brain at commit 2ca3c544d5ac6b16c0d45f2e9cd6441c433b2b44:
