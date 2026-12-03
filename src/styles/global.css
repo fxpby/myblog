@@ -2257,6 +2257,71 @@ select {
   border-bottom: 1px solid var(--border);
 }
 
+.article-pager {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.article-pager-link {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  padding: 18px 20px;
+  color: var(--foreground);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-decoration: none;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.article-pager-link:hover {
+  background: var(--muted);
+  border-color: var(--primary);
+}
+
+.article-pager-link:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
+
+.article-pager-direction {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.article-pager-title {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.article-pager-link.is-next {
+  grid-column: 2;
+  text-align: right;
+}
+
+.article-pager-link.is-next .article-pager-direction {
+  justify-content: flex-end;
+}
+
+@media (max-width: 620px) {
+  .article-pager {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .article-pager-link.is-next {
+    grid-column: 1;
+  }
+}
+
 .connections {
   border-top: 1px solid var(--border);
   margin-top: 44px;

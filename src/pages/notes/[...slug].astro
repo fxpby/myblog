@@ -3,14 +3,17 @@ import Shell from '../../layouts/Shell.astro';
 import KnowledgeTree from '../../components/KnowledgeTree.astro';
 import LocalGraph from '../../components/LocalGraph.astro';
 import Icon from '../../components/Icon.astro';
+import ArticlePager from '../../components/ArticlePager.astro';
 import { getVault } from '../../lib/vault.mjs';
 import { readingContext } from '../../lib/navigation.mjs';
+import { readingPager } from '../../lib/reading-navigation.mjs';
 import { renderMarkdown } from '../../lib/markdown.mjs';
 import { recordDate, dateText, kindLabels, statusLabels, array } from '../../lib/utils.mjs';
 import { kitchen } from '../../../kitchen.config.mjs';
 export function getStaticPaths() { return getVault().notes.map((note) => ({ params: { slug: note.slug }, props: { notePath: note.path } })); }
 const vault = getVault(); const note = vault.byFile.get(Astro.props.notePath);
 const context = readingContext(note,vault);
+const pager = readingPager(note,vault,context);
 const html = await renderMarkdown(note.body, note, vault);
 const toc = note.headings.filter((heading) => heading.depth >= 2 && heading.depth <= 4);
 const incoming = note.backlinks.map((path) => vault.byFile.get(path));
@@ -29,6 +32,7 @@ const isKitchen=kitchen.kinds.includes(note.kind);
         <div class="prose" set:html={html}/>
       </article>
       <section class="connections" data-pagefind-ignore><div class="section-heading"><h2>沿着联系继续阅读</h2><span>{incoming.length} 条反向链接</span></div><div class="connection-columns"><div><h3>引用本文</h3>{incoming.length ? incoming.map((n) => <a href={n.href} data-note-preview={n.id}>{n.title}<span>{kindLabels[n.kind] || '笔记'}</span></a>) : <p class="muted">还没有公开笔记引用这里。</p>}</div><div><h3>本文提到</h3>{outgoing.length ? outgoing.map((n) => <a href={n.href} data-note-preview={n.id}>{n.title}<span>{kindLabels[n.kind] || '笔记'}</span></a>) : <p class="muted">暂时没有其他关联。</p>}</div></div></section>
+      <ArticlePager pager={pager}/>
     </div>
     <aside class="reading-rail"><nav class="toc" aria-label="本页大纲"><div class="rail-title">本页大纲</div>{toc.length ? toc.map((heading) => <a href={`#${heading.id}`} style={`--toc-depth:${heading.depth - 2}`}>{heading.text}</a>) : <span class="muted">直接读完这一小篇。</span>}</nav><LocalGraph centerTitle={note.title} outgoing={outgoing} incoming={incoming}/><a class="rail-back" href="#main">回到页首</a></aside>
   </main>

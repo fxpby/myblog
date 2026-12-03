@@ -9,8 +9,10 @@ const inside = (file, root) => file === root || file.startsWith(root + '/');
 export function compareNotes(a,b) {
   const intro = (note) => /^(?:index|_index|00(?:[\s._-]|$))/i.test(note.file.basename);
   if (intro(a) !== intro(b)) return intro(a) ? -1 : 1;
-  if (Number.isFinite(a.data.order) || Number.isFinite(b.data.order)) return (a.data.order ?? Infinity) - (b.data.order ?? Infinity);
-  return a.file.basename.localeCompare(b.file.basename,'zh-CN',{numeric:true});
+  const aOrder = Number.isFinite(a.data.order) ? a.data.order : Infinity;
+  const bOrder = Number.isFinite(b.data.order) ? b.data.order : Infinity;
+  if (aOrder !== bOrder) return aOrder - bOrder;
+  return a.file.basename.localeCompare(b.file.basename,'zh-CN',{numeric:true}) || a.path.localeCompare(b.path);
 }
 
 export function buildKnowledge(vault, configs = knowledgeTopics, aliases = folderLabels) {
@@ -54,7 +56,7 @@ export function readingContext(note, vault, models = buildKnowledge(vault)) {
     const folder=[...topic.folders.values()].find((folder)=>folder.notes.some((item)=>item.path===note.path));
     const crumbs=[{title:'知识库',href:'/knowledge/'},{title:topic.title,href:topic.href}];
     if(folder?.path){const parts=folder.path.split('/');parts.forEach((_,i)=>{const target=topic.folders.get(parts.slice(0,i+1).join('/'));crumbs.push({title:target.title,href:target.href});});}
-    return {title:topic.title,href:topic.href,topic,crumbs,notes:topic.notes};
+    return {title:topic.title,href:topic.href,topic,folder,crumbs,notes:topic.notes};
   }
   if(kitchen.kinds.includes(note.kind)){
     const href=kitchenBase(vault)?.href || kitchen.href;
